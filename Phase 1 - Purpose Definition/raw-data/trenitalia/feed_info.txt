@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_version,feed_start_date,feed_end_date
+Trenitalia (via CCISS/NAP) - aggregato NeTEx->GTFS,https://www.cciss.it,it,2026-10-15T14:16:04Z+busone-provisional-20261110,20261017,20271211

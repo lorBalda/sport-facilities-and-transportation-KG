@@ -1,0 +1,1275 @@
+facility_id,name,facility_type,sport_discipline,access_type,website,latitude,longitude,source,istat_code,municipality_name
+fac_0001,Centro sportivo Grilli,sports_centre,soccer,public,,45.8473145,10.561874,OpenStreetMap,022183,STORO
+fac_0002,Velodromo di Mori,sports_centre,cycling,public,,45.8538542,10.9866111,OpenStreetMap,022123,MORI
+fac_0003,Track (Cles),track,athletics,public,,46.344423,11.0280662,OpenStreetMap,022062,CLES
+fac_0004,Baratieri,sports_centre,multi;soccer,public,,45.8970853,11.0399528,OpenStreetMap,022161,ROVERETO
+fac_0005,Stadio Quercia,stadium,unknown,public,,45.9012503,11.0375167,OpenStreetMap,022161,ROVERETO
+fac_0006,Track (Andalo),track,unknown,public,,46.1704261,11.0061038,OpenStreetMap,022005,ANDALO
+fac_0007,Centro Sportivo,sports_centre,swimming;multi,public,,46.0119571,11.2971509,OpenStreetMap,022104,LEVICO TERME
+fac_0008,Campo Don G. B. Giacomelli,pitch,soccer,public,,45.8707794,11.07634,OpenStreetMap,022203,TRAMBILENO
+fac_0009,Circolo Tennis Lungo Leno,sports_centre,tennis,public,,45.8853545,11.0391749,OpenStreetMap,022161,ROVERETO
+fac_0010,MotoClub Volano,track,motors,public,,45.90457,11.0627242,OpenStreetMap,022224,VOLANO
+fac_0011,Sports Centre (Garniga Terme),sports_centre,soccer,public,,46.0055244,11.0897509,OpenStreetMap,022091,GARNIGA TERME
+fac_0012,Kartodromo di Ala,track,motors,public,,45.7859974,11.0121609,OpenStreetMap,022001,ALA
+fac_0013,Club Golf Folgaria,golf_course,golf,public,,45.915628,11.2010157,OpenStreetMap,022087,FOLGARIA
+fac_0014,Track (Trento),track,athletics,public,,46.0608981,11.1202603,OpenStreetMap,022205,TRENTO
+fac_0015,Dolomiti Golf Club,golf_course,golf,public,,46.4125627,11.12455,OpenStreetMap,022170,SARNONICO
+fac_0016,Scoglio di Boazzo,climbing_site,climbing,public,,45.9987068,10.5259811,OpenStreetMap,022232,VALDAONE
+fac_0017,Sports Centre (Pieve Di Bono-Prezzo),sports_centre,multi,public,,45.9413226,10.6414524,OpenStreetMap,022234,PIEVE DI BONO-PREZZO
+fac_0018,Golf Rendena,golf_course,golf,public,https://www.golfrendena.it/,46.1238242,10.7597996,OpenStreetMap,022018,BOCENAGO
+fac_0019,Centro Sportivo Oltra,sports_centre,calisthenics;soccer,public,,45.9689248,10.9143461,OpenStreetMap,022079,DRO
+fac_0020,Sports Centre (Trento),sports_centre,multi,public,,46.082554,11.1172083,OpenStreetMap,022205,TRENTO
+fac_0021,Sports Centre (Rovereto),sports_centre,multi,public,,45.8937,11.0418851,OpenStreetMap,022161,ROVERETO
+fac_0022,Palestra Romarzollo,sports_centre,swimming;volleyball,public,,45.9200077,10.8679607,OpenStreetMap,022006,ARCO
+fac_0023,palestra,sports_centre,rugby_league,public,,45.881823,11.0693395,OpenStreetMap,022161,ROVERETO
+fac_0024,Piscina di Ala,sports_centre,multi,public,,45.7563204,11.002397,OpenStreetMap,022001,ALA
+fac_0025,Stadium (Avio),stadium,soccer,public,,45.738326,10.9471027,OpenStreetMap,022007,AVIO
+fac_0026,Sports Centre (Avio),sports_centre,swimming,public,,45.7375579,10.9454462,OpenStreetMap,022007,AVIO
+fac_0027,Sports Centre (Volano),sports_centre,tennis,public,,45.9191057,11.0652989,OpenStreetMap,022224,VOLANO
+fac_0028,Othmar Winkler,sports_centre,multi,public,,46.04929,11.1329863,OpenStreetMap,022205,TRENTO
+fac_0029,Fitness Centre (Riva Del Garda),fitness_centre,multi,public,,45.9021688,10.8450319,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0030,Track (Rovereto),track,roller_skating,public,,45.8948526,11.0424395,OpenStreetMap,022161,ROVERETO
+fac_0031,Sports Centre (Rovereto),sports_centre,swimming,public,,45.8703972,11.0308128,OpenStreetMap,022161,ROVERETO
+fac_0032,Track (Trambileno),track,equestrian,public,,45.8632172,11.0887485,OpenStreetMap,022203,TRAMBILENO
+fac_0033,Happy Ranch,sports_centre,equestrian,public,,46.1974356,11.2031554,OpenStreetMap,022241,CEMBRA LISIGNAGO
+fac_0034,Track (Dimaro Folgarida),track,athletics,public,,46.3267436,10.881797,OpenStreetMap,022233,DIMARO FOLGARIDA
+fac_0035,Campo Sportivo Dossi,sports_centre,athletics;running,public,,46.2839924,11.4518355,OpenStreetMap,022050,CAVALESE
+fac_0036,Bocciodromo,sports_centre,boules,public,,45.9202455,11.0322652,OpenStreetMap,022222,VILLA LAGARINA
+fac_0037,Centro Sportivo Guido Manazzon,sports_centre,basketball;judo;swimming,public,,46.0553981,11.130529,OpenStreetMap,022205,TRENTO
+fac_0038,Sovecar Sport Center,sports_centre,basketball;fencing;gymnastics;soccer;swimming;volleyball,public,,46.1051718,11.1144999,OpenStreetMap,022205,TRENTO
+fac_0039,Track (Baselga Di Pinè),track,ice_skating,public,,46.1270206,11.2513291,OpenStreetMap,022009,BASELGA DI PINÈ
+fac_0040,Pala delle Lastiele,climbing_site,climbing,public,,46.0046514,10.921294,OpenStreetMap,022079,DRO
+fac_0041,Parete Est,climbing_site,climbing,public,,46.0021995,10.9163718,OpenStreetMap,022079,DRO
+fac_0042,Val Concei,climbing_site,climbing,public,,45.92561,10.7188385,OpenStreetMap,022229,LEDRO
+fac_0043,Centro polisportivo comunale,sports_centre,athletics;running,public,https://www.valsuganasport.it/,46.0503457,11.4686816,OpenStreetMap,022022,BORGO VALSUGANA
+fac_0044,Via Ferrata Rino Pisetta,climbing_site,climbing,public,,46.0529643,10.9505533,OpenStreetMap,022248,VALLELAGHI
+fac_0045,Stadio Briamasco,stadium,soccer,public,,46.0642179,11.1144211,OpenStreetMap,022205,TRENTO
+fac_0046,Campanile Basso,climbing_site,climbing,public,,46.161181,10.8922197,OpenStreetMap,022247,TRE VILLE
+fac_0047,XII Apostoli,climbing_site,climbing,public,,46.1496612,10.8494217,OpenStreetMap,022182,STENICO
+fac_0048,Rif. Agostini,climbing_site,climbing,public,,46.1434625,10.8722559,OpenStreetMap,022231,SAN LORENZO DORSINO
+fac_0049,Cima Tosa,climbing_site,climbing,public,,46.1550766,10.8738385,OpenStreetMap,022231,SAN LORENZO DORSINO
+fac_0050,Cima XII Apostoli,climbing_site,climbing,public,,46.1480598,10.8458923,OpenStreetMap,022182,STENICO
+fac_0051,Parete di San Paolo,climbing_site,climbing,public,,45.9411176,10.8967278,OpenStreetMap,022079,DRO
+fac_0052,Arco,climbing_site,climbing,public,,45.9127685,10.8867197,OpenStreetMap,022006,ARCO
+fac_0053,Piz Ciavazes,climbing_site,climbing,public,,46.5083685,11.7847555,OpenStreetMap,022039,CANAZEI-CIANACEI
+fac_0054,Zebrata,climbing_site,climbing,public,,45.9977948,10.9198575,OpenStreetMap,022079,DRO
+fac_0055,Terre Alte,climbing_site,climbing,public,,46.0416316,10.9413794,OpenStreetMap,022243,MADRUZZO
+fac_0056,2nd wall,climbing_site,climbing,public,,45.8632817,10.8278937,OpenStreetMap,022229,LEDRO
+fac_0057,1st wall,climbing_site,climbing,public,,45.8641454,10.8257357,OpenStreetMap,022229,LEDRO
+fac_0058,Regina del Lago,climbing_site,climbing,public,,45.8647598,10.8279203,OpenStreetMap,022229,LEDRO
+fac_0059,Monte Brento,climbing_site,climbing,public,,45.9910614,10.9049987,OpenStreetMap,022079,DRO
+fac_0060,Transatlatico,climbing_site,climbing,public,,46.0137201,10.9301441,OpenStreetMap,022079,DRO
+fac_0061,Pian dela Paia,climbing_site,climbing,public,,46.009394,10.9266995,OpenStreetMap,022079,DRO
+fac_0062,Pietramurata,climbing_site,climbing,public,,46.0208341,10.9357013,OpenStreetMap,022079,DRO
+fac_0063,Guardia di Nato,climbing_site,climbing,public,,46.0220084,10.9374029,OpenStreetMap,022079,DRO
+fac_0064,Piramide Lakshmi,climbing_site,climbing,public,,45.9726586,10.9131333,OpenStreetMap,022079,DRO
+fac_0065,Spiaggia dei Sabbioni,swimming_pool,swimming,public,,45.8810324,10.8478167,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0066,Ata Cesare Battisti,sports_centre,tennis,public,,46.0442401,11.1208206,OpenStreetMap,022205,TRENTO
+fac_0067,Campo Calcio Talamo,pitch,soccer,public,,46.0518546,11.1143938,OpenStreetMap,022205,TRENTO
+fac_0068,Campo calcio Trentinello,pitch,soccer,public,,46.0504863,11.1138816,OpenStreetMap,022205,TRENTO
+fac_0069,Campo Calcio Orione,pitch,soccer,public,,46.0538421,11.1160661,OpenStreetMap,022205,TRENTO
+fac_0070,"Campo atletica CONI ""Covi-Postal""",sports_centre,athletics;running,public,,46.0794511,11.1197368,OpenStreetMap,022205,TRENTO
+fac_0071,"Campo ""Carlo Prada""",pitch,soccer,public,,46.0806642,11.1187767,OpenStreetMap,022205,TRENTO
+fac_0072,Centro Sportivo O. Ceschi - campo in sintetico a 11,pitch,soccer,restricted,,46.0563624,11.1496636,OpenStreetMap,022205,TRENTO
+fac_0073,Centro sportivo Vela,sports_centre,basketball;volleyball;table_tennis;futsal,public,,46.0756519,11.1078215,OpenStreetMap,022205,TRENTO
+fac_0074,PalaBocchi,sports_centre,basketball;volleyball,public,https://www.asis.trento.it/it/impianti/centro-sportivo-f-lli-bocchi_9373_s/,46.0636916,11.125243,OpenStreetMap,022205,TRENTO
+fac_0075,Avez del Prinzep,ski_area,skiing,public,,45.953232,11.3097602,OpenStreetMap,022102,LAVARONE
+fac_0076,Mille pini,pitch,soccer,public,,46.1424039,11.2453934,OpenStreetMap,022009,BASELGA DI PINÈ
+fac_0077,Campo Calcio Ravina,pitch,soccer,public,,46.0369712,11.1087138,OpenStreetMap,022205,TRENTO
+fac_0078,Centro Sportivo O. Ceschi - campo in erba a 11,pitch,soccer,restricted,,46.0563946,11.1507099,OpenStreetMap,022205,TRENTO
+fac_0079,Campo sportivo polivalente coperto,other,soccer;basketball;fitness;futsal,public,,45.999194,11.1966891,OpenStreetMap,022236,ALTOPIANO DELLA VIGOLANA
+fac_0080,Sports Centre (Pergine Valsugana),sports_centre,swimming,public,,46.0651608,11.2396089,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0081,Stadio del Ghiaccio,ice_rink,multi,public,,46.0717868,11.2351221,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0082,Sports Centre (Sarnonico),sports_centre,multi,public,,46.4199789,11.139722,OpenStreetMap,022170,SARNONICO
+fac_0083,Campo da Calcio AC Nago (chiuso),stadium,soccer,public,,45.872983,10.9029573,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0084,Celva,climbing_site,climbing,public,,46.0725857,11.1856532,OpenStreetMap,022205,TRENTO
+fac_0085,Pista pattinaggio all'aperto,ice_rink,ice_skating,public,,46.2272473,10.8276671,OpenStreetMap,022143,PINZOLO
+fac_0086,Sports Centre (San Michele All'Adige),sports_centre,multi,public,,46.1917486,11.1340412,OpenStreetMap,022167,SAN MICHELE ALL'ADIGE
+fac_0087,Campo oratorio,pitch,soccer,public,,45.8866095,11.0224914,OpenStreetMap,022161,ROVERETO
+fac_0088,Track (Rovereto),track,tennis,public,,45.8864227,11.0230163,OpenStreetMap,022161,ROVERETO
+fac_0089,Campo da Calcio di Daiano,pitch,soccer,public,,46.3095498,11.4464389,OpenStreetMap,022254,VILLE DI FIEMME
+fac_0090,Circolo Tennis Arco,sports_centre,tennis,public,,45.9151588,10.8863205,OpenStreetMap,022006,ARCO
+fac_0091,"Palazzetto dello Sport ""Angelo Marchetti""",sports_centre,multi,public,https://www.comune.rovereto.tn.it/Vivi-la-citta/Sport/Impianti-sportivi/Palazzetto-dello-sport-Angelo-Marchetti,45.8962547,11.0422243,OpenStreetMap,022161,ROVERETO
+fac_0092,"Centro Sportivo ""Ito del Favero""",sports_centre,swimming;gymnastics;judo,public,,46.0407593,11.1344835,OpenStreetMap,022205,TRENTO
+fac_0093,Sports Centre (Folgaria),sports_centre,fitness;swimming,public,,45.9138988,11.172751,OpenStreetMap,022087,FOLGARIA
+fac_0094,PalaFolgaria,sports_centre,ice_skating,public,,45.9137858,11.1742386,OpenStreetMap,022087,FOLGARIA
+fac_0095,Sports Centre (Trento),sports_centre,gymnastics,public,,46.0658631,11.1303398,OpenStreetMap,022205,TRENTO
+fac_0096,Palestra istituti Tambosi - Buonarroti - Rosmini,sports_centre,multi,public,,46.0653214,11.1299921,OpenStreetMap,022205,TRENTO
+fac_0097,Circolo Ippico La Roccia,sports_centre,equestrian,public,,46.0171874,11.1463873,OpenStreetMap,022205,TRENTO
+fac_0098,Campo Polifunzionale,pitch,tennis,public,,45.9806024,11.2364287,OpenStreetMap,022236,ALTOPIANO DELLA VIGOLANA
+fac_0099,Sports Centre (Trento),sports_centre,multi,public,,46.0370371,11.1106281,OpenStreetMap,022205,TRENTO
+fac_0100,Sports Centre (Altopiano Della Vigolana),sports_centre,multi,public,,45.9701256,11.2334699,OpenStreetMap,022236,ALTOPIANO DELLA VIGOLANA
+fac_0101,"Centro Sportivo ""Mario Zorzi""",sports_centre,multi,public,,46.006542,11.1295608,OpenStreetMap,022205,TRENTO
+fac_0102,Centro Sportivo Trilacum,sports_centre,athletics;soccer,public,,46.0880494,11.0447207,OpenStreetMap,022205,TRENTO
+fac_0103,Padel San Cristoforo,pitch,padel,customers,https://padelsancristoforo.it/,46.0370631,11.2328877,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0104,Campo Calcetto,pitch,soccer,public,,45.9928934,11.2193323,OpenStreetMap,022236,ALTOPIANO DELLA VIGOLANA
+fac_0105,Circolo Tennis Trento,pitch,tennis,public,,46.0689591,11.1283814,OpenStreetMap,022205,TRENTO
+fac_0106,Bocciodromo,pitch,boules,public,,46.0496908,11.129677,OpenStreetMap,022205,TRENTO
+fac_0107,Palestra Scuola Bresadola,sports_centre,multi,public,,46.0649864,11.1213939,OpenStreetMap,022205,TRENTO
+fac_0108,Centro dello Sport e del Tempo Libero,sports_centre,athletics,public,,46.3436444,11.0291962,OpenStreetMap,022062,CLES
+fac_0109,"Campo ""Mirko Bonetti""",pitch,soccer,public,http://www.solterisangiorgio.it/,46.0928842,11.1192668,OpenStreetMap,022205,TRENTO
+fac_0110,Campetto della Chiesa,pitch,soccer,public,,45.8691447,10.8781959,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0111,Sports Centre (Folgaria),sports_centre,equestrian,public,,45.9123153,11.1637821,OpenStreetMap,022087,FOLGARIA
+fac_0112,Centro Sportivo O. Ceschi - campo in sintetico a 7,pitch,soccer,restricted,,46.0569682,11.1498879,OpenStreetMap,022205,TRENTO
+fac_0113,Pista motocross,sports_centre,motors,public,,46.0732878,11.2666989,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0114,Centro Sportivo Albere,sports_centre,multi,public,,45.9704912,11.0950912,OpenStreetMap,022003,ALDENO
+fac_0115,Campo da calcio dell'Oratorio,pitch,soccer,public,,45.9623371,10.9090075,OpenStreetMap,022079,DRO
+fac_0116,Campo da calcio,pitch,soccer,public,,45.8700538,10.775035,OpenStreetMap,022229,LEDRO
+fac_0117,Pista di motocross Roversella,track,motors,public,,45.8253906,10.5541255,OpenStreetMap,022183,STORO
+fac_0118,Track (Storo),track,motors,public,,45.827171,10.5553793,OpenStreetMap,022183,STORO
+fac_0119,Sports Centre (Cembra Lisignago),sports_centre,tennis,public,,46.1744392,11.2224094,OpenStreetMap,022241,CEMBRA LISIGNAGO
+fac_0120,Track (Pomarolo),track,soccer,public,,45.95729,11.0578826,OpenStreetMap,022144,POMAROLO
+fac_0121,Pra delle Moneghe,pitch,soccer,public,,45.8819889,11.0377746,OpenStreetMap,022161,ROVERETO
+fac_0122,Orso Bruno,ski_area,skiing,public,,46.2804038,10.823509,OpenStreetMap,022064,COMMEZZADURA
+fac_0123,Sports Centre (Storo),sports_centre,climbing,public,,45.8343688,10.5512892,OpenStreetMap,022183,STORO
+fac_0124,Circolo Tennis Torbole,pitch,tennis,public,,45.8753724,10.8769296,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0125,Busa del Vigo,ski_area,skiing,public,,46.2768819,10.8325992,OpenStreetMap,022064,COMMEZZADURA
+fac_0126,Malghette,ski_area,skiing,public,,46.2691002,10.8307154,OpenStreetMap,022143,PINZOLO
+fac_0127,Chizzola,pitch,soccer,public,,45.8097114,11.0047622,OpenStreetMap,022001,ALA
+fac_0128,Intecomunale Nomi Calliano,pitch,soccer,public,,45.9306157,11.088254,OpenStreetMap,022128,NOMI
+fac_0129,Parco Europa,other,multi,public,,45.9319922,11.092669,OpenStreetMap,022035,CALLIANO
+fac_0130,Sports Centre (Besenello),sports_centre,multi,public,,45.9424245,11.1109865,OpenStreetMap,022013,BESENELLO
+fac_0131,Centro Sportivo Intercomunale Mezzano,sports_centre,athletics;running;soccer,public,,46.1538513,11.8122867,OpenStreetMap,022115,MEZZANO
+fac_0132,Campi da padel,sports_centre,tennis,public,,46.4277146,11.6867513,OpenStreetMap,022250,SAN GIOVANNI DI FASSA-SÈN JAN
+fac_0133,Rene,pitch,tennis,public,,46.4258097,11.685473,OpenStreetMap,022250,SAN GIOVANNI DI FASSA-SÈN JAN
+fac_0134,Spogliatoi,pitch,soccer,public,,45.9311028,11.0881674,OpenStreetMap,022128,NOMI
+fac_0135,Centro Sportivo Ischia,sports_centre,multi,public,,46.4763934,11.7478469,OpenStreetMap,022036,CAMPITELLO DI FASSA-CIAMPEDEL
+fac_0136,Golf Course (Campitello Di Fassa-Ciampedel),golf_course,golf,public,,46.4749569,11.7485546,OpenStreetMap,022036,CAMPITELLO DI FASSA-CIAMPEDEL
+fac_0137,Dolomiti Action - Adventure Park,sports_centre,climbing_adventure,public,,46.4769588,11.7483601,OpenStreetMap,022036,CAMPITELLO DI FASSA-CIAMPEDEL
+fac_0138,Palestra,sports_centre,multi,public,,45.8413136,11.0080444,OpenStreetMap,022161,ROVERETO
+fac_0139,Campo Sportivo Cerfenal,pitch,soccer,public,,46.2989456,11.5041311,OpenStreetMap,022196,TESERO
+fac_0140,Kartodromo di Ala,track,motors,public,,45.7859454,11.0124069,OpenStreetMap,022001,ALA
+fac_0141,Centro Acquatico di Cavalese,swimming_pool,unknown,public,,46.2891499,11.4663913,OpenStreetMap,022050,CAVALESE
+fac_0142,Minigolf,golf_course,miniature_golf,public,,46.2887377,11.4642711,OpenStreetMap,022050,CAVALESE
+fac_0143,Stadio del Ghiaccio,ice_rink,ice_hockey;curling;ice_skating,public,,46.2864284,11.4645526,OpenStreetMap,022050,CAVALESE
+fac_0144,Golf Course (Comano Terme),golf_course,unknown,public,,46.0376625,10.8756437,OpenStreetMap,022228,COMANO TERME
+fac_0145,Campo da calcio di Transacqua,pitch,soccer,public,,46.1787121,11.8349547,OpenStreetMap,022245,PRIMIERO SAN MARTINO DI CASTROZZA
+fac_0146,Piscina Comunale (PEP),swimming_pool,swimming,public,,45.8961975,10.8464177,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0147,Piscina comprensoriale Primiero,swimming_pool,swimming,public,,46.1736815,11.8285335,OpenStreetMap,022245,PRIMIERO SAN MARTINO DI CASTROZZA
+fac_0148,Palestra comunale,sports_centre,multi,public,,45.8683709,11.0742519,OpenStreetMap,022203,TRAMBILENO
+fac_0149,Bocciodromo,sports_centre,boules,public,,45.893395,10.8410475,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0150,Campo pattinaggio,ice_rink,ice_skating,public,,46.0783636,11.27871,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0151,Mas Muriei,horse_riding,equestrian,public,,45.9057646,10.9788111,OpenStreetMap,022135,RONZO-CHIENIS
+fac_0152,Campo da calcio,pitch,soccer,public,,46.3948822,11.1452857,OpenStreetMap,022237,AMBLAR-DON
+fac_0153,Parete Padaro,climbing_site,climbing,public,,45.9365084,10.8669085,OpenStreetMap,022006,ARCO
+fac_0154,"Campo Sportivo ""Li Cani""",pitch,soccer,public,,46.136716,10.7634986,OpenStreetMap,022029,CADERZONE TERME
+fac_0155,Palestra Fabio Filzi,sports_centre,athletics,public,,45.8915305,11.0378963,OpenStreetMap,022161,ROVERETO
+fac_0156,Centro Benessere Aretè Club,sports_centre,fitness,public,,46.2884076,11.4270162,OpenStreetMap,022254,VILLE DI FIEMME
+fac_0157,Stadio del Ghiaccio,ice_rink,ice_hockey,public,https://www.pinzoloice.it/,46.1552088,10.7602892,OpenStreetMap,022143,PINZOLO
+fac_0158,Sports Centre (Trento),sports_centre,multi,public,,46.0619448,11.1212048,OpenStreetMap,022205,TRENTO
+fac_0159,Polsa Tennis Camp,pitch,tennis,public,,45.7826387,10.9405838,OpenStreetMap,022025,BRENTONICO
+fac_0160,Palagarda,sports_centre,basketball,public,,45.9065334,10.8652964,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0161,Circolo Tennis Villa Lagarina,sports_centre,tennis,public,,45.9172655,11.0294103,OpenStreetMap,022222,VILLA LAGARINA
+fac_0162,Campo Tamburello,sports_centre,multi,public,,45.8991985,10.9992269,OpenStreetMap,022098,ISERA
+fac_0163,U.S. Isera,pitch,soccer,public,,45.8817123,11.0122642,OpenStreetMap,022098,ISERA
+fac_0164,Palazzetto Comunale,fitness_centre,volleyball,public,,46.2171594,11.0862721,OpenStreetMap,022117,MEZZOLOMBARDO
+fac_0165,Swimming Pool (Levico Terme),swimming_pool,unknown,public,,46.0046862,11.2859495,OpenStreetMap,022104,LEVICO TERME
+fac_0166,Swimming Pool (Levico Terme),swimming_pool,unknown,public,,46.0047091,11.286176,OpenStreetMap,022104,LEVICO TERME
+fac_0167,Palazzetto dello sport,sports_centre,multi,public,,46.2134243,11.1156542,OpenStreetMap,022116,MEZZOCORONA
+fac_0168,Sports Centre (Cavalese),sports_centre,multi,public,,46.2891297,11.460305,OpenStreetMap,022050,CAVALESE
+fac_0169,Palestra Comunale,sports_centre,volleyball,public,,45.9193456,11.0642229,OpenStreetMap,022224,VOLANO
+fac_0170,Sports Centre (Arco),sports_centre,soccer,public,,45.9140118,10.9037256,OpenStreetMap,022006,ARCO
+fac_0171,Sports Centre (Arco),sports_centre,multi,public,,45.919449,10.8931968,OpenStreetMap,022006,ARCO
+fac_0172,Palasmeraldo,stadium,ice_hockey,public,,46.4462143,11.1505684,OpenStreetMap,022252,BORGO D'ANAUNIA
+fac_0173,Circolo Tennis Ledro,sports_centre,canoe;fitness;tennis,public,http://www.ctledro.it,45.877353,10.7676096,OpenStreetMap,022229,LEDRO
+fac_0174,Piastra per Pattinaggio,other,skating,public,,45.9182115,10.8766995,OpenStreetMap,022006,ARCO
+fac_0175,Palestra,sports_centre,multi,public,,46.1665446,11.1096533,OpenStreetMap,022251,TERRE D'ADIGE
+fac_0176,Campo da calcetto Oratorio di Povo,pitch,soccer,public,https://povo.diocesitn.it/prenotazioni/,46.0644397,11.1535214,OpenStreetMap,022205,TRENTO
+fac_0177,Palestra di Povo,sports_centre,basketball;volleyball,customers,https://www.asis.trento.it/it/impianti/palestra-povo_9372_s/,46.0642182,11.1531181,OpenStreetMap,022205,TRENTO
+fac_0178,Campo sportivo,pitch,soccer,public,,46.1776699,11.2572685,OpenStreetMap,022172,SEGONZANO
+fac_0179,Impianto sportivo Al Zengio,sports_centre,multi,public,,45.8156696,10.9565748,OpenStreetMap,022025,BRENTONICO
+fac_0180,Campo sportivo,pitch,soccer,public,,46.2215062,11.2911694,OpenStreetMap,022235,ALTAVALLE
+fac_0181,Campo sportivo,pitch,soccer,public,,46.196838,11.2639419,OpenStreetMap,022172,SEGONZANO
+fac_0183,Centro sportivo Argentario,sports_centre,multi,public,https://www.gsargentario.it/,46.0737131,11.1489287,OpenStreetMap,022205,TRENTO
+fac_0184,Campo Sportivo,pitch,soccer,public,,46.2482107,11.1803122,OpenStreetMap,022160,ROVERÈ DELLA LUNA
+fac_0185,Tennis,pitch,tennis,public,,46.2488246,11.180898,OpenStreetMap,022160,ROVERÈ DELLA LUNA
+fac_0186,Centro Sportivo Bruno De Varda,sports_centre,athletics,public,,46.2193984,11.0857547,OpenStreetMap,022117,MEZZOLOMBARDO
+fac_0187,Sports Centre (Pomarolo),sports_centre,multi,public,,45.9284734,11.0427214,OpenStreetMap,022144,POMAROLO
+fac_0188,Palestra e sale associazioni,sports_centre,multi,public,,46.1512672,11.0960523,OpenStreetMap,022251,TERRE D'ADIGE
+fac_0189,Bocciodromo,sports_centre,multi,public,,46.0992043,11.1098928,OpenStreetMap,022205,TRENTO
+fac_0190,Palestra,sports_centre,multi,public,,46.1286295,11.243369,OpenStreetMap,022009,BASELGA DI PINÈ
+fac_0191,Campo,pitch,soccer,public,www.saccone.info,45.796269,10.9717469,OpenStreetMap,022025,BRENTONICO
+fac_0192,Campo Sportivo,sports_centre,soccer,public,,46.028264,10.9828648,OpenStreetMap,022243,MADRUZZO
+fac_0193,Sports Centre (Cavedine),sports_centre,soccer,public,,45.9953646,10.9789777,OpenStreetMap,022053,CAVEDINE
+fac_0194,Struttura Polivalente,pitch,multi;basketball,public,,45.7984526,10.919545,OpenStreetMap,022025,BRENTONICO
+fac_0195,Tesino Golf Club La Farfalla,golf_course,golf,public,https://www.tesinogolf.com/,46.0638694,11.6054781,OpenStreetMap,022142,PIEVE TESINO
+fac_0196,Tesino Golf Club La Farfalla,golf_course,golf,public,https://www.tesinogolf.it/,46.0661983,11.6028372,OpenStreetMap,022142,PIEVE TESINO
+fac_0197,Stadio del Ghiaccio di Fiavé,ice_rink,ice_skating,public,,45.9871363,10.8315136,OpenStreetMap,022083,FIAVÈ
+fac_0198,Sports Centre (Fiavè),sports_centre,running,public,,46.0024855,10.8441696,OpenStreetMap,022083,FIAVÈ
+fac_0199,Campo di Tamburello,pitch,padel,public,,45.9724244,10.9346728,OpenStreetMap,022079,DRO
+fac_0200,Stadium (Tione Di Trento),stadium,soccer,public,,46.0331637,10.7279443,OpenStreetMap,022199,TIONE DI TRENTO
+fac_0201,Circolo Tennis,sports_centre,tennis,public,,46.0332894,10.7232142,OpenStreetMap,022199,TIONE DI TRENTO
+fac_0202,Campo Sportivo,stadium,soccer,public,,46.1039785,10.7411649,OpenStreetMap,022179,SPIAZZO
+fac_0203,Palazzetto dello Sport,sports_centre,multi,public,,46.1668986,10.7574526,OpenStreetMap,022042,CARISOLO
+fac_0204,Palestra Comunale,sports_centre,multi,public,,45.9279562,11.0714622,OpenStreetMap,022128,NOMI
+fac_0205,Campo Albaredo,pitch,soccer,public,,45.8560849,11.0579431,OpenStreetMap,022161,ROVERETO
+fac_0206,Casae,pitch,soccer,public,,45.7804256,11.1233191,OpenStreetMap,022210,VALLARSA
+fac_0207,Track (Rovereto),track,running,public,,45.9009839,11.037555,OpenStreetMap,022161,ROVERETO
+fac_0208,Antistadio Quercia,pitch,soccer,public,,45.9020859,11.037399,OpenStreetMap,022161,ROVERETO
+fac_0209,Muro Bucaneve,ski_area,skiing,public,,45.785509,10.922316,OpenStreetMap,022025,BRENTONICO
+fac_0210,Cronel,ski_area,skiing,public,,45.7813728,10.9230579,OpenStreetMap,022025,BRENTONICO
+fac_0211,Campeggio,ski_area,skiing,public,,45.7864037,10.9238156,OpenStreetMap,022025,BRENTONICO
+fac_0212,Intermedia,ski_area,skiing,public,,45.7807117,10.9237772,OpenStreetMap,022025,BRENTONICO
+fac_0213,Vallette,ski_area,skiing,public,,45.7803981,10.9244695,OpenStreetMap,022025,BRENTONICO
+fac_0214,Cacciatori 2,ski_area,skiing,public,,46.1479943,11.018174,OpenStreetMap,022248,VALLELAGHI
+fac_0215,Olimpionica 3,ski_area,skiing,public,,46.1457633,11.023548,OpenStreetMap,022248,VALLELAGHI
+fac_0216,Olimpionica 3,ski_area,skiing,public,,46.144708,11.0301577,OpenStreetMap,022251,TERRE D'ADIGE
+fac_0217,Rindole,ski_area,skiing,public,,46.1610017,11.0080731,OpenStreetMap,022005,ANDALO
+fac_0218,Olimpionica 2 (H),ski_area,skiing,public,,46.151037,11.0198779,OpenStreetMap,022005,ANDALO
+fac_0219,Olimpionica 1,ski_area,skiing,public,,46.1545874,11.010747,OpenStreetMap,022005,ANDALO
+fac_0220,Cacciatori 1,ski_area,skiing,public,,46.1569668,11.0100885,OpenStreetMap,022005,ANDALO
+fac_0221,Rindole,ski_area,skiing,public,,46.159724,11.0084451,OpenStreetMap,022005,ANDALO
+fac_0222,Sant'Antonio 1,ski_area,skiing,public,,46.1402497,11.015689,OpenStreetMap,022248,VALLELAGHI
+fac_0223,Gaggia,ski_area,skiing,public,,46.1595605,11.0038021,OpenStreetMap,022005,ANDALO
+fac_0224,Laghet,ski_area,skiing,public,,46.1613065,11.003553,OpenStreetMap,022005,ANDALO
+fac_0225,Gaggia,ski_area,skiing,public,,46.1520012,10.9988722,OpenStreetMap,022005,ANDALO
+fac_0226,Dosso Larici,ski_area,skiing,public,,46.1564185,11.0436162,OpenStreetMap,022081,FAI DELLA PAGANELLA
+fac_0227,Traliccio,ski_area,skiing,public,,46.146875,11.0291172,OpenStreetMap,022251,TERRE D'ADIGE
+fac_0228,Tre-Tre (selletta),ski_area,skiing,public,,46.149059,11.0307327,OpenStreetMap,022251,TERRE D'ADIGE
+fac_0229,La Rocca,ski_area,skiing,public,,46.1693334,11.050902,OpenStreetMap,022081,FAI DELLA PAGANELLA
+fac_0230,Panoramica,ski_area,skiing,public,,46.1437995,11.0379272,OpenStreetMap,022081,FAI DELLA PAGANELLA
+fac_0231,La Rocca,ski_area,skiing,public,,46.1657541,11.0492799,OpenStreetMap,022081,FAI DELLA PAGANELLA
+fac_0232,Nuvola Rossa,ski_area,skiing,public,,46.1575128,11.0478154,OpenStreetMap,022081,FAI DELLA PAGANELLA
+fac_0233,Salare,ski_area,skiing,public,,46.1416502,11.0196943,OpenStreetMap,022248,VALLELAGHI
+fac_0234,Skiweg conca d'argento,ski_area,skiing,public,,46.1408724,11.0222153,OpenStreetMap,022248,VALLELAGHI
+fac_0235,Crossodromo Ai Laghi,sports_centre,motors,public,,45.9343885,10.8061127,OpenStreetMap,022191,TENNO
+fac_0236,Palazzetto dello Sport,sports_centre,multi,public,,46.3140236,10.7949316,OpenStreetMap,022114,MEZZANA
+fac_0237,Stadium (Dimaro Folgarida),stadium,unknown,public,,46.3267459,10.8817756,OpenStreetMap,022233,DIMARO FOLGARIDA
+fac_0238,Centro del fondo e del biathlon Fabio Canal,sports_centre,biathlon;nordic_ski;shooting,public,,46.2813271,11.5233188,OpenStreetMap,022196,TESERO
+fac_0239,Ice Rink (Tesero),ice_rink,skating,public,,46.2827667,11.5227876,OpenStreetMap,022196,TESERO
+fac_0240,Golf Campo Carlo Magno,golf_course,golf,public,http://www.golfcampocarlomagno.it/,46.2425166,10.8433782,OpenStreetMap,022247,TRE VILLE
+fac_0241,Ust,ski_area,skiing,public,,45.9562755,11.2902495,OpenStreetMap,022102,LAVARONE
+fac_0242,Bertoldi,ski_area,skiing,public,,45.9509067,11.2725415,OpenStreetMap,022102,LAVARONE
+fac_0243,Le Stock,ski_area,skiing,public,,45.9511812,11.270516,OpenStreetMap,022102,LAVARONE
+fac_0244,Tablat,ski_area,skiing,public,,45.9498799,11.2702033,OpenStreetMap,022102,LAVARONE
+fac_0245,Sonneck,ski_area,skiing,public,,45.9514269,11.2780429,OpenStreetMap,022102,LAVARONE
+fac_0246,Skiweg Nannufaro,ski_area,skiing,public,,45.9556381,11.2996934,OpenStreetMap,022102,LAVARONE
+fac_0247,Campo sportivo Meano,pitch,soccer,public,,46.1292198,11.1201906,OpenStreetMap,022205,TRENTO
+fac_0248,Diretta Bucaneve,ski_area,skiing,public,,45.7835527,10.9176792,OpenStreetMap,022025,BRENTONICO
+fac_0249,Track (Roncegno Terme),track,athletics,public,,46.0460764,11.4197633,OpenStreetMap,022156,RONCEGNO TERME
+fac_0250,Golf Club Roncegno - Valsugana Golf,golf_course,golf,public,https://www.golfclubroncegno.it/,46.0459798,11.4173464,OpenStreetMap,022156,RONCEGNO TERME
+fac_0251,Bocciodromo,pitch,boules,public,,46.007355,11.1305372,OpenStreetMap,022205,TRENTO
+fac_0252,Campo Sportivo Preore,pitch,soccer,public,,46.0451392,10.7545814,OpenStreetMap,022247,TRE VILLE
+fac_0253,Bocciodromo Sesena,sports_centre,boules,public,,46.0430283,10.731007,OpenStreetMap,022247,TRE VILLE
+fac_0254,Centro sportivo Sesena,sports_centre,multi,public,,46.0417236,10.7318808,OpenStreetMap,022247,TRE VILLE
+fac_0255,Palestra A.S.D. Civezzano Volley,sports_centre,athletics,public,,46.0921478,11.1790738,OpenStreetMap,022061,CIVEZZANO
+fac_0256,Sports Centre (Cembra Lisignago),sports_centre,equestrian,public,,46.1990326,11.2033873,OpenStreetMap,022241,CEMBRA LISIGNAGO
+fac_0257,Track (Pergine Valsugana),track,athletics,public,,46.0656297,11.2309756,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0258,Track (Pergine Valsugana),track,athletics,public,,46.0656132,11.2306994,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0259,Track (Pergine Valsugana),track,athletics,public,,46.06854,11.2443159,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0260,Sant'Antonio 2,ski_area,skiing,public,,46.1390493,11.0188164,OpenStreetMap,022248,VALLELAGHI
+fac_0261,Panoramica,ski_area,skiing,public,,46.1458885,11.0375317,OpenStreetMap,022251,TERRE D'ADIGE
+fac_0262,Paganella 2,ski_area,skiing,public,,46.1458845,11.0030932,OpenStreetMap,022005,ANDALO
+fac_0263,Vezzena,ski_area,skiing,public,,45.9553825,11.3234968,OpenStreetMap,022104,LEVICO TERME
+fac_0264,centro sportivo Parti,pitch,soccer,public,,46.0577019,11.6283621,OpenStreetMap,022048,CASTELLO TESINO
+fac_0265,"Campo sportivo ""Diego Pecoraro""",pitch,soccer,public,,46.0703068,11.4845859,OpenStreetMap,022188,TELVE
+fac_0266,Sports Centre (Predaia),sports_centre,multi,public,,46.3211762,11.0930289,OpenStreetMap,022230,PREDAIA
+fac_0267,Palestra Comunale di Calceranica,sports_centre,multi,public,,46.0063115,11.242382,OpenStreetMap,022032,CALCERANICA AL LAGO
+fac_0268,Bocciodromo Comunale,sports_centre,boules,public,,46.06763,11.2463663,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0269,Ometto 2,ski_area,skiing,public,,46.2787005,10.8196645,OpenStreetMap,022064,COMMEZZADURA
+fac_0270,Panciana,ski_area,skiing,public,,46.2937611,10.8166661,OpenStreetMap,022114,MEZZANA
+fac_0271,Nera Marilleva,ski_area,skiing,public,,46.2953596,10.8121299,OpenStreetMap,022114,MEZZANA
+fac_0272,Sports Centre (Predazzo),sports_centre,multi,public,,46.3107416,11.5978591,OpenStreetMap,022147,PREDAZZO
+fac_0273,Campo da Tennis sintetico,pitch,tennis,public,,46.3204155,11.0955644,OpenStreetMap,022230,PREDAIA
+fac_0274,Campo di calcio del Fiavé,pitch,soccer,public,,45.9883578,10.8343967,OpenStreetMap,022083,FIAVÈ
+fac_0275,Palavis,sports_centre,multi,public,,46.1372237,11.1126236,OpenStreetMap,022103,LAVIS
+fac_0276,Campetto da Basket,pitch,basketball;volleyball,public,,46.3536728,10.9122663,OpenStreetMap,022110,MALÈ
+fac_0277,Cristoforo Madruzzo,sports_centre,multi,public,,45.9944906,10.971469,OpenStreetMap,022053,CAVEDINE
+fac_0278,Track (Castel Ivano),track,unknown,public,,46.063856,11.5232206,OpenStreetMap,022240,CASTEL IVANO
+fac_0279,Track (Grigno),track,boules,public,,46.0156033,11.6255974,OpenStreetMap,022095,GRIGNO
+fac_0280,"Campo Sportivo ""Don Santo Goio""",pitch,soccer,public,,46.1409177,10.9573193,OpenStreetMap,022120,MOLVENO
+fac_0281,Palazzetto dello Sport,sports_centre,multi,public,,46.3096527,10.758662,OpenStreetMap,022137,PELLIZZANO
+fac_0282,Campo sportivo parco giochi,pitch,basketball,public,,45.8901036,10.951315,OpenStreetMap,022135,RONZO-CHIENIS
+fac_0283,Skate park,pitch,skateboard;cycling,public,,45.9174074,11.0674351,OpenStreetMap,022224,VOLANO
+fac_0284,Campo sportivo di Varena,pitch,soccer,public,,46.308165,11.4669362,OpenStreetMap,022254,VILLE DI FIEMME
+fac_0285,Padel Club Cavalese,pitch,boules,public,,46.2892117,11.4644755,OpenStreetMap,022050,CAVALESE
+fac_0286,Bocciodromo,pitch,boules,public,,46.2891998,11.4642748,OpenStreetMap,022050,CAVALESE
+fac_0287,Track (Trento),track,athletics,public,,46.0740731,11.1430687,OpenStreetMap,022205,TRENTO
+fac_0288,Palazzetto dello sport,sports_centre,athletics;swimming,public,,46.0506474,11.4684248,OpenStreetMap,022022,BORGO VALSUGANA
+fac_0289,Campo da Basket - Comune di Soraga,pitch,basketball,public,,46.3962252,11.6698704,OpenStreetMap,022176,SORAGA DI FASSA
+fac_0290,Campo da Calcio - Comune di Soraga,pitch,soccer,public,,46.3964412,11.6700469,OpenStreetMap,022176,SORAGA DI FASSA
+fac_0291,Campo da tennis,pitch,tennis,public,,46.3945323,11.1461086,OpenStreetMap,022237,AMBLAR-DON
+fac_0292,Prà Alpesina,ski_area,skiing,public,,45.7593473,10.8717535,OpenStreetMap,022007,AVIO
+fac_0293,Campo sportivo,pitch,basketball,public,,45.9356192,11.093348,OpenStreetMap,022035,CALLIANO
+fac_0294,pista BMX di Nomi,track,cycling,public,,45.9322623,11.0873624,OpenStreetMap,022128,NOMI
+fac_0295,campo sintetico,pitch,soccer,public,,45.8814721,11.0123909,OpenStreetMap,022098,ISERA
+fac_0296,Track (Levico Terme),track,running,public,,46.0140313,11.3068216,OpenStreetMap,022104,LEVICO TERME
+fac_0297,Sports Centre (Storo),sports_centre,fitness;volleyball,public,,45.8510787,10.5758705,OpenStreetMap,022183,STORO
+fac_0298,Sports Centre (Fornace),sports_centre,multi,public,,46.1197344,11.2121841,OpenStreetMap,022089,FORNACE
+fac_0299,Sports Centre (Bedollo),sports_centre,multi,public,,46.1648426,11.299639,OpenStreetMap,022011,BEDOLLO
+fac_0300,Fede Ranch,horse_riding,equestrian,public,,46.3193652,10.7237265,OpenStreetMap,022136,PEIO
+fac_0301,Track (Levico Terme),track,motors,public,,46.010065,11.355765,OpenStreetMap,022104,LEVICO TERME
+fac_0302,Bocciofila,pitch,boules,public,,45.9947291,11.2619727,OpenStreetMap,022034,CALDONAZZO
+fac_0303,Sacra Famiglia,pitch,basketball,public,,45.8950501,11.0396899,OpenStreetMap,022161,ROVERETO
+fac_0304,Sacra Famiglia,pitch,soccer,public,,45.8947824,11.0396341,OpenStreetMap,022161,ROVERETO
+fac_0305,Skate Park Rovereto,pitch,skateboard,public,,45.8974528,11.0274217,OpenStreetMap,022161,ROVERETO
+fac_0306,Horse Riding (Isera),horse_riding,equestrian,public,,45.8827408,11.0054404,OpenStreetMap,022098,ISERA
+fac_0307,MMOVE Into Nature,climbing_site,climbing,public,https://www.mmove.net/,45.9272648,10.8915777,OpenStreetMap,022006,ARCO
+fac_0308,CSEN Arena  - Trentino Sport Village,sports_centre,multi,public,,46.4047078,11.1383627,OpenStreetMap,022051,CAVARENO
+fac_0309,Prà dal Tor (campo da calcetto su erba),pitch,soccer,public,,46.3207697,11.1048004,OpenStreetMap,022230,PREDAIA
+fac_0310,Sports Centre (Primiero San Martino Di Castrozza),sports_centre,multi,public,,46.2608142,11.8025243,OpenStreetMap,022245,PRIMIERO SAN MARTINO DI CASTROZZA
+fac_0311,Sports Centre (Lavis),sports_centre,multi,public,,46.1385526,11.1115741,OpenStreetMap,022103,LAVIS
+fac_0312,centrale,pitch,tennis,public,,46.1546009,10.7591695,OpenStreetMap,022143,PINZOLO
+fac_0313,Maso del Sole - maneggio,pitch,equestrian,public,,45.9790559,11.2084285,OpenStreetMap,022236,ALTOPIANO DELLA VIGOLANA
+fac_0314,Rivetta,ski_area,skiing,public,,45.957108,11.3143355,OpenStreetMap,022109,LUSERNA-LUSÉRN
+fac_0315,Sports Centre (Avio),sports_centre,multi,public,,45.7396036,10.953596,OpenStreetMap,022007,AVIO
+fac_0316,Sports Centre (Rumo),sports_centre,multi,public,,46.4452582,11.0145492,OpenStreetMap,022163,RUMO
+fac_0317,Cordela,ski_area,skiing,public,,46.0421598,11.0632089,OpenStreetMap,022205,TRENTO
+fac_0318,Palon,ski_area,skiing,public,,46.0273199,11.0576909,OpenStreetMap,022205,TRENTO
+fac_0319,Pinot,ski_area,skiing,public,,46.0480692,11.0684206,OpenStreetMap,022205,TRENTO
+fac_0320,Gran Pista,ski_area,skiing,public,,46.034766,11.0460044,OpenStreetMap,022205,TRENTO
+fac_0321,3-Tre Vaneze,ski_area,skiing,public,,46.048283,11.0697649,OpenStreetMap,022205,TRENTO
+fac_0322,3-Tre Panoramica,ski_area,skiing,public,,46.0397512,11.0673822,OpenStreetMap,022205,TRENTO
+fac_0323,3-Tre Panoramica,ski_area,skiing,public,,46.0437316,11.0695524,OpenStreetMap,022205,TRENTO
+fac_0324,Lavaman,ski_area,skiing,public,,46.0419654,11.0674426,OpenStreetMap,022205,TRENTO
+fac_0325,Palon Direttissima,ski_area,skiing,public,,46.027924,11.0573092,OpenStreetMap,022205,TRENTO
+fac_0326,Boardercross Monte Bondone,ski_area,skiing,public,,46.042086,11.0685958,OpenStreetMap,022205,TRENTO
+fac_0327,Topolino,ski_area,skiing,public,,46.0431238,11.0693398,OpenStreetMap,022205,TRENTO
+fac_0328,Canalon Variante Gare,ski_area,skiing,public,,46.0347281,11.0582638,OpenStreetMap,022205,TRENTO
+fac_0329,Sports Centre (Sant'Orsola Terme),sports_centre,multi,public,,46.1090606,11.3011924,OpenStreetMap,022168,SANT'ORSOLA TERME
+fac_0330,Palestra Istituto Curie,sports_centre,multi,public,,46.0610854,11.2444195,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0331,Skiweg lo Scoiattolo,ski_area,skiing,public,,46.1436665,11.0146322,OpenStreetMap,022248,VALLELAGHI
+fac_0332,Nuvola Rossa,ski_area,skiing,public,,46.1539284,11.0445606,OpenStreetMap,022081,FAI DELLA PAGANELLA
+fac_0333,Olimpionica 2,ski_area,skiing,public,,46.1465026,11.0227397,OpenStreetMap,022248,VALLELAGHI
+fac_0334,Palestra comunale,sports_centre,soccer;tennis,public,,46.0667234,11.5010417,OpenStreetMap,022171,SCURELLE
+fac_0335,Sanba Basketball outdoor court,pitch,basketball,public,https://www.operauni.tn.it/cms-01.00/articolo.asp?IDcms=2978&s=122&l=,46.0478447,11.1329327,OpenStreetMap,022205,TRENTO
+fac_0336,Istituto di Istruzione Martino Martini,track,running,public,,46.2181896,11.0941597,OpenStreetMap,022117,MEZZOLOMBARDO
+fac_0337,Track (Predaia),track,athletics,public,,46.3520544,11.0933219,OpenStreetMap,022230,PREDAIA
+fac_0338,Track (Predaia),track,athletics,public,,46.3223514,11.0695302,OpenStreetMap,022230,PREDAIA
+fac_0339,Cortile Grumes,pitch,volleyball,public,,46.221203,11.294065,OpenStreetMap,022235,ALTAVALLE
+fac_0340,Track (Vallelaghi),track,athletics,public,,46.0789283,11.0019147,OpenStreetMap,022248,VALLELAGHI
+fac_0341,Area Verde,pitch,soccer,public,,46.4045136,11.0953598,OpenStreetMap,022071,DAMBEL
+fac_0342,Track (Riva Del Garda),track,athletics,public,,45.8969206,10.8473028,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0343,CDA Lagorai,sports_centre,climbing;running,public,,46.0528089,11.523074,OpenStreetMap,022240,CASTEL IVANO
+fac_0344,Centro sportivo Villa Agnedo,sports_centre,multi,public,,46.0526699,11.5225426,OpenStreetMap,022240,CASTEL IVANO
+fac_0345,Campo da calcetto sintetico,pitch,soccer,public,,46.3205731,11.0962144,OpenStreetMap,022230,PREDAIA
+fac_0346,Sports Centre (Cembra Lisignago),sports_centre,equestrian,public,,46.19852,11.2031921,OpenStreetMap,022241,CEMBRA LISIGNAGO
+fac_0347,Poligono di tiro di Strigno,sports_centre,shooting,public,https://tsnstrigno.it/,46.0666496,11.531846,OpenStreetMap,022240,CASTEL IVANO
+fac_0348,Stadium (Pergine Valsugana),stadium,athletics,public,,46.0715945,11.2332726,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0349,Tennis,pitch,tennis,public,,46.4851081,11.7992127,OpenStreetMap,022039,CANAZEI-CIANACEI
+fac_0350,Track (Moena),track,athletics,public,,46.3663791,11.6481619,OpenStreetMap,022118,MOENA
+fac_0351,Campo Scuola Rolly Marchi,ski_area,skiing,public,,46.1610903,11.0507424,OpenStreetMap,022081,FAI DELLA PAGANELLA
+fac_0352,Snowpark Dosson,ski_area,skiing,public,,46.1520115,11.0178132,OpenStreetMap,022005,ANDALO
+fac_0353,Sports Centre (Malè),sports_centre,ice_hockey;ice_skating,public,,46.3470319,10.9168666,OpenStreetMap,022110,MALÈ
+fac_0354,Flying Park,other,climbing_adventure,public,,46.3495614,10.9227772,OpenStreetMap,022110,MALÈ
+fac_0355,Track (Telve),track,athletics,public,,46.0695906,11.4775199,OpenStreetMap,022188,TELVE
+fac_0356,Shaka Surf Center,sports_centre,multi,public,,45.8620346,10.8753305,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0357,Mini Golf - Pit Pat,golf_course,unknown,public,,45.8737627,10.8735106,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0358,Acquacenter Val di Sole,swimming_pool,swimming,customers,https://www.acquacentermale.com/,46.3514042,10.916784,OpenStreetMap,022110,MALÈ
+fac_0359,Piscina Comunale di Spiazzo,swimming_pool,swimming,public,,46.1045944,10.7422712,OpenStreetMap,022179,SPIAZZO
+fac_0360,Dolaondes,swimming_pool,unknown,public,https://www.dolaondes.it/,46.4750415,11.7707714,OpenStreetMap,022039,CANAZEI-CIANACEI
+fac_0361,Stadio del ghiaccio Gianmario Scola,sports_centre,ice_hockey,public,,46.4619658,11.7846016,OpenStreetMap,022039,CANAZEI-CIANACEI
+fac_0362,Stadium (Dimaro Folgarida),stadium,unknown,public,,46.3266351,10.8811478,OpenStreetMap,022233,DIMARO FOLGARIDA
+fac_0363,Parete del Limarò,climbing_site,climbing,public,,46.0479081,10.946198,OpenStreetMap,022243,MADRUZZO
+fac_0364,Skiweg Fossadei - Cioca 2,ski_area,skiing,public,,46.1728349,10.7983049,OpenStreetMap,022143,PINZOLO
+fac_0365,Fitness Centre (Ala),fitness_centre,calisthenics,public,,45.7540757,10.9999105,OpenStreetMap,022001,ALA
+fac_0366,Ice Kart,track,motors,public,,46.1612819,11.0005755,OpenStreetMap,022005,ANDALO
+fac_0367,Stadio del salto Giuseppe Dal Ben,stadium,ski_jumping,public,,46.3296236,11.6036351,OpenStreetMap,022147,PREDAZZO
+fac_0368,Circolo Vela Arco,sports_centre,multi,public,,45.8752332,10.8687654,OpenStreetMap,022006,ARCO
+fac_0369,Campo bocce Lundo,pitch,boules,public,,46.0126517,10.8849515,OpenStreetMap,022228,COMANO TERME
+fac_0370,Track (Trento),track,athletics,public,,46.0629615,11.1200987,OpenStreetMap,022205,TRENTO
+fac_0371,Track (Trento),track,athletics,public,,46.0630224,11.1207164,OpenStreetMap,022205,TRENTO
+fac_0372,Palestra,fitness_centre,fitness,public,,46.0452047,11.550536,OpenStreetMap,022130,OSPEDALETTO
+fac_0373,Circolo Bocce,sports_centre,boules,public,,46.1512086,11.098581,OpenStreetMap,022251,TERRE D'ADIGE
+fac_0374,Upper - San Siro,climbing_site,climbing,public,,46.0270762,10.9718853,OpenStreetMap,022243,MADRUZZO
+fac_0375,Dosso Larici,ski_area,skiing,public,,46.1478836,11.0402459,OpenStreetMap,022081,FAI DELLA PAGANELLA
+fac_0376,Track (Rovereto),track,running,public,,45.9014282,11.0368838,OpenStreetMap,022161,ROVERETO
+fac_0377,Le Cogole,ski_area,skiing,public,,45.9569426,11.2884577,OpenStreetMap,022102,LAVARONE
+fac_0378,Baby,ski_area,skiing,public,,45.9591178,11.3140117,OpenStreetMap,022109,LUSERNA-LUSÉRN
+fac_0379,Skiweg Laghetto,ski_area,skiing,public,,45.956644,11.2956427,OpenStreetMap,022102,LAVARONE
+fac_0380,Lait primi passi 1-2,ski_area,skiing,public,,45.9596761,11.3146471,OpenStreetMap,022109,LUSERNA-LUSÉRN
+fac_0381,Skiweg Vivaio,ski_area,skiing,public,,45.9561101,11.2977545,OpenStreetMap,022102,LAVARONE
+fac_0382,Skiweg Vivaio,ski_area,skiing,public,,45.9570935,11.2942443,OpenStreetMap,022102,LAVARONE
+fac_0383,SurfSegnana,other,windsurfing,public,https://www.surfsegnana.it/,45.8738159,10.8670256,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0384,Circolo Vela Torbole,sports_centre,sailing,public,https://www.circolovelatorbole.com/,45.8625395,10.875882,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0385,Circolo Surf Torbole,sports_centre,windsurfing,public,https://www.circolosurftorbole.com/,45.8702269,10.8732231,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0386,Palestra di Roccia Sasias,climbing_site,climbing,public,,46.3807386,10.9599299,OpenStreetMap,022033,CALDES
+fac_0387,Ranch Unterstol - Sosta Cavalli,horse_riding,equestrian,public,,46.1308249,11.3648736,OpenStreetMap,022133,PALÙ DEL FERSINA-PALAI EN BERSNTOL
+fac_0388,Forest Park,other,climbing_adventure,public,https://www.funiviemolveno.it/pradel/forest-park/,46.1525861,10.9637774,OpenStreetMap,022120,MOLVENO
+fac_0389,La Gola,climbing_site,climbing,public,,46.0595994,10.9612606,OpenStreetMap,022243,MADRUZZO
+fac_0390,Falesia La Gola - Pezzent Area,climbing_site,climbing,public,,46.0593264,10.9670808,OpenStreetMap,022243,MADRUZZO
+fac_0391,AC Fassa,sports_centre,soccer;tennis,public,,46.4164796,11.6779237,OpenStreetMap,022250,SAN GIOVANNI DI FASSA-SÈN JAN
+fac_0392,Campo sportivo Oratorio Castello Tesino,pitch,soccer,public,,46.0623966,11.6329279,OpenStreetMap,022048,CASTELLO TESINO
+fac_0393,Parete Corno di Bo,climbing_site,climbing,public,,45.8491894,10.8639515,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0394,Sports Centre (Altopiano Della Vigolana),sports_centre,table_tennis,public,,45.968639,11.2204873,OpenStreetMap,022236,ALTOPIANO DELLA VIGOLANA
+fac_0395,BTS Arena,stadium,volleyball;basketball,public,,46.0409657,11.1227473,OpenStreetMap,022205,TRENTO
+fac_0396,Maccani Ice Arena,ice_rink,ice_hockey,public,,46.0417009,11.1227912,OpenStreetMap,022205,TRENTO
+fac_0397,Sghirlat,ski_area,skiing,public,,46.2845983,10.8228427,OpenStreetMap,022064,COMMEZZADURA
+fac_0398,Busatte,sports_centre,boules,public,,45.8649722,10.88189,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0399,campo da tennis,pitch,tennis,public,,46.0619089,11.630829,OpenStreetMap,022048,CASTELLO TESINO
+fac_0400,campo da bocce,pitch,boules,public,,46.061426,11.6312672,OpenStreetMap,022048,CASTELLO TESINO
+fac_0401,campetto,pitch,soccer,public,,46.0577981,11.6293297,OpenStreetMap,022048,CASTELLO TESINO
+fac_0402,Palestra Comunale,sports_centre,multi,public,,46.0648307,11.6306693,OpenStreetMap,022048,CASTELLO TESINO
+fac_0403,Doss della Pesa / Ometto,ski_area,skiing,public,,46.2817307,10.8209325,OpenStreetMap,022064,COMMEZZADURA
+fac_0404,junction,ski_area,skiing,public,,46.2797975,10.8151461,OpenStreetMap,022064,COMMEZZADURA
+fac_0405,Skiweg Panciana,ski_area,skiing,public,,46.2885335,10.8165165,OpenStreetMap,022114,MEZZANA
+fac_0406,Biancaneve,ski_area,skiing,public,,46.3002025,10.8089141,OpenStreetMap,022114,MEZZANA
+fac_0407,Campo Primi Passi,ski_area,skiing,public,,46.3003501,10.8103061,OpenStreetMap,022114,MEZZANA
+fac_0408,Bamby,ski_area,skiing,public,,46.2894472,10.8493634,OpenStreetMap,022233,DIMARO FOLGARIDA
+fac_0409,Ice Rink (Lavarone),ice_rink,skating,public,,45.9382373,11.2529914,OpenStreetMap,022102,LAVARONE
+fac_0410,Compagnia Arcieri Altopiano di Pinè,pitch,archery,public,,46.127175,11.2522539,OpenStreetMap,022009,BASELGA DI PINÈ
+fac_0411,Decollo VoloLiberoTrentino,pitch,free_flying,public,,46.0416814,11.3170197,OpenStreetMap,022104,LEVICO TERME
+fac_0412,Sports Centre (Dro),sports_centre,running,public,,46.0129836,10.9358962,OpenStreetMap,022079,DRO
+fac_0413,Crossodromo Il Ciclamino,sports_centre,motors,public,,46.0107755,10.9332319,OpenStreetMap,022079,DRO
+fac_0414,Campo di Tamburello,pitch,tamburello,public,,45.8701832,10.9781245,OpenStreetMap,022123,MORI
+fac_0415,Centro sportivo Molini,sports_centre,multi,public,,46.0770316,11.4491633,OpenStreetMap,022202,TORCEGNO
+fac_0416,X Rafting,sports_centre,canoe;rafting,public,,46.3149446,10.7960813,OpenStreetMap,022114,MEZZANA
+fac_0417,Falesia del Calvario,climbing_site,climbing,public,,45.9265916,10.8841931,OpenStreetMap,022006,ARCO
+fac_0418,L'Orto,climbing_site,climbing,public,,45.9313958,10.8787563,OpenStreetMap,022006,ARCO
+fac_0419,Via Boomerang,climbing_site,climbing,public,,45.9910614,10.9052466,OpenStreetMap,022079,DRO
+fac_0420,Golf Course (Molveno),golf_course,unknown,public,,46.1395624,10.9629504,OpenStreetMap,022120,MOLVENO
+fac_0421,Campo di calcio della parrocchia di Canale,pitch,soccer,public,,46.0420742,11.228635,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0422,Track (Borgo Valsugana),track,athletics,public,,46.0539659,11.4600663,OpenStreetMap,022022,BORGO VALSUGANA
+fac_0423,Ice Stadium,pitch,climbing,public,www.daoneicemaster.it,45.9756312,10.5493475,OpenStreetMap,022232,VALDAONE
+fac_0424,Boulder Park La Plana,climbing_site,climbing,public,https://www.valdaonexperience.it/boulder/boulder-park-la-plana/,45.9837842,10.5291343,OpenStreetMap,022232,VALDAONE
+fac_0425,Minigolf,golf_course,unknown,public,https://www.hotelsayonara.tn.it/,45.9170655,11.1865954,OpenStreetMap,022087,FOLGARIA
+fac_0426,Campo da Pallavolo,pitch,volleyball,public,,45.739859,11.0648863,OpenStreetMap,022001,ALA
+fac_0427,Campo da Basket,pitch,basketball,public,,45.7384549,11.0657281,OpenStreetMap,022001,ALA
+fac_0428,Trepin Paradise,climbing_site,climbing,public,,46.2479956,10.5952367,OpenStreetMap,022213,VERMIGLIO
+fac_0429,Parco bici kart Panchià - bike-kart & trike,other,motors,public,,46.2841929,11.5505159,OpenStreetMap,022134,PANCHIÀ
+fac_0430,Palestra scuole elementari Baselga di Pinè,sports_centre,multi,public,,46.1310456,11.2408139,OpenStreetMap,022009,BASELGA DI PINÈ
+fac_0431,Campo da calcio di Lon,pitch,soccer,public,,46.0865317,10.9913418,OpenStreetMap,022248,VALLELAGHI
+fac_0432,Area 51 - Nikolas Tesla,climbing_site,climbing,public,,45.9794818,10.9472922,OpenStreetMap,022079,DRO
+fac_0433,Area 51,climbing_site,climbing,public,,45.977657,10.9466071,OpenStreetMap,022079,DRO
+fac_0434,campo da basket Luigi Einaudi,pitch,basketball,public,,46.0527926,11.1259486,OpenStreetMap,022205,TRENTO
+fac_0435,Masso Lorenzo,climbing_site,climbing,public,,45.9916291,10.9261872,OpenStreetMap,022079,DRO
+fac_0436,Masso Elena,climbing_site,climbing,public,,45.9913552,10.9257076,OpenStreetMap,022079,DRO
+fac_0437,Piscina comunale di Strigno,sports_centre,swimming,public,,46.0665233,11.5304996,OpenStreetMap,022240,CASTEL IVANO
+fac_0438,Campo di bocce,pitch,boules,public,,46.0618305,10.9910242,OpenStreetMap,022248,VALLELAGHI
+fac_0439,Palestra di roccia Rita e Giorgio Graffer,climbing_site,climbing,public,,46.0406286,11.0557115,OpenStreetMap,022205,TRENTO
+fac_0440,Ferrata Alfredo Benini,climbing_site,climbing,restricted,,46.1866005,10.8998614,OpenStreetMap,022247,TRE VILLE
+fac_0441,Track (Cles),track,athletics,public,,46.3683015,11.0333325,OpenStreetMap,022062,CLES
+fac_0442,Track (Porte Di Rendena),track,unknown,public,,46.0763716,10.7187116,OpenStreetMap,022244,PORTE DI RENDENA
+fac_0443,Track (Ledro),track,unknown,public,,45.8950777,10.7211511,OpenStreetMap,022229,LEDRO
+fac_0444,Sports Centre (Predazzo),sports_centre,equestrian,public,,46.2996353,11.5985778,OpenStreetMap,022147,PREDAZZO
+fac_0445,Horse Riding (Trento),horse_riding,equestrian,public,,46.1167064,11.1111186,OpenStreetMap,022205,TRENTO
+fac_0446,Track (Borgo Valsugana),track,athletics,public,,46.0522155,11.457441,OpenStreetMap,022022,BORGO VALSUGANA
+fac_0447,Campetto dell'oratorio,pitch,soccer,public,,45.7553683,11.0048641,OpenStreetMap,022001,ALA
+fac_0448,La Bellezza della Venere,climbing_site,climbing,public,,45.9749598,10.9143835,OpenStreetMap,022079,DRO
+fac_0449,Gino Gianna,climbing_site,climbing,public,,45.9953472,10.9162984,OpenStreetMap,022079,DRO
+fac_0450,Man Ilia,climbing_site,climbing,public,,45.9956345,10.9165713,OpenStreetMap,022079,DRO
+fac_0451,Celva,climbing_site,climbing,public,,46.072719,11.1845902,OpenStreetMap,022205,TRENTO
+fac_0452,Celva,climbing_site,climbing,public,,46.072752,11.1841729,OpenStreetMap,022205,TRENTO
+fac_0453,Vecchia Falesia di Lert,climbing_site,climbing,public,,45.9897372,10.5322144,OpenStreetMap,022232,VALDAONE
+fac_0454,Stadio comunale,sports_centre,soccer,public,,46.1528503,10.7590597,OpenStreetMap,022143,PINZOLO
+fac_0455,Palestra Comunale,sports_centre,athletics,public,,46.1514547,11.7340035,OpenStreetMap,022038,CANAL SAN BOVO
+fac_0456,Wild Ranch,horse_riding,equestrian,public,https://www.facebook.com/wildranch.valledelvanoi/?locale=it_IT,46.1686158,11.7057897,OpenStreetMap,022038,CANAL SAN BOVO
+fac_0457,Track (Albiano),track,athletics,public,,46.1446313,11.1857402,OpenStreetMap,022002,ALBIANO
+fac_0458,Sporting Center,sports_centre,tennis,public,,46.3109984,11.6082545,OpenStreetMap,022147,PREDAZZO
+fac_0459,Minigolf Predazzo,golf_course,golf,public,,46.3108956,11.6160131,OpenStreetMap,022147,PREDAZZO
+fac_0460,Centro Culturale Sportivo Franchetti Gastone,sports_centre,running,public,,45.8936794,10.8416041,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0461,Piscina Comunale,swimming_pool,unknown,public,,46.0484841,11.408477,OpenStreetMap,022156,RONCEGNO TERME
+fac_0462,Falesia di Palù,climbing_site,climbing,public,http://www.trentinoexperience.net/d-arr_sport_FALESIE_164.htm,46.0085412,11.6591297,OpenStreetMap,022095,GRIGNO
+fac_0463,Track (Avio),track,athletics,public,,45.7382736,10.9470154,OpenStreetMap,022007,AVIO
+fac_0464,Falesia Makkiodromo,climbing_site,climbing,public,,46.0947685,11.1510147,OpenStreetMap,022205,TRENTO
+fac_0465,Centro Fondo Viote,sports_centre,bobsleigh,public,,46.0205649,11.0422601,OpenStreetMap,022205,TRENTO
+fac_0466,campo calcetto/tennis,pitch,soccer,public,,46.4076156,10.814203,OpenStreetMap,022150,RABBI
+fac_0467,Maneggio Dallapiccola,sports_centre,equestrian,public,,46.1462179,11.2683705,OpenStreetMap,022009,BASELGA DI PINÈ
+fac_0468,Val Scodella,climbing_site,climbing,public,,45.8716104,11.0382399,OpenStreetMap,022161,ROVERETO
+fac_0469,Falesia di Cavalese,climbing_site,climbing,public,,46.2917587,11.4663578,OpenStreetMap,022050,CAVALESE
+fac_0470,Palestra di Spiazzo,fitness_centre,fitness,public,,46.1033101,10.7405762,OpenStreetMap,022179,SPIAZZO
+fac_0471,Maneggio,horse_riding,equestrian,public,,46.1150099,11.2593067,OpenStreetMap,022009,BASELGA DI PINÈ
+fac_0472,Campo Sant'Agnese,pitch,soccer,public,,46.1065319,11.1845173,OpenStreetMap,022061,CIVEZZANO
+fac_0473,Break Point Golf Club ASD,golf_course,golf,public,,46.0702229,11.2273478,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0474,Campo da beach,pitch,beachvolleyball,public,,46.1499762,11.2767282,OpenStreetMap,022009,BASELGA DI PINÈ
+fac_0475,Falesia Le Piazzole,climbing_site,climbing,public,,45.931549,10.8603779,OpenStreetMap,022006,ARCO
+fac_0476,Falesia Family San Martino,climbing_site,climbing,public,https://maps.gardatrentino.it/it/tour/arrampicata/falesia-family-san-martino-17-itinerari-da-3a-al-6b/15370339/,45.9274913,10.900272,OpenStreetMap,022006,ARCO
+fac_0477,Falesia FuturAmpola,climbing_site,climbing,public,,45.8588111,10.6366096,OpenStreetMap,022229,LEDRO
+fac_0478,Palestra Comunale,sports_centre,multi,public,,46.3364405,11.0499269,OpenStreetMap,022249,VILLE D'ANAUNIA
+fac_0479,Skate Park,pitch,skateboard,public,,46.1568699,10.7555696,OpenStreetMap,022143,PINZOLO
+fac_0480,Climax,climbing_site,climbing,public,,46.0699815,10.9793481,OpenStreetMap,022248,VALLELAGHI
+fac_0481,Pit lane,track,motors,public,,45.9926688,11.1208459,OpenStreetMap,022205,TRENTO
+fac_0482,Val Scodella,climbing_site,climbing,public,,45.8722891,11.0406384,OpenStreetMap,022161,ROVERETO
+fac_0483,Palestra istituto Rosmini,sports_centre,multi,public,,46.064835,11.1297612,OpenStreetMap,022205,TRENTO
+fac_0484,Palestra Trim,fitness_centre,fitness,public,,46.0542905,11.1330226,OpenStreetMap,022205,TRENTO
+fac_0485,Centro sportivo comunale,sports_centre,multi,public,,45.9847434,11.2681451,OpenStreetMap,022034,CALDONAZZO
+fac_0486,"Centro Sportivo ""Don Onorio Spada""",sports_centre,boules;multi;skateboard,public,,46.0515734,11.1441862,OpenStreetMap,022205,TRENTO
+fac_0487,Euromix Motors - Off-road Experience,sports_centre,motors,public,,46.26783,11.0270627,OpenStreetMap,022037,CAMPODENNO
+fac_0488,Crossodromo di Coredo,sports_centre,motors,public,,46.354301,11.0772917,OpenStreetMap,022230,PREDAIA
+fac_0489,Fitness Centre (Trento),fitness_centre,calisthenics,public,,46.0950213,11.1185737,OpenStreetMap,022205,TRENTO
+fac_0490,Luigi Negrelli,sports_centre,athletics,public,,45.8960031,11.0442803,OpenStreetMap,022161,ROVERETO
+fac_0491,Pista 1 (SX),ski_area,skiing,public,,46.0287772,10.7322897,OpenStreetMap,022239,BORGO LARES
+fac_0492,Pista 2 (DX),ski_area,skiing,public,,46.0278874,10.733372,OpenStreetMap,022239,BORGO LARES
+fac_0493,Palestra San Giovanni Bosco,sports_centre,gymnastics;climbing,public,,45.8940444,11.0418462,OpenStreetMap,022161,ROVERETO
+fac_0494,M.K. Gandhi,fitness_centre,multi,public,,45.9054237,11.0444185,OpenStreetMap,022161,ROVERETO
+fac_0495,Falesia Tradpel,climbing_site,climbing,public,,46.0912527,11.1611411,OpenStreetMap,022205,TRENTO
+fac_0496,Millegrobbe,sports_centre,skiing,public,,45.935989,11.3201384,OpenStreetMap,022102,LAVARONE
+fac_0497,Campo sportivo di Torchio,pitch,soccer,public,,46.0903147,11.1980651,OpenStreetMap,022061,CIVEZZANO
+fac_0498,Velodromo,track,cycling;running,public,,46.3444184,11.0280604,OpenStreetMap,022062,CLES
+fac_0499,Mattatoio,climbing_site,climbing,public,,46.0793287,11.1667556,OpenStreetMap,022205,TRENTO
+fac_0500,Sports Centre (Cavareno),sports_centre,cycling;running;tennis,public,,46.405068,11.1380017,OpenStreetMap,022051,CAVARENO
+fac_0501,Falesia Di Cisterna,climbing_site,climbing,public,,45.8798419,11.1009832,OpenStreetMap,022161,ROVERETO
+fac_0502,Climbing Stadium Arco Rock,sports_centre,climbing,public,https://www.mountime.com/en/climbing-stadium-arco-rock-master.html,45.9233562,10.8906998,OpenStreetMap,022006,ARCO
+fac_0503,Falesia Family San Martino,climbing_site,climbing,public,https://maps.gardatrentino.it/it/tour/arrampicata/falesia-family-san-martino-17-itinerari-da-3a-al-6b/15370339/,45.9278537,10.900303,OpenStreetMap,022006,ARCO
+fac_0504,Lupetto,ski_area,skiing,public,,46.1443338,11.0061118,OpenStreetMap,022248,VALLELAGHI
+fac_0505,Campo sportivo,sports_centre,multi,public,,46.3017669,10.8654572,OpenStreetMap,022233,DIMARO FOLGARIDA
+fac_0506,Golf Course (San Giovanni Di Fassa-Sèn Jan),golf_course,unknown,public,,46.4235458,11.6782803,OpenStreetMap,022250,SAN GIOVANNI DI FASSA-SÈN JAN
+fac_0507,Sports Centre (Predazzo),sports_centre,athletics;running;skateboard,public,,46.3010898,11.5994431,OpenStreetMap,022147,PREDAZZO
+fac_0508,Campo polivalente,pitch,basketball;volleyball,public,,46.124965,11.1166987,OpenStreetMap,022205,TRENTO
+fac_0509,G. Veronesi,sports_centre,multi,public,,45.8921429,11.0353079,OpenStreetMap,022161,ROVERETO
+fac_0510,Damiano Chiesa,fitness_centre,multi,public,,45.8901609,11.0366093,OpenStreetMap,022161,ROVERETO
+fac_0511,Bocciodromo,pitch,boules,public,,45.8898488,11.0361386,OpenStreetMap,022161,ROVERETO
+fac_0512,Falesia Martino Giovannini - Rizzolaga,climbing_site,climbing,public,,46.1504814,11.2680231,OpenStreetMap,022009,BASELGA DI PINÈ
+fac_0513,Track (Pergine Valsugana),track,cycling,public,,46.0570833,11.2465009,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0514,Track (Pergine Valsugana),track,cycling,public,,46.0576877,11.2469536,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0515,Track (Pergine Valsugana),track,cycling,public,,46.0577581,11.2468951,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0516,Track (Pergine Valsugana),track,cycling,public,,46.0570842,11.2470156,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0517,Track (Pergine Valsugana),track,cycling,public,,46.0575723,11.2465628,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0518,Campo da Basket,pitch,basketball,public,,45.9620031,10.9097216,OpenStreetMap,022079,DRO
+fac_0519,Falesia Dimenticata,climbing_site,climbing,public,,46.0653061,10.9115439,OpenStreetMap,022231,SAN LORENZO DORSINO
+fac_0520,Campo sportivo sintetico di San Martino,pitch,soccer,public,,46.2618099,11.7968244,OpenStreetMap,022245,PRIMIERO SAN MARTINO DI CASTROZZA
+fac_0521,Cavalcailvento,horse_riding,equestrian,public,,45.9973212,10.9695924,OpenStreetMap,022053,CAVEDINE
+fac_0522,Corna dal Vescov,climbing_site,climbing,public,https://www.caisatstoro.it/index.php/strumenti/palestra-corna-del-vescov,45.8379889,10.5691253,OpenStreetMap,022183,STORO
+fac_0523,Centro Sportivo Paradiso,pitch,volleyball,public,,45.8894836,11.011805,OpenStreetMap,022098,ISERA
+fac_0524,Golf Course (Campitello Di Fassa-Ciampedel),golf_course,unknown,public,,46.4760949,11.7465941,OpenStreetMap,022036,CAMPITELLO DI FASSA-CIAMPEDEL
+fac_0525,Sports Centre (Levico Terme),sports_centre,tennis,public,,46.0170349,11.2904123,OpenStreetMap,022104,LEVICO TERME
+fac_0526,Parete dell'Ir Inferiore,climbing_site,climbing,public,,45.9185095,10.9148496,OpenStreetMap,022006,ARCO
+fac_0527,Parete dell'Ir Superiore,climbing_site,climbing,public,,45.9186823,10.9188858,OpenStreetMap,022006,ARCO
+fac_0528,"Parco di arrampicata ""Limarock""",climbing_site,climbing,public,,46.0607887,10.9252807,OpenStreetMap,022243,MADRUZZO
+fac_0529,Limarò,climbing_site,climbing,public,,46.0474486,10.9461358,OpenStreetMap,022243,MADRUZZO
+fac_0530,Diretta Prà Alpesina,ski_area,skiing,public,,45.7611833,10.8738532,OpenStreetMap,022007,AVIO
+fac_0531,"Circolo Tennis ""Umberto Grillo"" Le Arcade",sports_centre,tennis,public,,46.0521196,11.1204531,OpenStreetMap,022205,TRENTO
+fac_0532,Ice Rink (Primiero San Martino Di Castrozza),ice_rink,ice_skating,public,,46.1730079,11.831029,OpenStreetMap,022245,PRIMIERO SAN MARTINO DI CASTROZZA
+fac_0533,Excalibur,climbing_site,climbing,public,,45.9600614,10.9345931,OpenStreetMap,022078,DRENA
+fac_0534,Campo Padel,pitch,padel,public,,46.1543853,10.7595755,OpenStreetMap,022143,PINZOLO
+fac_0535,Golf Course (Baselga Di Pinè),golf_course,unknown,public,,46.111885,11.2339581,OpenStreetMap,022009,BASELGA DI PINÈ
+fac_0536,Track (Riva Del Garda),track,running,public,,45.8829519,10.8509563,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0537,Track (Riva Del Garda),track,running,public,,45.8827157,10.8513908,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0538,Centro Sportivo Fiana,fitness_centre,fitness,public,,46.0005053,10.6956708,OpenStreetMap,022246,SELLA GIUDICARIE
+fac_0539,Centro Relife,fitness_centre,fitness,public,,46.0658703,11.1319097,OpenStreetMap,022205,TRENTO
+fac_0540,Juta Wellness Center,fitness_centre,fitness,public,,46.0677131,11.1256533,OpenStreetMap,022205,TRENTO
+fac_0541,Track (Arco),track,running,public,,45.9142107,10.8872469,OpenStreetMap,022006,ARCO
+fac_0542,Sports Centre (Arco),sports_centre,athletics;running;soccer,public,,45.9153189,10.8870996,OpenStreetMap,022006,ARCO
+fac_0543,Track (Arco),track,running,public,,45.924523,10.8915992,OpenStreetMap,022006,ARCO
+fac_0544,Track (Arco),track,running,public,,45.9245807,10.8917639,OpenStreetMap,022006,ARCO
+fac_0545,Track (Arco),track,running,public,,45.9245418,10.8916647,OpenStreetMap,022006,ARCO
+fac_0546,Track (Arco),track,running,public,,45.9245277,10.8916602,OpenStreetMap,022006,ARCO
+fac_0547,Track (Arco),track,running,public,,45.9245131,10.8916553,OpenStreetMap,022006,ARCO
+fac_0548,Track (Arco),track,running,public,,45.9244982,10.8916504,OpenStreetMap,022006,ARCO
+fac_0549,Track (Arco),track,running,public,,45.9244844,10.8916442,OpenStreetMap,022006,ARCO
+fac_0550,Track (Arco),track,running,public,,45.9245703,10.8917797,OpenStreetMap,022006,ARCO
+fac_0551,Campo Sportivo Baone,sports_centre,multi,public,,45.9202578,10.8663742,OpenStreetMap,022006,ARCO
+fac_0552,Busatte Adventure,sports_centre,climbing_adventure;cycling;mtb,public,https://busatteadventure.it/,45.8639336,10.8805582,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0553,Falesia Belvedere Sector A,climbing_site,climbing,public,,45.8805674,10.8869872,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0554,Falesia Belvedere Sector B,climbing_site,climbing,public,,45.8807838,10.8879426,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0555,Spina,climbing_site,climbing,public,,46.0738756,11.1819826,OpenStreetMap,022205,TRENTO
+fac_0556,Spina,climbing_site,climbing,public,,46.0738712,11.1820473,OpenStreetMap,022205,TRENTO
+fac_0557,Palazzetto dello Sport,pitch,multi,public,,45.9930611,11.260297,OpenStreetMap,022034,CALDONAZZO
+fac_0558,Sghirlat,ski_area,skiing,public,,46.2825745,10.8245125,OpenStreetMap,022064,COMMEZZADURA
+fac_0559,Centro sportivo Fucine,sports_centre,multi;rugby;soccer,public,,45.8837038,11.0295352,OpenStreetMap,022161,ROVERETO
+fac_0560,Circolo Tennis Baldresca,sports_centre,archery;boxing;tennis,public,,45.8808788,11.0302597,OpenStreetMap,022161,ROVERETO
+fac_0561,Circolo tennis Baldresca,sports_centre,tennis,public,,45.8799672,11.0297225,OpenStreetMap,022161,ROVERETO
+fac_0562,Tiro a segno nazionale,sports_centre,shooting,public,https://www.tsnrovereto.it/,45.8824779,11.0295917,OpenStreetMap,022161,ROVERETO
+fac_0563,Centro Natatorio Comunale,sports_centre,swimming,public,,45.8842707,11.0349842,OpenStreetMap,022161,ROVERETO
+fac_0564,La Quiete Resort,swimming_pool,swimming,customers,,46.3972553,11.1238085,OpenStreetMap,022155,ROMENO
+fac_0565,B: Durro - Falesia Croz de la niere,climbing_site,climbing,public,,46.0461726,10.750305,OpenStreetMap,022247,TRE VILLE
+fac_0566,Noriglio,climbing_site,climbing,public,,45.889534,11.0589033,OpenStreetMap,022161,ROVERETO
+fac_0567,Falesia di Traole,climbing_site,climbing,public,,45.8679902,10.8972702,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0568,Sports Centre (Baselga Di Pinè),sports_centre,equestrian,public,,46.1103334,11.2468633,OpenStreetMap,022009,BASELGA DI PINÈ
+fac_0569,Parete Artificiale Malga Bissina,climbing_site,climbing,public,,46.0535267,10.5170827,OpenStreetMap,022232,VALDAONE
+fac_0570,"falesia Avisio, settore B",climbing_site,climbing,public,,46.2011654,11.2518856,OpenStreetMap,022235,ALTAVALLE
+fac_0571,"falesia Avisio, settore A",climbing_site,climbing,public,,46.2001061,11.2536481,OpenStreetMap,022172,SEGONZANO
+fac_0572,Palestra Franco Marta (Fiamme gialle),climbing_site,climbing,public,,46.2946012,11.7890754,OpenStreetMap,022245,PRIMIERO SAN MARTINO DI CASTROZZA
+fac_0573,Cosmic bowling,other,10pin,public,,46.0082374,11.2908876,OpenStreetMap,022104,LEVICO TERME
+fac_0574,Golf Course (Cavalese),golf_course,unknown,public,,46.2895423,11.4793964,OpenStreetMap,022050,CAVALESE
+fac_0575,Biolago del Tesino,swimming_pool,swimming,public,,46.0577308,11.6300453,OpenStreetMap,022048,CASTELLO TESINO
+fac_0576,Falesia di Brevine,climbing_site,climbing,public,,46.0314142,10.7213896,OpenStreetMap,022199,TIONE DI TRENTO
+fac_0577,Aqualido Ronzone,swimming_pool,unknown,public,https://www.aqualido.it/,46.423297,11.1562548,OpenStreetMap,022159,RONZONE
+fac_0578,Skate Park Ceniga,pitch,skateboard,public,,45.9482704,10.9020622,OpenStreetMap,022079,DRO
+fac_0579,Golf Course (Andalo),golf_course,unknown,public,,46.1712929,11.0050017,OpenStreetMap,022005,ANDALO
+fac_0580,Cresta della Libertà,climbing_site,climbing,public,,45.7359253,11.1754648,OpenStreetMap,022210,VALLARSA
+fac_0581,Muro dei 70 scalini,climbing_site,climbing,public,,46.0800813,11.1747946,OpenStreetMap,022061,CIVEZZANO
+fac_0582,Spiaggia dei Sabbioni,swimming_pool,swimming,public,,45.8812163,10.8488633,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0583,Spiaggia dei Pini,swimming_pool,swimming,public,,45.8814839,10.8470074,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0584,Horse Riding (Isera),horse_riding,equestrian,public,,45.8836828,11.0049406,OpenStreetMap,022098,ISERA
+fac_0585,Piscina Comunale di Predazzo,sports_centre,swimming,customers,,46.3106916,11.6175434,OpenStreetMap,022147,PREDAZZO
+fac_0586,Le Cogole,ski_area,skiing,public,,45.9573546,11.292871,OpenStreetMap,022102,LAVARONE
+fac_0587,"Campo da calcio ""O. Mantovan""",sports_centre,soccer,public,,46.0078897,11.1291308,OpenStreetMap,022205,TRENTO
+fac_0588,Track (Fornace),track,athletics,public,,46.1204814,11.2130948,OpenStreetMap,022089,FORNACE
+fac_0589,Atletica Val di Cembra,other,athletics,public,https://www.atleticavalledicembra.it/,46.1742158,11.1669477,OpenStreetMap,022092,GIOVO
+fac_0590,Campo atletica Masen,sports_centre,athletics;running,public,,46.1729347,11.1666853,OpenStreetMap,022092,GIOVO
+fac_0591,Sports Centre (Sagron Mis),sports_centre,climbing,public,,46.1926074,11.9426483,OpenStreetMap,022164,SAGRON MIS
+fac_0592,Dimensione terzo,climbing_site,climbing,public,,45.9541021,10.9204724,OpenStreetMap,022006,ARCO
+fac_0593,Pump track,track,running,public,,45.9204307,10.8794651,OpenStreetMap,022006,ARCO
+fac_0594,Circolo San Giorgio,sports_centre,multi,public,,45.90084,10.8694337,OpenStreetMap,022006,ARCO
+fac_0595,Campo Sportivo,pitch,unknown,public,,46.2913446,11.0952361,OpenStreetMap,022230,PREDAIA
+fac_0596,A.S.D. Arcieri Virtus,sports_centre,archery;golf,public,,45.9058393,10.8645743,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0597,Centro sportivo Cesare Malossini,sports_centre,soccer;baseball;skateboard,public,,45.898182,10.845346,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0598,Centro Sportivo Mario Lona,sports_centre,multi,public,,46.140335,11.1010308,OpenStreetMap,022103,LAVIS
+fac_0599,Trento Padel,sports_centre,padel,public,,46.1138248,11.1058756,OpenStreetMap,022205,TRENTO
+fac_0600,Track (Primiero San Martino Di Castrozza),track,running,public,,46.1733447,11.8307774,OpenStreetMap,022245,PRIMIERO SAN MARTINO DI CASTROZZA
+fac_0601,Falesia La Scogliera,climbing_site,climbing,public,,46.0006988,10.5225491,OpenStreetMap,022232,VALDAONE
+fac_0602,Sportler,other,soccer;gymnastics;skiing;basketball;fitness,public,https://www.sportler.com,46.067885,11.1238698,OpenStreetMap,022205,TRENTO
+fac_0603,Track (Pergine Valsugana),track,cycling,public,,46.0567176,11.2464968,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0604,Associazione Sportiva Dilettantistica New Life,sports_centre,multi,public,https://www.centrosportivolife.com/,46.0671392,11.1200153,OpenStreetMap,022205,TRENTO
+fac_0605,Pump track,track,cycling,public,,46.105036,10.7431547,OpenStreetMap,022179,SPIAZZO
+fac_0606,Palacurling,sports_centre,curling,public,,46.1762427,11.2118783,OpenStreetMap,022241,CEMBRA LISIGNAGO
+fac_0607,Ice Rink (Peio),ice_rink,ice_skating,public,,46.3575301,10.6893982,OpenStreetMap,022136,PEIO
+fac_0609,Prack,ski_area,skiing,public,,45.9536161,11.2825081,OpenStreetMap,022102,LAVARONE
+fac_0610,Mountain Ride,horse_riding,equestrian,public,,46.0402041,10.7378932,OpenStreetMap,022247,TRE VILLE
+fac_0611,Track (Novella),track,athletics,public,,46.3927901,11.0516271,OpenStreetMap,022253,NOVELLA
+fac_0612,Sant' Antonio,climbing_site,climbing,public,,46.1419983,10.9523982,OpenStreetMap,022120,MOLVENO
+fac_0613,Bus de Vela,climbing_site,climbing,public,,46.0833194,11.0729404,OpenStreetMap,022205,TRENTO
+fac_0614,L'Abisso,climbing_site,climbing,public,,46.0735612,11.1869156,OpenStreetMap,022061,CIVEZZANO
+fac_0615,Falesia Monte Terlago,climbing_site,climbing,public,,46.1170429,11.0366392,OpenStreetMap,022248,VALLELAGHI
+fac_0616,Equitrek,horse_riding,equestrian,public,,46.0417374,10.7334685,OpenStreetMap,022247,TRE VILLE
+fac_0617,Paintball Park Trento,pitch,paintball,public,https://www.paintballtrento.it/,46.0776233,11.0090588,OpenStreetMap,022248,VALLELAGHI
+fac_0618,Il dian,climbing_site,climbing,public,,46.009394,10.9266995,OpenStreetMap,022079,DRO
+fac_0619,Camerette,climbing_site,climbing,public,,46.0188101,10.9346774,OpenStreetMap,022079,DRO
+fac_0620,Murro di Chitarra,climbing_site,climbing,public,,46.0203839,10.9348154,OpenStreetMap,022079,DRO
+fac_0621,Baule,climbing_site,climbing,public,,46.0214431,10.9350286,OpenStreetMap,022079,DRO
+fac_0622,Torre di Pietramurata,climbing_site,climbing,public,,46.0223871,10.9364924,OpenStreetMap,022079,DRO
+fac_0623,Giardino di Nato,climbing_site,climbing,public,,46.0221665,10.9374302,OpenStreetMap,022079,DRO
+fac_0624,Fitness Centre (Rovereto),fitness_centre,fitness,public,,45.8816848,11.0373499,OpenStreetMap,022161,ROVERETO
+fac_0625,Fitness Centre (Rovereto),fitness_centre,fitness,public,,45.9053155,11.0419547,OpenStreetMap,022161,ROVERETO
+fac_0626,Parete Dos Casina - Catullo Detassis,climbing_site,climbing,public,,45.8613734,10.8903492,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0627,Fitness Centre (Caldonazzo),fitness_centre,fitness,public,,46.0048216,11.2625451,OpenStreetMap,022034,CALDONAZZO
+fac_0628,Track (Andalo),track,cycling,public,,46.1716159,11.004042,OpenStreetMap,022005,ANDALO
+fac_0629,Track (Andalo),track,cycling,public,,46.1716564,11.0041059,OpenStreetMap,022005,ANDALO
+fac_0630,Track (Andalo),track,cycling,public,,46.1713468,11.0042149,OpenStreetMap,022005,ANDALO
+fac_0631,Track (Andalo),track,cycling,public,,46.1713496,11.0041798,OpenStreetMap,022005,ANDALO
+fac_0632,Track (Andalo),track,cycling,public,,46.1715713,11.0042614,OpenStreetMap,022005,ANDALO
+fac_0633,Track (Andalo),track,cycling,public,,46.1715818,11.004297,OpenStreetMap,022005,ANDALO
+fac_0634,Montagnoli Adventure Park,sports_centre,climbing_adventure,public,,46.231971,10.8393235,OpenStreetMap,022247,TRE VILLE
+fac_0635,Fitness Centre (Vallelaghi),fitness_centre,fitness,public,,46.096141,11.0467645,OpenStreetMap,022248,VALLELAGHI
+fac_0636,Fitness Centre (Nago-Torbole),fitness_centre,fitness,public,,45.8723377,10.8704449,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0637,Compagnia Arcieri Tridentini Aquila Nera,sports_centre,archery,public,http://arcieritridentini.it/,46.0846755,11.0533428,OpenStreetMap,022205,TRENTO
+fac_0638,Padel Trento Arena,sports_centre,padel,public,,46.0760421,11.1045364,OpenStreetMap,022205,TRENTO
+fac_0639,Track (San Michele All'Adige),track,cycling,public,,46.2123447,11.1478557,OpenStreetMap,022167,SAN MICHELE ALL'ADIGE
+fac_0640,Track (San Michele All'Adige),track,cycling,public,,46.2122764,11.1478451,OpenStreetMap,022167,SAN MICHELE ALL'ADIGE
+fac_0641,Atterraggio Cermis,pitch,free_flying,public,,46.2845313,11.4744392,OpenStreetMap,022050,CAVALESE
+fac_0642,Atterraggio Masi,pitch,free_flying,public,,46.2834495,11.4897607,OpenStreetMap,022050,CAVALESE
+fac_0643,Decollo Paion,pitch,free_flying,public,,46.2428929,11.5031892,OpenStreetMap,022050,CAVALESE
+fac_0644,Track (Pergine Valsugana),track,cycling,public,,46.0563263,11.2467453,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0645,Giardino delle Occasioni Perdute,climbing_site,climbing,public,,46.0726964,10.9800576,OpenStreetMap,022248,VALLELAGHI
+fac_0646,Acquapark Molveno,swimming_pool,swimming,public,,46.1391982,10.9617208,OpenStreetMap,022120,MOLVENO
+fac_0647,Fitness Centre (Porte Di Rendena),fitness_centre,fitness,public,,46.0756796,10.7249779,OpenStreetMap,022244,PORTE DI RENDENA
+fac_0648,Associazione Vela Valle di Ledro,sports_centre,multi,public,https://www.avll.it/,45.8815959,10.7339449,OpenStreetMap,022229,LEDRO
+fac_0649,Sports Centre (Ledro),sports_centre,multi,public,,45.8950795,10.6829813,OpenStreetMap,022229,LEDRO
+fac_0650,Fitness Centre (Cavalese),fitness_centre,fitness,public,,46.2912362,11.4601879,OpenStreetMap,022050,CAVALESE
+fac_0651,Calzà Performance Horses,horse_riding,equestrian,public,https://calzaperformancehorses.it/,45.894818,10.8892951,OpenStreetMap,022006,ARCO
+fac_0652,Pratisaiano,horse_riding,equestrian,public,https://pratisaiano.it/,45.8985448,10.8931849,OpenStreetMap,022006,ARCO
+fac_0653,Campo Sportivo Oltresarca,sports_centre,multi,public,,45.9192245,10.906125,OpenStreetMap,022006,ARCO
+fac_0654,Istituto di Istruzione Martino Martini,fitness_centre,multi,public,https://www.martinomartini.eu/,46.2179581,11.0941878,OpenStreetMap,022117,MEZZOLOMBARDO
+fac_0655,Sports Centre (Trento),sports_centre,athletics;multi,public,,46.0415199,11.1384835,OpenStreetMap,022205,TRENTO
+fac_0656,Lavaman Variante,ski_area,skiing,public,,46.0412068,11.0688294,OpenStreetMap,022205,TRENTO
+fac_0657,Canalon,ski_area,skiing,public,,46.0330527,11.0576442,OpenStreetMap,022205,TRENTO
+fac_0658,Free Ride Palon Direttissima,ski_area,skiing,public,,46.0284765,11.057968,OpenStreetMap,022205,TRENTO
+fac_0659,Canalon - Gran Pista,ski_area,skiing,public,,46.0298219,11.0546177,OpenStreetMap,022205,TRENTO
+fac_0660,Free Ride Gran Pista,ski_area,skiing,public,,46.0283289,11.0542384,OpenStreetMap,022205,TRENTO
+fac_0661,Skate Park,pitch,skateboard,public,,45.8538224,10.9837912,OpenStreetMap,022123,MORI
+fac_0662,Landingplace Barco 2 - Atterraggio Volo Libero Trentino,pitch,free_flying,public,,46.0118962,11.3431384,OpenStreetMap,022104,LEVICO TERME
+fac_0663,Punto lancio parapendio,other,paragliding,public,,46.0425129,11.0136965,OpenStreetMap,022243,MADRUZZO
+fac_0664,Campo sportivo di Ronzo,sports_centre,multi,public,,45.890412,10.9479002,OpenStreetMap,022135,RONZO-CHIENIS
+fac_0665,Campo Sportivo di Costasavina,pitch,unknown,public,,46.0607076,11.213533,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0666,Golf Course (Primiero San Martino Di Castrozza),golf_course,unknown,public,,46.2615216,11.7961225,OpenStreetMap,022245,PRIMIERO SAN MARTINO DI CASTROZZA
+fac_0667,Decollo Corno Nero,pitch,free_flying,public,,46.3307413,11.4600035,OpenStreetMap,022254,VILLE DI FIEMME
+fac_0668,Atterraggio Parapendio,pitch,free_flying,public,,46.2849264,11.4845029,OpenStreetMap,022050,CAVALESE
+fac_0669,Percorso sensoriale Kneipp,swimming_pool,unknown,public,,46.1795785,11.3249879,OpenStreetMap,022011,BEDOLLO
+fac_0670,Track (Primiero San Martino Di Castrozza),track,cycling,public,,46.1922138,11.8272852,OpenStreetMap,022245,PRIMIERO SAN MARTINO DI CASTROZZA
+fac_0671,Track (Primiero San Martino Di Castrozza),track,cycling,public,,46.192461,11.8272101,OpenStreetMap,022245,PRIMIERO SAN MARTINO DI CASTROZZA
+fac_0672,Track (Primiero San Martino Di Castrozza),track,cycling,public,,46.1924295,11.8270127,OpenStreetMap,022245,PRIMIERO SAN MARTINO DI CASTROZZA
+fac_0673,Tennis Club Mori,sports_centre,multi,public,,45.8550464,10.9687985,OpenStreetMap,022123,MORI
+fac_0674,Moda Sport,sports_centre,soccer;tennis;padel,public,,45.9181451,11.1910791,OpenStreetMap,022087,FOLGARIA
+fac_0675,Centro Sportivo Mauro Marzari,sports_centre,multi,public,,45.9193759,11.1734437,OpenStreetMap,022087,FOLGARIA
+fac_0676,Sports Centre (Brentonico),sports_centre,multi,public,,45.8349572,10.9565101,OpenStreetMap,022025,BRENTONICO
+fac_0677,Centro sportivo Santa Caterina,sports_centre,multi,public,,45.8239674,10.95912,OpenStreetMap,022025,BRENTONICO
+fac_0678,Falesia di Tenno,climbing_site,climbing,public,,45.9446206,10.81969,OpenStreetMap,022191,TENNO
+fac_0679,Padel Hall,pitch,padel,public,,46.0027883,11.1251744,OpenStreetMap,022205,TRENTO
+fac_0680,Track (Rovereto),track,running,public,,45.8954706,11.0309164,OpenStreetMap,022161,ROVERETO
+fac_0681,Sports Centre (Ville Di Fiemme),sports_centre,shooting,public,,46.3512183,11.4832034,OpenStreetMap,022254,VILLE DI FIEMME
+fac_0682,Palestra Liceo Galilei,sports_centre,basketball;volleyball;climbing,public,,46.063846,11.1367764,OpenStreetMap,022205,TRENTO
+fac_0683,Fitness Centre (Pinzolo),fitness_centre,fitness,public,,46.2261315,10.8264322,OpenStreetMap,022143,PINZOLO
+fac_0684,Atterraggio Col Rodella,pitch,free_flying,public,,46.4761187,11.7505432,OpenStreetMap,022036,CAMPITELLO DI FASSA-CIAMPEDEL
+fac_0685,La selleria on line,horse_riding,equestrian,public,https://www.laselleriaonline.it/,46.0931109,11.1121903,OpenStreetMap,022205,TRENTO
+fac_0686,House of Boxing,sports_centre,boxing;fitness,public,https://www.houseofboxing.it/,46.0939614,11.1104023,OpenStreetMap,022205,TRENTO
+fac_0687,Palestra Voltolini Giordano,climbing_site,climbing,public,,46.2807093,10.7389577,OpenStreetMap,022131,OSSANA
+fac_0688,Horse Riding (Caldonazzo),horse_riding,equestrian,public,,45.9882322,11.3023157,OpenStreetMap,022034,CALDONAZZO
+fac_0689,Fitness Centre (Trento),fitness_centre,fitness,public,,46.0699661,11.1262034,OpenStreetMap,022205,TRENTO
+fac_0690,Track (Volano),track,cycling,public,,45.9048776,11.0626892,OpenStreetMap,022224,VOLANO
+fac_0691,Track (Volano),track,cycling,public,,45.9048634,11.0626893,OpenStreetMap,022224,VOLANO
+fac_0692,Track (Volano),track,cycling,public,,45.9049114,11.0626299,OpenStreetMap,022224,VOLANO
+fac_0693,Flying Park,sports_centre,climbing_adventure;multi,public,https://www.flyingpark.it/,46.3491156,10.9212352,OpenStreetMap,022110,MALÈ
+fac_0694,Palestra scuole medie,sports_centre,basketball;athletics;volleyball;karate,public,,46.3534238,10.9118875,OpenStreetMap,022110,MALÈ
+fac_0695,Lundo - Settore destro,climbing_site,climbing,public,,45.993875,10.8750131,OpenStreetMap,022228,COMANO TERME
+fac_0696,Lundo - Settore sinistro,climbing_site,climbing,public,,45.9953445,10.8760389,OpenStreetMap,022228,COMANO TERME
+fac_0697,Skatepark Trento,pitch,skateboard;bmx;roller_skating,public,,46.0521909,11.1153267,OpenStreetMap,022205,TRENTO
+fac_0698,Speed Climbing,pitch,climbing,public,,46.2086112,11.095555,OpenStreetMap,022117,MEZZOLOMBARDO
+fac_0699,Hype Club,sports_centre,padel,public,,46.1036116,11.1146459,OpenStreetMap,022205,TRENTO
+fac_0700,Centro polivalente di Darzo Carlo Maffei,sports_centre,multi,public,,45.8353894,10.5516061,OpenStreetMap,022183,STORO
+fac_0701,Palestra,sports_centre,soccer,public,,46.2484331,11.1703284,OpenStreetMap,022160,ROVERÈ DELLA LUNA
+fac_0702,Campo sportivo Bettega,pitch,soccer,public,,45.891947,10.6054803,OpenStreetMap,022238,BORGO CHIESE
+fac_0703,Coflari Ranch,horse_riding,equestrian,public,,46.4118062,11.1852531,OpenStreetMap,022162,RUFFRÈ - MENDOLA
+fac_0704,Parco dello Sport,fitness_centre,fitness,public,,46.071115,11.4525841,OpenStreetMap,022202,TORCEGNO
+fac_0705,Muro di Valcava,climbing_site,climbing,public,,46.2007038,11.3182584,OpenStreetMap,022172,SEGONZANO
+fac_0706,Judo Club Borgo Valsugana,sports_centre,judo,public,https://www.judo-borgovalsugana.it,46.0523266,11.4542011,OpenStreetMap,022022,BORGO VALSUGANA
+fac_0707,Fata del Lago,climbing_site,climbing,public,,46.1137305,11.5666372,OpenStreetMap,022015,BIENO
+fac_0708,Teatro delle Marionette,climbing_site,climbing,public,,46.0847227,10.9831881,OpenStreetMap,022248,VALLELAGHI
+fac_0709,Sports Centre (Arco),sports_centre,swimming,public,,45.9323816,10.893288,OpenStreetMap,022006,ARCO
+fac_0710,Falesia di Serrada,climbing_site,climbing,public,,45.8865459,11.1574151,OpenStreetMap,022193,TERRAGNOLO
+fac_0711,Primi sogni,climbing_site,climbing,public,,45.9278806,10.8879729,OpenStreetMap,022006,ARCO
+fac_0712,Track (Spiazzo),track,running,public,,46.1032015,10.7419968,OpenStreetMap,022179,SPIAZZO
+fac_0713,Sarche,climbing_site,climbing,public,,46.0396638,10.944572,OpenStreetMap,022243,MADRUZZO
+fac_0714,Campo sportivo 4 Stelle,pitch,soccer,public,,46.379571,10.9658302,OpenStreetMap,022033,CALDES
+fac_0715,FitPark,fitness_centre,fitness,public,,46.0688867,11.1287601,OpenStreetMap,022205,TRENTO
+fac_0716,Fitness Centre (Trento),fitness_centre,calisthenics,public,,46.12079,11.0912024,OpenStreetMap,022205,TRENTO
+fac_0717,Fitness Centre (Levico Terme),fitness_centre,calisthenics,public,,46.0118788,11.2880708,OpenStreetMap,022104,LEVICO TERME
+fac_0718,Pump Track Mezzocorona,track,cycling,public,,46.2138652,11.1171953,OpenStreetMap,022116,MEZZOCORONA
+fac_0719,Lavaman variante gare,ski_area,skiing,public,,46.0415148,11.0670503,OpenStreetMap,022205,TRENTO
+fac_0720,Campo di Volo VolAvisio,pitch,ultralight_flying,public,,46.2789092,11.4484848,OpenStreetMap,022050,CAVALESE
+fac_0721,Vesan Primi Passi,ski_area,skiing,public,,45.9551414,11.3294963,OpenStreetMap,022104,LEVICO TERME
+fac_0722,Centro sportivo Promeghin,sports_centre,bmx;climbing;swimming,public,,46.0702956,10.9050053,OpenStreetMap,022231,SAN LORENZO DORSINO
+fac_0723,Parco dell'Arrampicata Val Lomasone - Settore Roccia dei Folletti,climbing_site,climbing,public,,45.9724586,10.865473,OpenStreetMap,022228,COMANO TERME
+fac_0724,Orso Bruno,ski_area,skiing,public,,46.2882209,10.8199016,OpenStreetMap,022064,COMMEZZADURA
+fac_0725,Sports Centre (Mezzana),sports_centre,multi,public,,46.3042964,10.8124646,OpenStreetMap,022114,MEZZANA
+fac_0726,Sports Centre (Mezzana),sports_centre,multi,public,,46.3043412,10.8133138,OpenStreetMap,022114,MEZZANA
+fac_0727,Prada,climbing_site,climbing,public,,46.1274521,11.046022,OpenStreetMap,022248,VALLELAGHI
+fac_0728,Centro Sportivo Guaita,sports_centre,multi,public,,46.0247579,10.9420803,OpenStreetMap,022079,DRO
+fac_0729,Via Calliope,climbing_site,climbing,public,,45.9377259,10.8942248,OpenStreetMap,022079,DRO
+fac_0730,Swimming Pool (San Giovanni Di Fassa-Sèn Jan),swimming_pool,unknown,public,,46.4205191,11.7073898,OpenStreetMap,022250,SAN GIOVANNI DI FASSA-SÈN JAN
+fac_0731,Gym Tonik,fitness_centre,fitness,public,,46.0568629,11.4552715,OpenStreetMap,022022,BORGO VALSUGANA
+fac_0732,Falesia Poza Vecia,climbing_site,climbing,public,,46.2325907,10.8618812,OpenStreetMap,022247,TRE VILLE
+fac_0733,Falesia Dos Capèl,climbing_site,climbing,public,,46.3385727,11.5549618,OpenStreetMap,022196,TESERO
+fac_0734,Normale,climbing_site,climbing,public,,46.1475369,10.8458923,OpenStreetMap,022228,COMANO TERME
+fac_0735,Palestra della scuola Giovanni Pascoli,sports_centre,basketball;volleyball,customers,https://www.asis.trento.it/it/impianti/scuola-secondaria-di-primo-grado-g--pascoli_9395_s/,46.0528784,11.1508892,OpenStreetMap,022205,TRENTO
+fac_0736,Campo sportivo Vigagni,sports_centre,multi,public,,45.8680869,11.0281902,OpenStreetMap,022161,ROVERETO
+fac_0737,Golf Club Rovereto,golf_course,golf,public,,45.8623867,11.0120606,OpenStreetMap,022161,ROVERETO
+fac_0738,Similaum,climbing_site,climbing,public,,45.9974146,10.9172682,OpenStreetMap,022079,DRO
+fac_0739,Sdc p1-2,climbing_site,climbing,public,,45.8649219,10.827933,OpenStreetMap,022229,LEDRO
+fac_0740,Sdc,climbing_site,climbing,public,,45.8653974,10.8287168,OpenStreetMap,022229,LEDRO
+fac_0741,Caino e Abele,climbing_site,climbing,public,,45.8641454,10.8257495,OpenStreetMap,022229,LEDRO
+fac_0742,Barone rosso,climbing_site,climbing,public,,46.0956898,11.1444965,OpenStreetMap,022205,TRENTO
+fac_0743,Horse Riding (Canal San Bovo),horse_riding,equestrian,public,,46.1687927,11.7062776,OpenStreetMap,022038,CANAL SAN BOVO
+fac_0744,USAM Baitona,other,running,public,,46.2482773,11.0688801,OpenStreetMap,022200,TON
+fac_0745,Tiro a Segno Nazionale - Sezione di Trento,other,shooting,public,,46.0824356,11.0682167,OpenStreetMap,022205,TRENTO
+fac_0746,Bosco Caproni,climbing_site,climbing,public,,45.9288982,10.9028897,OpenStreetMap,022006,ARCO
+fac_0747,Falesia Val Lomasone,climbing_site,climbing,public,,45.9729669,10.8652789,OpenStreetMap,022228,COMANO TERME
+fac_0748,Palestra,sports_centre,multi,public,,46.219264,11.0485419,OpenStreetMap,022180,SPORMAGGIORE
+fac_0749,Palestra di roccia,sports_centre,climbing,public,,46.3725992,11.6841828,OpenStreetMap,022118,MOENA
+fac_0750,Palestra Carisolo,sports_centre,multi,public,,46.1664209,10.7573106,OpenStreetMap,022042,CARISOLO
+fac_0751,Settore Basso,climbing_site,climbing,public,,45.8695909,10.8947226,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0752,Sports Centre (Trento),sports_centre,multi,public,,46.0507424,11.1219543,OpenStreetMap,022205,TRENTO
+fac_0753,PlasticRock,sports_centre,multi,public,,45.8900047,11.029582,OpenStreetMap,022161,ROVERETO
+fac_0754,Campfour Boulder,sports_centre,climbing,public,,46.0279392,10.9460088,OpenStreetMap,022079,DRO
+fac_0755,Central - San Siro,climbing_site,climbing,public,,46.027521,10.9707927,OpenStreetMap,022243,MADRUZZO
+fac_0756,Sports Centre (Madruzzo),sports_centre,multi,public,,46.0259869,10.9592017,OpenStreetMap,022243,MADRUZZO
+fac_0757,A.S.D. US Montecorona,sports_centre,multi,public,,46.1596792,11.1431236,OpenStreetMap,022092,GIOVO
+fac_0758,Centro DOMS,fitness_centre,fitness,public,,46.138546,11.1130433,OpenStreetMap,022103,LAVIS
+fac_0759,Policromuro,climbing_site,climbing,public,,45.9291847,10.9025846,OpenStreetMap,022006,ARCO
+fac_0760,Centro sportivo Nave San Rocco,sports_centre,multi,public,,46.1689058,11.0871736,OpenStreetMap,022251,TERRE D'ADIGE
+fac_0761,Palestra di roccia Bindesi,climbing_site,climbing,public,,46.0366736,11.1540893,OpenStreetMap,022205,TRENTO
+fac_0762,Falesia della Vela - Settore B,climbing_site,climbing,public,,46.0917036,11.0917611,OpenStreetMap,022205,TRENTO
+fac_0763,La Bellezza della Venere,climbing_site,climbing,public,,45.9746947,10.9153806,OpenStreetMap,022079,DRO
+fac_0764,Sports Centre (Pieve Di Bono-Prezzo),sports_centre,multi,public,,45.9408092,10.6388031,OpenStreetMap,022234,PIEVE DI BONO-PREZZO
+fac_0765,Active Gym,sports_centre,multi,public,,45.7593968,11.0027011,OpenStreetMap,022001,ALA
+fac_0766,Center Sport Ala Vivaldi,sports_centre,soccer,public,,45.7596591,11.0075254,OpenStreetMap,022001,ALA
+fac_0767,Max Village Wellness Club,fitness_centre,fitness,public,,46.0932396,11.1178172,OpenStreetMap,022205,TRENTO
+fac_0768,Palestra Defant's Club,fitness_centre,fitness,public,,46.0597894,11.1157196,OpenStreetMap,022205,TRENTO
+fac_0769,Palestra di roccia Sanbàpolis,sports_centre,climbing,public,,46.046605,11.1332747,OpenStreetMap,022205,TRENTO
+fac_0770,Palestra di roccia,climbing_site,climbing,public,,46.0936226,11.0395252,OpenStreetMap,022248,VALLELAGHI
+fac_0771,Palestra di roccia,climbing_site,climbing,public,,46.088156,11.0341495,OpenStreetMap,022205,TRENTO
+fac_0772,La Selleria,horse_riding,equestrian,public,,46.0947719,11.1096204,OpenStreetMap,022205,TRENTO
+fac_0773,Cavalcailvento,horse_riding,equestrian,public,https://www.cavalcailvento.it/,45.9970886,10.9697403,OpenStreetMap,022053,CAVEDINE
+fac_0774,Roncher-Ranch,horse_riding,horse_racing,public,,45.9966965,10.9693977,OpenStreetMap,022053,CAVEDINE
+fac_0775,Settore C,climbing_site,climbing,public,,45.8641749,10.8272262,OpenStreetMap,022229,LEDRO
+fac_0776,Settore B,climbing_site,climbing,public,,45.8643023,10.8268721,OpenStreetMap,022229,LEDRO
+fac_0777,La Ponta,climbing_site,climbing,public,,45.8771238,10.8383197,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0778,La Zolina,climbing_site,climbing,public,,45.921955,11.0128371,OpenStreetMap,022222,VILLA LAGARINA
+fac_0779,Lavazè,ski_area,skiing,public,,46.3548563,11.4924717,OpenStreetMap,022254,VILLE DI FIEMME
+fac_0780,JutaSpa,sports_centre,fitness,public,,46.040495,11.1117871,OpenStreetMap,022205,TRENTO
+fac_0781,Palestra di Roccia,climbing_site,climbing,public,,45.8734995,10.9270299,OpenStreetMap,022123,MORI
+fac_0782,Palestra di roccia,climbing_site,climbing,public,,45.8677096,10.9518386,OpenStreetMap,022123,MORI
+fac_0783,Falesia La Gola - Arcadioland,climbing_site,climbing,public,,46.0596927,10.9666404,OpenStreetMap,022243,MADRUZZO
+fac_0784,Topo Gigio,climbing_site,climbing,public,,45.8635073,10.8264217,OpenStreetMap,022229,LEDRO
+fac_0785,Caino e Abele,climbing_site,climbing,public,,45.8638853,10.8255823,OpenStreetMap,022229,LEDRO
+fac_0786,Piccolo Dain - Parete della Centrale,climbing_site,climbing,public,,46.047487,10.9459936,OpenStreetMap,022243,MADRUZZO
+fac_0787,Centro Nautico Ekon A.S.D.,sports_centre,calisthenics;sailing,public,http://www.centronauticoekon.it,46.0384803,11.2378149,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0788,Palestra Naranc,climbing_site,climbing,public,,45.8857125,10.911836,OpenStreetMap,022123,MORI
+fac_0789,Lastoni di Dro,climbing_site,climbing,public,,45.9551249,10.9195463,OpenStreetMap,022006,ARCO
+fac_0790,Simoncelli 7c,climbing_site,climbing,public,,45.9843016,10.5294798,OpenStreetMap,022232,VALDAONE
+fac_0791,Fitness Centre (Mazzin-Mazin),fitness_centre,fitness,public,,46.4674256,11.7306294,OpenStreetMap,022113,MAZZIN-MAZIN
+fac_0792,Fehrmannverschneidung,climbing_site,climbing,public,,46.161181,10.8922197,OpenStreetMap,022247,TRE VILLE
+fac_0793,Nikolas Tesla,climbing_site,climbing,public,,45.9795231,10.9472034,OpenStreetMap,022079,DRO
+fac_0794,ex centrale,climbing_site,climbing,public,,45.925864,10.7187321,OpenStreetMap,022229,LEDRO
+fac_0795,Terme di Pejo,swimming_pool,swimming,public,https://www.termepejo.it/,46.3545159,10.6632808,OpenStreetMap,022136,PEIO
+fac_0796,Centro Nautico Universitario Augsburgerhof,sports_centre,water_sports;padel;windsurfing;canoe;sailing,public,https://unitrentosport.unitn.it/centro-nautico-universitario-augsburgerhof;https://www.custrento.it/services/centro-nautico-universitario-lago-di-caldonazzo/,46.031537,11.2312566,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0797,Alice Sport,other,skiing;hiking,public,https://alice-sport.business.site/,46.355049,10.662614,OpenStreetMap,022136,PEIO
+fac_0798,Sas dei 4 pini,climbing_site,climbing,public,,45.857271,10.980794,OpenStreetMap,022123,MORI
+fac_0799,Sports Centre (Ala),sports_centre,swimming,public,,45.7562262,11.0024611,OpenStreetMap,022001,ALA
+fac_0800,Massi Di Prabi,climbing_site,climbing,public,,45.9274366,10.8902742,OpenStreetMap,022006,ARCO
+fac_0801,Zauberfee,climbing_site,climbing,public,,45.944746,10.8999947,OpenStreetMap,022079,DRO
+fac_0802,Block A,climbing_site,climbing,public,,45.9282128,10.8904343,OpenStreetMap,022006,ARCO
+fac_0803,Block D;Block 2,climbing_site,climbing,public,,45.927693,10.8902526,OpenStreetMap,022006,ARCO
+fac_0804,Block 1,climbing_site,climbing,public,,45.9276434,10.8908963,OpenStreetMap,022006,ARCO
+fac_0805,Block 11 - Passi falsi,climbing_site,climbing,public,,45.9260277,10.8890455,OpenStreetMap,022006,ARCO
+fac_0806,Settore B,climbing_site,climbing,public,,45.9282702,10.8891958,OpenStreetMap,022006,ARCO
+fac_0807,Demetra,climbing_site,climbing,public,,45.9452617,10.9002277,OpenStreetMap,022006,ARCO
+fac_0808,Nereidi,climbing_site,climbing,public,,45.9453701,10.9002677,OpenStreetMap,022006,ARCO
+fac_0809,Situp,fitness_centre,fitness,public,,45.9275594,10.8902673,OpenStreetMap,022006,ARCO
+fac_0810,Settore Centrale,climbing_site,climbing,public,,45.8689985,10.8956205,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0811,Babilonia,climbing_site,climbing,public,,45.8634544,10.8267378,OpenStreetMap,022229,LEDRO
+fac_0812,Fiori di Primavera,climbing_site,climbing,public,,45.8634693,10.8275009,OpenStreetMap,022229,LEDRO
+fac_0813,Sesto Senso,climbing_site,climbing,public,http://www.gardaclimbing.it/settore/multipich-regina-del-lago/,45.8633956,10.8269672,OpenStreetMap,022229,LEDRO
+fac_0814,Parete di Sherwood,climbing_site,climbing,public,,45.9760737,10.9153498,OpenStreetMap,022079,DRO
+fac_0815,Little John,climbing_site,climbing,public,,45.9762885,10.9153784,OpenStreetMap,022079,DRO
+fac_0816,Via Alessandro Avancini,climbing_site,climbing,public,,46.0130231,10.9301939,OpenStreetMap,022079,DRO
+fac_0817,Via Caldo Inverno,climbing_site,climbing,public,,45.9370174,10.8935154,OpenStreetMap,022079,DRO
+fac_0818,Gino Gianna,climbing_site,climbing,public,,45.995096,10.9167551,OpenStreetMap,022079,DRO
+fac_0819,Man Ilia,climbing_site,climbing,public,,45.9954854,10.9172406,OpenStreetMap,022079,DRO
+fac_0820,Falesia di Celva,climbing_site,climbing,public,https://www.falesia.it/crag/692/Celva.html,46.0725459,11.1859247,OpenStreetMap,022205,TRENTO
+fac_0821,Rotaliana Fitness,fitness_centre,fitness,public,,46.2081867,11.0954772,OpenStreetMap,022117,MEZZOLOMBARDO
+fac_0822,Settore Curva,climbing_site,climbing,public,https://daoneboulder.blogspot.com/p/la-curva.html?m=1,45.9956779,10.5261344,OpenStreetMap,022232,VALDAONE
+fac_0823,La Larga di Saone,climbing_site,climbing,public,,46.0277741,10.7607701,OpenStreetMap,022199,TIONE DI TRENTO
+fac_0824,Agriturismo Bontempelli,sports_centre,equestrian,public,,46.3128651,10.7840547,OpenStreetMap,022137,PELLIZZANO
+fac_0825,Falesia La Curva,climbing_site,climbing,public,http://www.trentinoexperience.net/d-arr_sport_FALESIE_154.html,46.0131837,11.6515574,OpenStreetMap,022095,GRIGNO
+fac_0826,Falesia San Silvestro,climbing_site,climbing,public,,46.13886,11.7705666,OpenStreetMap,022097,IMER
+fac_0827,Falesia Castel Pietra,climbing_site,climbing,public,,46.1896555,11.8595927,OpenStreetMap,022245,PRIMIERO SAN MARTINO DI CASTROZZA
+fac_0828,Calisio storica,climbing_site,climbing,public,,46.0973091,11.1358534,OpenStreetMap,022205,TRENTO
+fac_0829,Drago Nascosto,climbing_site,climbing,public,,46.0962524,11.1381796,OpenStreetMap,022205,TRENTO
+fac_0830,Lo scudo,climbing_site,climbing,public,,46.0965779,11.1363654,OpenStreetMap,022205,TRENTO
+fac_0831,Falesia della Vela - Settore A,climbing_site,climbing,public,,46.0878746,11.0939668,OpenStreetMap,022205,TRENTO
+fac_0832,Falesia Makkiodromo,climbing_site,climbing,public,,46.0947709,11.1512152,OpenStreetMap,022205,TRENTO
+fac_0833,mand.ala,fitness_centre,yoga,public,,45.7578186,11.0048029,OpenStreetMap,022001,ALA
+fac_0834,"Ski arena ""le peze""",sports_centre,multi,public,,46.1446061,11.7966221,OpenStreetMap,022097,IMER
+fac_0835,Centro Sportivo santa Cristina,sports_centre,tennis;soccer,public,,45.8925675,11.1520715,OpenStreetMap,022087,FOLGARIA
+fac_0836,Falesia Sass Taià,sports_centre,climbing,public,,46.1275823,11.7694191,OpenStreetMap,022097,IMER
+fac_0837,"Falesia ""Servis""",climbing_site,climbing,public,,45.9432901,11.0657594,OpenStreetMap,022144,POMAROLO
+fac_0838,Fit Plus Arco,fitness_centre,fitness,public,,45.9182799,10.8678478,OpenStreetMap,022006,ARCO
+fac_0839,Surfcenter Lido Blu,sports_centre,water_sports;windsurfing,public,,45.8726758,10.8678671,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0840,Mescalisio,climbing_site,climbing,public,,46.0949681,11.1471589,OpenStreetMap,022205,TRENTO
+fac_0841,roccia Prombis,climbing_site,climbing,public,,45.9395709,11.2500283,OpenStreetMap,022102,LAVARONE
+fac_0842,Fitness Centre (Malè),fitness_centre,climbing,public,,46.3472183,10.9265737,OpenStreetMap,022110,MALÈ
+fac_0843,Porci con le Ali,climbing_site,climbing,public,,45.9438607,10.8995998,OpenStreetMap,022079,DRO
+fac_0844,"Palestra ""Liberty Dance""",fitness_centre,fitness,public,,45.9006595,11.0412795,OpenStreetMap,022161,ROVERETO
+fac_0845,Falesia Finestron,climbing_site,climbing,public,,46.088669,11.1754292,OpenStreetMap,022061,CIVEZZANO
+fac_0846,Falesia di Zambana,climbing_site,climbing,public,,46.137926,11.0737738,OpenStreetMap,022251,TERRE D'ADIGE
+fac_0847,Abissi,climbing_site,climbing,public,,45.9300762,10.9038213,OpenStreetMap,022006,ARCO
+fac_0848,Falesia Salina,climbing_site,climbing,public,,46.1703418,11.7083822,OpenStreetMap,022038,CANAL SAN BOVO
+fac_0849,Settore Nudole,climbing_site,climbing,public,http://daoneboulder.blogspot.it/p/blog-page_26.html,46.0356958,10.510582,OpenStreetMap,022232,VALDAONE
+fac_0850,Situp,fitness_centre,fitness,public,,45.927613,10.8909519,OpenStreetMap,022006,ARCO
+fac_0851,Muro dell'Asino,climbing_site,climbing,public,https://maps.gardatrentino.it/de/tour/alpinklettern/muro-dell-asino-klettergarten--45-routen-von-4a-bis-6b-/7922669/,45.9300438,10.887371,OpenStreetMap,022006,ARCO
+fac_0852,Circolo Biliardi Tridentum,other,billiards,public,,46.0729046,11.1260148,OpenStreetMap,022205,TRENTO
+fac_0853,Dinosauri,climbing_site,climbing,public,,45.9771843,10.9148779,OpenStreetMap,022079,DRO
+fac_0854,Sasso dei Matti,climbing_site,climbing,public,,46.0932207,11.1524038,OpenStreetMap,022205,TRENTO
+fac_0855,Castel Madruzzo,climbing_site,climbing,public,,46.0378785,10.9919135,OpenStreetMap,022243,MADRUZZO
+fac_0856,AquaClub Valle del Chiese,sports_centre,swimming,public,https://www.aquaclub.vip,45.8926923,10.6033988,OpenStreetMap,022238,BORGO CHIESE
+fac_0857,Centro attività motorie,sports_centre,gymnastics,public,,46.0561212,11.5126138,OpenStreetMap,022171,SCURELLE
+fac_0858,Bike Park Pietra,track,cycling,public,,46.0098869,10.9406358,OpenStreetMap,022079,DRO
+fac_0859,Coltura,climbing_site,climbing,public,,46.0597976,10.8084907,OpenStreetMap,022247,TRE VILLE
+fac_0860,GO FAST,pitch,skateboard,public,,45.8989654,10.8446108,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0861,Falesia dei Forti,climbing_site,climbing,public,,46.0813355,11.1684501,OpenStreetMap,022205,TRENTO
+fac_0862,Falesia Tradpel,climbing_site,climbing,public,,46.0913923,11.1607575,OpenStreetMap,022205,TRENTO
+fac_0863,Made 2 Win,other,cycling;skiing;running,public,,45.9170685,11.0585887,OpenStreetMap,022224,VOLANO
+fac_0864,Falesia Grotta Sardagna,climbing_site,climbing,public,,46.0663462,11.0995015,OpenStreetMap,022205,TRENTO
+fac_0865,Traole - Settore A-G,climbing_site,climbing,public,,45.8691666,10.8944809,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0867,Wellness Spa Oberosler,swimming_pool,swimming,public,,46.2290006,10.829049,OpenStreetMap,022143,PINZOLO
+fac_0868,Pala Patéch,climbing_site,climbing,public,,46.449837,11.645481,OpenStreetMap,022250,SAN GIOVANNI DI FASSA-SÈN JAN
+fac_0869,"Torre Estrema, Südkante",climbing_site,climbing,public,,46.4629058,11.6284273,OpenStreetMap,022250,SAN GIOVANNI DI FASSA-SÈN JAN
+fac_0870,SurfSegnana,other,windsurfing,public,https://www.surfsegnana.it/,45.8741199,10.8666634,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0871,ASD Little Cowboy,track,equestrian,public,,46.0339556,11.381292,OpenStreetMap,022129,NOVALEDO
+fac_0872,Ex pista da motocross,track,bmx,public,,46.0099748,11.3557468,OpenStreetMap,022104,LEVICO TERME
+fac_0873,Falesia Crozi di Sella,climbing_site,climbing,public,,46.0168511,11.4406623,OpenStreetMap,022022,BORGO VALSUGANA
+fac_0874,Mad Tortuga Crossfit Rovereto,fitness_centre,fitness,public,https://www.madtortugacrossfit.com,45.8675105,11.0122452,OpenStreetMap,022161,ROVERETO
+fac_0875,Perfect Gym,fitness_centre,fitness,public,,45.8842898,11.0334033,OpenStreetMap,022161,ROVERETO
+fac_0876,Percorso Kneipp Rabbi,fitness_centre,fitness,public,https://www.valdirabbi.com/it/percorso-kneipp,46.3997924,10.844185,OpenStreetMap,022150,RABBI
+fac_0877,Mrs. Sporty,fitness_centre,fitness,public,,46.076364,11.1193094,OpenStreetMap,022205,TRENTO
+fac_0878,Il Mercurio serpeggiante,climbing_site,climbing,public,,45.9743717,10.9151155,OpenStreetMap,022079,DRO
+fac_0879,Te lo do io il colorado,climbing_site,climbing,public,,45.9750875,10.9150189,OpenStreetMap,022079,DRO
+fac_0880,Cartoon Network,climbing_site,climbing,public,,46.0932509,11.1539015,OpenStreetMap,022205,TRENTO
+fac_0881,Falesia Schizzolandia,climbing_site,climbing,public,,46.0835049,11.0963369,OpenStreetMap,022205,TRENTO
+fac_0882,Lo Spigolo Nascosto,climbing_site,climbing,public,,46.0680644,10.9784684,OpenStreetMap,022248,VALLELAGHI
+fac_0883,Lo Spigolo Nascosto,climbing_site,climbing,public,,46.0678273,10.9791829,OpenStreetMap,022248,VALLELAGHI
+fac_0884,Bassilandia,climbing_site,climbing,public,,46.0555927,10.9599107,OpenStreetMap,022243,MADRUZZO
+fac_0885,Pista Ghiaccio - Spettacoli Viaggianti,ice_rink,ice_skating,public,,45.8910919,11.0404194,OpenStreetMap,022161,ROVERETO
+fac_0886,"Falesia ""Val Granda""",pitch,climbing,public,,45.9477641,11.0783869,OpenStreetMap,022128,NOMI
+fac_0887,Salus,fitness_centre,fitness,public,http://www.salustrento.it/,46.0731971,11.126733,OpenStreetMap,022205,TRENTO
+fac_0888,Centro benessere Greta,fitness_centre,fitness,public,,46.0149179,11.1325814,OpenStreetMap,022205,TRENTO
+fac_0889,Infinity Boulder,sports_centre,climbing,public,https://infinityboulder.it/,45.9984762,11.124874,OpenStreetMap,022205,TRENTO
+fac_0890,Piste dei dinosauri,climbing_site,climbing,public,,45.8419066,11.0288102,OpenStreetMap,022161,ROVERETO
+fac_0891,FitUp,fitness_centre,fitness,public,https://fitup.it/trento/,46.0949783,11.1101302,OpenStreetMap,022205,TRENTO
+fac_0892,Falesia dry-tooling,climbing_site,climbing,public,,46.1559206,11.185505,OpenStreetMap,022241,CEMBRA LISIGNAGO
+fac_0893,Falesia Cola Grant,climbing_site,climbing,public,,45.9381165,11.115278,OpenStreetMap,022013,BESENELLO
+fac_0894,Arrampicata di Comano,climbing_site,climbing,public,,46.0377099,10.9025332,OpenStreetMap,022228,COMANO TERME
+fac_0895,Tavolo da ping pong - Ciasa Lino Defranceco,pitch,table_tennis,customers,,46.3830899,11.666845,OpenStreetMap,022118,MOENA
+fac_0896,Gaia,climbing_site,climbing,public,,45.9269117,10.888745,OpenStreetMap,022006,ARCO
+fac_0897,Aspettando Martino,climbing_site,climbing,public,,45.9266038,10.888643,OpenStreetMap,022006,ARCO
+fac_0898,Via Trento,climbing_site,climbing,public,,45.9952874,10.9170014,OpenStreetMap,022079,DRO
+fac_0899,Palestrina comunale,sports_centre,multi,public,,46.0791209,10.9991603,OpenStreetMap,022248,VALLELAGHI
+fac_0900,Lake Fit,fitness_centre,fitness,public,,46.1340051,11.2570856,OpenStreetMap,022009,BASELGA DI PINÈ
+fac_0901,Passo Fedaia Sector B,climbing_site,climbing,public,,46.4565245,11.8608881,OpenStreetMap,022039,CANAZEI-CIANACEI
+fac_0902,Passo Fedaia Sector C,climbing_site,climbing,public,,46.4567257,11.8602398,OpenStreetMap,022039,CANAZEI-CIANACEI
+fac_0903,Centro Ween Rovereto,fitness_centre,unknown,public,,45.8935258,11.0271141,OpenStreetMap,022161,ROVERETO
+fac_0904,Campo Di Tiro - Gruppo Tiratori Valli Del Noce,pitch,shooting,public,,46.3543479,11.0729635,OpenStreetMap,022230,PREDAIA
+fac_0905,Fitness Centre (Ville Di Fiemme),fitness_centre,fitness,public,,46.3051973,11.4472157,OpenStreetMap,022254,VILLE DI FIEMME
+fac_0906,Fitness Centre (Ville Di Fiemme),fitness_centre,fitness,public,,46.3064525,11.4480805,OpenStreetMap,022254,VILLE DI FIEMME
+fac_0907,Fitness Centre (Ville Di Fiemme),fitness_centre,fitness,public,,46.3062944,11.4464317,OpenStreetMap,022254,VILLE DI FIEMME
+fac_0908,Life Rovereto A.S.D,fitness_centre,dance;fitness;pole_dance,public,https://www.liferovereto.com/,45.8871755,11.0308428,OpenStreetMap,022161,ROVERETO
+fac_0909,Sunny Spot,climbing_site,climbing,public,,46.0581303,10.8547145,OpenStreetMap,022182,STENICO
+fac_0910,Ski Paolo,other,multi;skiing;cycling,public,https://www.skipaolo.it/,46.4586551,11.7867115,OpenStreetMap,022039,CANAZEI-CIANACEI
+fac_0911,Palazzetto dello sport Sanbàpolis,sports_centre,volleyball;basketball;soccer,public,,46.0467643,11.1329562,OpenStreetMap,022205,TRENTO
+fac_0912,La Placca che spacca,climbing_site,climbing,public,,46.0895687,11.1700445,OpenStreetMap,022205,TRENTO
+fac_0913,Falesia C'era una volta,climbing_site,climbing,public,,46.0953168,11.1433029,OpenStreetMap,022205,TRENTO
+fac_0914,Cascata delle Bisse Bianche,climbing_site,climbing,public,,45.7415395,11.1271977,OpenStreetMap,022210,VALLARSA
+fac_0915,Falesia La Rocchetta,climbing_site,climbing,public,,46.0408926,11.4553569,OpenStreetMap,022022,BORGO VALSUGANA
+fac_0916,Sports Centre (Trento),sports_centre,climbing;fitness,public,,46.0676275,11.1502072,OpenStreetMap,022205,TRENTO
+fac_0917,Adventure minigolf,golf_course,unknown,public,,46.0077376,11.290782,OpenStreetMap,022104,LEVICO TERME
+fac_0918,Il Posto Delle Fragole,climbing_site,climbing,public,,46.0413226,10.9444803,OpenStreetMap,022243,MADRUZZO
+fac_0919,Excalibur,climbing_site,climbing,public,,45.9600372,10.9344314,OpenStreetMap,022078,DRENA
+fac_0920,Vasco Renna Windsurf Center,sports_centre,swimming,public,https://www.vascorenna.com/,45.8703117,10.873838,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0921,Fitness Centre (Trento),fitness_centre,fitness,public,,46.0390037,11.1285725,OpenStreetMap,022205,TRENTO
+fac_0922,Fitness Centre (Trento),fitness_centre,fitness,public,,46.0387063,11.1290564,OpenStreetMap,022205,TRENTO
+fac_0923,Fitness Centre (Trento),fitness_centre,fitness,public,,46.0383035,11.1289909,OpenStreetMap,022205,TRENTO
+fac_0924,Via Elios,climbing_site,climbing,public,,45.939315,10.895883,OpenStreetMap,022079,DRO
+fac_0925,"Solaris, 6c",climbing_site,climbing,public,,45.9970968,10.9184359,OpenStreetMap,022079,DRO
+fac_0926,"Nozze d'Argento, Zebratta central sector",climbing_site,climbing,public,,46.001132,10.9209243,OpenStreetMap,022079,DRO
+fac_0927,Bolted walls,climbing_site,climbing,public,,46.0641791,10.9257319,OpenStreetMap,022231,SAN LORENZO DORSINO
+fac_0928,Pump Track per bambini,track,cycling,public,,46.3205305,10.8415245,OpenStreetMap,022064,COMMEZZADURA
+fac_0929,Bike Park Val di Sole,track,cycling,public,,46.3171178,10.8374047,OpenStreetMap,022064,COMMEZZADURA
+fac_0930,Massi delle Traole Settore H - Star Wars,climbing_site,climbing,public,,45.8669025,10.8945739,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0931,"Il Bersaglio, Ranzo",climbing_site,climbing,public,,46.0624838,10.9315847,OpenStreetMap,022248,VALLELAGHI
+fac_0932,Campana,climbing_site,climbing,public,,45.8768654,11.0474154,OpenStreetMap,022161,ROVERETO
+fac_0933,Val Scodella,climbing_site,climbing,public,,45.872055,11.0403056,OpenStreetMap,022161,ROVERETO
+fac_0934,Val Scodella,climbing_site,climbing,public,,45.8712055,11.0370945,OpenStreetMap,022161,ROVERETO
+fac_0935,Falesia,climbing_site,climbing,public,,46.0556206,11.2548205,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_0936,Climbing Ronzo,climbing_site,climbing,public,,45.8957191,10.9549772,OpenStreetMap,022135,RONZO-CHIENIS
+fac_0937,Pizzocol,climbing_site,climbing,public,,45.9260866,10.7173868,OpenStreetMap,022229,LEDRO
+fac_0938,Centro Sci di Fondo Chinaec,ski_area,skiing,public,,45.9287059,10.7369847,OpenStreetMap,022229,LEDRO
+fac_0939,Val d Algone,climbing_site,climbing,public,,46.0795225,10.8112244,OpenStreetMap,022247,TRE VILLE
+fac_0940,Fitness Centre (Trento),fitness_centre,fitness,public,,46.0072677,11.130934,OpenStreetMap,022205,TRENTO
+fac_0941,Dos Pelà,climbing_site,climbing,public,,45.9681459,10.9487644,OpenStreetMap,022078,DRENA
+fac_0942,Family San Martino,climbing_site,climbing,public,,45.9274647,10.8999233,OpenStreetMap,022006,ARCO
+fac_0943,Sass de la Vecia,climbing_site,climbing,public,,45.8306305,11.0827457,OpenStreetMap,022203,TRAMBILENO
+fac_0944,Bella e cattiva,climbing_site,climbing,public,,45.8631272,10.8293656,OpenStreetMap,022229,LEDRO
+fac_0945,Via dei Ciclamini,climbing_site,climbing,public,,45.955376,10.9199579,OpenStreetMap,022006,ARCO
+fac_0946,Freiheit die ich meine,climbing_site,climbing,public,,45.9392061,10.8958267,OpenStreetMap,022006,ARCO
+fac_0947,7 Muri,climbing_site,climbing,public,,45.9386465,10.8952387,OpenStreetMap,022006,ARCO
+fac_0948,Selene,climbing_site,climbing,public,,45.9393696,10.8959368,OpenStreetMap,022079,DRO
+fac_0949,I Tre Moschettieri,climbing_site,climbing,public,,45.9396379,10.8962171,OpenStreetMap,022079,DRO
+fac_0950,Weg durch das Gesicht,climbing_site,climbing,public,,45.9397813,10.8964683,OpenStreetMap,022006,ARCO
+fac_0951,Orfeo,climbing_site,climbing,public,,45.9382935,10.8947746,OpenStreetMap,022079,DRO
+fac_0952,Via Roberto,climbing_site,climbing,public,,45.9388911,10.8954943,OpenStreetMap,022006,ARCO
+fac_0953,Cascata di Mezzodì,climbing_site,climbing,public,,45.6994302,11.1261033,OpenStreetMap,022001,ALA
+fac_0954,Cascata Pilastro,climbing_site,climbing,public,,45.6988063,11.1267471,OpenStreetMap,022001,ALA
+fac_0955,Via 46 Parallelo,climbing_site,climbing,public,,45.9954401,10.9171006,OpenStreetMap,022079,DRO
+fac_0956,Giusy,climbing_site,climbing,public,,45.9951634,10.916763,OpenStreetMap,022079,DRO
+fac_0957,Club bocce Nave San Rocco,pitch,boules,public,,46.1650798,11.1131001,OpenStreetMap,022103,LAVIS
+fac_0958,Fitness Centre (Trento),fitness_centre,fitness,public,,46.0530227,11.1116557,OpenStreetMap,022205,TRENTO
+fac_0959,Drofitness Club,fitness_centre,fitness,public,,45.9596863,10.9131049,OpenStreetMap,022079,DRO
+fac_0960,Scuola Italiana Sci,ski_area,skiing,public,https://www.scuoladiscifolgaria.it/,45.9147193,11.1740563,OpenStreetMap,022087,FOLGARIA
+fac_0961,La Luna Argentea,climbing_site,climbing,public,,45.9740559,10.91495,OpenStreetMap,022079,DRO
+fac_0962,Fitness Centre (Trento),fitness_centre,fitness,public,,46.0564092,11.1373606,OpenStreetMap,022205,TRENTO
+fac_0963,Fitness Centre (Trento),fitness_centre,fitness,public,,46.0554073,11.1261707,OpenStreetMap,022205,TRENTO
+fac_0964,Fitness Centre (Lavis),fitness_centre,calisthenics,public,,46.1402406,11.1060136,OpenStreetMap,022103,LAVIS
+fac_0965,Cascata Della Miniera,climbing_site,climbing,public,,45.7457773,11.1271334,OpenStreetMap,022210,VALLARSA
+fac_0966,Dimensione terzo,climbing_site,climbing,public,,45.9545522,10.9189146,OpenStreetMap,022006,ARCO
+fac_0967,Fitness Centre (Trento),fitness_centre,fitness,public,,46.1001207,11.1025301,OpenStreetMap,022205,TRENTO
+fac_0968,Brooklyn,climbing_site,climbing,public,,46.3082834,11.6450509,OpenStreetMap,022147,PREDAZZO
+fac_0969,Regina del Lago - Settore A,climbing_site,climbing,public,,45.8649043,10.8275512,OpenStreetMap,022229,LEDRO
+fac_0970,Regina del Lago- settore B,climbing_site,climbing,public,,45.8643147,10.8268814,OpenStreetMap,022229,LEDRO
+fac_0971,Regina del Lago - settore C,climbing_site,climbing,public,,45.8641895,10.8272341,OpenStreetMap,022229,LEDRO
+fac_0972,"Regina del Lago - settore D, Piccolo Budda",climbing_site,climbing,public,,45.8637718,10.8290249,OpenStreetMap,022229,LEDRO
+fac_0973,Placche di Baone,climbing_site,climbing,public,,45.9245328,10.8718396,OpenStreetMap,022006,ARCO
+fac_0974,TechFitness,fitness_centre,fitness,public,https://www.techfitness.it/,45.9109083,10.8719363,OpenStreetMap,022006,ARCO
+fac_0975,Box Crossfit Arco,fitness_centre,fitness,public,https://www.crossfitarco.it,45.9126585,10.8765297,OpenStreetMap,022006,ARCO
+fac_0976,Club Ippico San Giorgio,sports_centre,equestrian,public,https://www.clubippicosangiorgio.it/,45.9031045,10.8701389,OpenStreetMap,022006,ARCO
+fac_0977,Canoa Club Canottieri Riva del Garda,other,kayak;canoe,public,,45.882315,10.8501703,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0978,Hockey Club Riva,other,field_hockey,public,,45.8881907,10.8637554,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0979,Gavion,climbing_site,climbing,public,,46.1356789,11.8074221,OpenStreetMap,022097,IMER
+fac_0980,Xtreme fitness,fitness_centre,fitness,public,,45.9958218,11.2545767,OpenStreetMap,022034,CALDONAZZO
+fac_0981,Polisportiva S. Giorgio Ugo Bike,other,cycling,public,http://www.ugobike.net,45.8992243,10.8668502,OpenStreetMap,022006,ARCO
+fac_0982,Performance Fitness Center,fitness_centre,fitness,public,http://www.performance-fitness-center.it/,45.8962456,10.851874,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0983,Non Solo Fitness,fitness_centre,fitness,public,https://www.non-solofitness.it,45.8965621,10.8525342,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0984,Italian Ski Academy,sports_centre,skiing,public,,46.2429038,10.8394349,OpenStreetMap,022143,PINZOLO
+fac_0985,Calisthenics Park,fitness_centre,fitness,public,,45.8819306,10.8482527,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0986,Nago,climbing_site,climbing,public,,45.8686313,10.8957467,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0987,G.M.D.,climbing_site,climbing,public,,46.0683488,10.9785278,OpenStreetMap,022248,VALLELAGHI
+fac_0988,Giubileo,climbing_site,climbing,public,,46.0688081,10.9782071,OpenStreetMap,022248,VALLELAGHI
+fac_0989,Mondino,climbing_site,climbing,public,,46.4522569,11.1350077,OpenStreetMap,022252,BORGO D'ANAUNIA
+fac_0990,Marino Stenico,climbing_site,climbing,public,https://proloco.fondo.it/index.php/palestra-di-roccia/?lang=en,46.4484623,11.1656789,OpenStreetMap,022252,BORGO D'ANAUNIA
+fac_0991,Speranza,climbing_site,climbing,public,,45.9913153,10.9035185,OpenStreetMap,022079,DRO
+fac_0992,Fitness Centre (Rovereto),fitness_centre,unknown,public,,45.9030304,11.0427039,OpenStreetMap,022161,ROVERETO
+fac_0993,Palestra A.S.D. Team Atlantide,fitness_centre,fitness;pilates;nordic_walking;powerlifting;kettlebell;bodybuilding;weightlifting;indoor_cycling,public,www.teamatlantide.it,45.8971413,10.838587,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0994,Falesia Falegnameria,climbing_site,climbing,public,,45.7980766,10.9926752,OpenStreetMap,022025,BRENTONICO
+fac_0995,Falesia Piam del Levro - Val del Orco,climbing_site,climbing,public,,45.8520826,11.0913361,OpenStreetMap,022203,TRAMBILENO
+fac_0996,Palestra Fit & Fun,fitness_centre,fitness,public,https://www.fitfun.it/,45.8969269,10.8412309,OpenStreetMap,022153,RIVA DEL GARDA
+fac_0997,Le Trincee,climbing_site,climbing,public,,45.8680651,10.8998105,OpenStreetMap,022124,NAGO-TORBOLE
+fac_0998,Grumes Fitness Club,fitness_centre,fitness,public,,46.2203135,11.2938555,OpenStreetMap,022235,ALTAVALLE
+fac_0999,Falesia Doss di Santa Brigida,climbing_site,climbing,public,,46.2908448,10.8765289,OpenStreetMap,022233,DIMARO FOLGARIDA
+fac_1000,Agility Forest,sports_centre,multi,public,,46.2599892,11.7900119,OpenStreetMap,022245,PRIMIERO SAN MARTINO DI CASTROZZA
+fac_1001,Fitness Centre (Trento),fitness_centre,unknown,public,,46.1285277,11.1197144,OpenStreetMap,022205,TRENTO
+fac_1002,La Cengia Rossa,climbing_site,climbing,public,,45.9367791,10.8933874,OpenStreetMap,022079,DRO
+fac_1003,Decollo Passo Sella,pitch,free_flying,public,,46.5084916,11.771638,OpenStreetMap,022039,CANAZEI-CIANACEI
+fac_1004,Decollo Col Rodella S,pitch,free_flying,public,,46.4940839,11.7488758,OpenStreetMap,022036,CAMPITELLO DI FASSA-CIAMPEDEL
+fac_1005,Decollo Col Rodella E,pitch,free_flying,public,,46.4972093,11.7531773,OpenStreetMap,022036,CAMPITELLO DI FASSA-CIAMPEDEL
+fac_1006,Centro sportivo Melta,sports_centre,calisthenics,public,,46.0974,11.1173373,OpenStreetMap,022205,TRENTO
+fac_1007,Marmite dei Giganti,climbing_site,climbing,public,,45.8788847,10.8843189,OpenStreetMap,022124,NAGO-TORBOLE
+fac_1008,Campanile Teresa : La Gioventù dei Vecchi Eroici,climbing_site,climbing,public,,46.1519415,10.9035586,OpenStreetMap,022231,SAN LORENZO DORSINO
+fac_1009,Fitness Centre (Trento),fitness_centre,unknown,public,,46.0881314,11.1338785,OpenStreetMap,022205,TRENTO
+fac_1010,Fitness Centre (Predaia),fitness_centre,fitness,public,,46.3548515,11.1082157,OpenStreetMap,022230,PREDAIA
+fac_1011,EB CENTER,fitness_centre,fitness,public,,46.3469567,11.0263208,OpenStreetMap,022062,CLES
+fac_1012,Fitness Centre (Tione Di Trento),fitness_centre,fitness,public,,46.0308146,10.7231405,OpenStreetMap,022199,TIONE DI TRENTO
+fac_1013,Fitness Centre (Trento),fitness_centre,fitness,public,,46.0384991,11.1288086,OpenStreetMap,022205,TRENTO
+fac_1014,Fitness Centre (Trento),fitness_centre,fitness,public,,46.0386926,11.1286423,OpenStreetMap,022205,TRENTO
+fac_1015,Fitness Centre (Trento),fitness_centre,fitness,public,,46.0390336,11.1291339,OpenStreetMap,022205,TRENTO
+fac_1016,Panoramica,climbing_site,climbing,public,,46.0417988,10.9455144,OpenStreetMap,022243,MADRUZZO
+fac_1017,Fitness Centre (Trento),fitness_centre,fitness,public,,46.0428838,11.1108058,OpenStreetMap,022205,TRENTO
+fac_1018,Fitness Centre (Baselga Di Pinè),fitness_centre,unknown,public,,46.1394197,11.2548964,OpenStreetMap,022009,BASELGA DI PINÈ
+fac_1019,Bikepark Lavarone,pitch,mtb,customers,,45.949676,11.2644087,OpenStreetMap,022102,LAVARONE
+fac_1020,Falesia Zambana Vecchia,climbing_site,climbing,public,,46.1378391,11.0738428,OpenStreetMap,022251,TERRE D'ADIGE
+fac_1021,Essere Centro,fitness_centre,yoga;pilates;pole_dance,public,https://esserecentroathome.it/,46.1387682,11.1060877,OpenStreetMap,022103,LAVIS
+fac_1022,A.S.D. RevolutionGym,fitness_centre,weightlifting,public,https://www.revolutiongymlavis.it,46.1395063,11.1088253,OpenStreetMap,022103,LAVIS
+fac_1023,Fitness Centre (Lavarone),fitness_centre,unknown,public,,45.9344753,11.2785454,OpenStreetMap,022102,LAVARONE
+fac_1024,Prabi Aqua Park,swimming_pool,unknown,public,https://www.amsaarco.it/it/prabi-aquapark-amsa-srl/,45.9276437,10.8922617,OpenStreetMap,022006,ARCO
+fac_1025,Ice Rink Piné,ice_rink,ice_skating;ice_hockey,public,,46.1260667,11.2523603,OpenStreetMap,022009,BASELGA DI PINÈ
+fac_1026,Palestra Fit+,fitness_centre,fitness,public,https://arco.fitplus-club.it,45.9183049,10.8680942,OpenStreetMap,022006,ARCO
+fac_1027,Fitness Centre (Trento),fitness_centre,fitness,public,,46.043185,11.1106545,OpenStreetMap,022205,TRENTO
+fac_1028,Lake line Terlago,sports_centre,wakeboarding,public,,46.0979378,11.0544215,OpenStreetMap,022248,VALLELAGHI
+fac_1029,Be Wake Wakeboard Park,sports_centre,multi,public,https://www.bewake.it,45.8696858,10.7477408,OpenStreetMap,022229,LEDRO
+fac_1030,Settore i,climbing_site,climbing,public,,45.9279152,10.8892711,OpenStreetMap,022006,ARCO
+fac_1031,Settore M,climbing_site,climbing,public,,45.9274829,10.8899723,OpenStreetMap,022006,ARCO
+fac_1032,Settore N,climbing_site,climbing,public,,45.9274777,10.8894657,OpenStreetMap,022006,ARCO
+fac_1033,APDT - Associazione Pescatori Dilettanti del Trentino,other,fishing,public,https://www.apdt.it/,46.0458425,11.113382,OpenStreetMap,022205,TRENTO
+fac_1034,Sole d'Artea,fitness_centre,fitness,public,,46.0983344,11.1186522,OpenStreetMap,022205,TRENTO
+fac_1035,arco climbing,sports_centre,climbing,members,https://www.arcoclimbing.com/,45.9180304,10.8786049,OpenStreetMap,022006,ARCO
+fac_1036,Sports Centre (Arco),sports_centre,multi,public,,45.9179789,10.8781276,OpenStreetMap,022006,ARCO
+fac_1037,A: Formica,climbing_site,climbing,public,,46.046103,10.7510751,OpenStreetMap,022247,TRE VILLE
+fac_1038,Calliano - La mangianerchie,climbing_site,climbing,public,,45.9208429,11.0924313,OpenStreetMap,022224,VOLANO
+fac_1039,Golf Course (Brentonico),golf_course,unknown,public,,45.787315,10.9397864,OpenStreetMap,022025,BRENTONICO
+fac_1040,Bocciodromo,pitch,boules,public,,45.888966,10.7285971,OpenStreetMap,022229,LEDRO
+fac_1041,Essential Yoga & Wellness,fitness_centre,yoga,public,,45.9133317,10.7285142,OpenStreetMap,022229,LEDRO
+fac_1042,Anytime Fitness,fitness_centre,fitness,public,,46.0874295,11.1185847,OpenStreetMap,022205,TRENTO
+fac_1043,La Sportiva,other,climbing;climbing_adventure,public,https://www.lasportiva.com,45.919402,10.8891042,OpenStreetMap,022006,ARCO
+fac_1044,Palestra Ginnastica Artistica,sports_centre,gymnastics,public,,46.0875884,11.1189385,OpenStreetMap,022205,TRENTO
+fac_1045,Mylife,fitness_centre,fitness,public,,45.8875244,11.0452511,OpenStreetMap,022161,ROVERETO
+fac_1046,Kushi Ling,fitness_centre,yoga,public,https://www.kushi-ling.com/,45.9415881,10.8855314,OpenStreetMap,022006,ARCO
+fac_1047,Terra promessa,climbing_site,climbing,public,,45.9409682,10.9175507,OpenStreetMap,022006,ARCO
+fac_1048,Grottosauro,climbing_site,climbing,public,,45.9449696,10.9136801,OpenStreetMap,022006,ARCO
+fac_1049,Ursus Adventures Rafting & Outdoors Centre,sports_centre,climbing_adventure,public,,46.3101195,10.7409909,OpenStreetMap,022131,OSSANA
+fac_1050,LAcquaVIS,sports_centre,swimming,public,,46.1388984,11.1108416,OpenStreetMap,022103,LAVIS
+fac_1051,Windvalley Surf Center,sports_centre,windsurfing;kitesurfing;canoe;kayak;sup,public,https://windvalley.it,45.9995867,10.9538255,OpenStreetMap,022053,CAVEDINE
+fac_1052,Centro Cinofilo La Volpe Rossa,sports_centre,multi,public,http://www.paolociaghi.it,45.8490616,10.9717696,OpenStreetMap,022123,MORI
+fac_1053,Fitness Centre (Lavarone),fitness_centre,fitness,public,,45.9340002,11.2777325,OpenStreetMap,022102,LAVARONE
+fac_1054,Fitness Centre (Lavarone),fitness_centre,fitness,public,,45.9349272,11.2760549,OpenStreetMap,022102,LAVARONE
+fac_1055,Alpe Cmbra Disc Golf Park,other,disc_golf,public,https://www.alpecimbra.it/it/outdoor/estate/disc-golf/98-3179.html,45.8882658,11.1757623,OpenStreetMap,022087,FOLGARIA
+fac_1056,Sports Centre (Brentonico),sports_centre,multi,public,,45.8235545,10.9588912,OpenStreetMap,022025,BRENTONICO
+fac_1057,Falesia Dos Capel,sports_centre,climbing,public,,46.3381918,11.5562013,OpenStreetMap,022196,TESERO
+fac_1058,CrossFit,fitness_centre,fitness,public,,46.0381732,11.1249447,OpenStreetMap,022205,TRENTO
+fac_1059,Skate Park Madonna di Campiglio,pitch,skateboard,public,,46.2259716,10.8274556,OpenStreetMap,022143,PINZOLO
+fac_1060,Parco Boulder Montalbano,climbing_site,climbing,public,https://www.sat-mori.it/sezione/parco-boulder/,45.8565259,10.980217,OpenStreetMap,022123,MORI
+fac_1061,Archangelo,climbing_site,climbing,public,,45.961401,10.9010803,OpenStreetMap,022079,DRO
+fac_1062,Tredicesima Luna,climbing_site,climbing,public,,45.9395807,10.8930447,OpenStreetMap,022079,DRO
+fac_1063,Fitness Centre (Predazzo),fitness_centre,fitness,public,,46.3057439,11.6700228,OpenStreetMap,022147,PREDAZZO
+fac_1064,Fitness Centre (Predazzo),fitness_centre,fitness,public,,46.3056772,11.6692933,OpenStreetMap,022147,PREDAZZO
+fac_1065,Fitness Centre (Predazzo),fitness_centre,fitness,public,,46.3057846,11.6670992,OpenStreetMap,022147,PREDAZZO
+fac_1066,Fitness Centre (Predazzo),fitness_centre,fitness,public,,46.3062997,11.6666433,OpenStreetMap,022147,PREDAZZO
+fac_1067,Fitness Centre (Predazzo),fitness_centre,fitness,public,,46.3067222,11.6660424,OpenStreetMap,022147,PREDAZZO
+fac_1068,Fitness Centre (Predazzo),fitness_centre,fitness,public,,46.307241,11.6650608,OpenStreetMap,022147,PREDAZZO
+fac_1069,Bocciodromo,pitch,boules,public,,46.0522853,11.453245,OpenStreetMap,022022,BORGO VALSUGANA
+fac_1070,AcquaIN,sports_centre,ice_hockey;ice_skating;swimming,public,https://www.andalo.life/acquain,46.1689784,11.0044797,OpenStreetMap,022005,ANDALO
+fac_1071,Centro Fondo Passo Coe,sports_centre,skiing,public,https://www.supernordicskipass.it/#/snsCenter/265/Centro%20Fondo%20Passo%20Coe,45.8762511,11.2189778,OpenStreetMap,022087,FOLGARIA
+fac_1072,Centro Ippico Lochere ASD,horse_riding,equestrian,public,,45.9879038,11.3026049,OpenStreetMap,022034,CALDONAZZO
+fac_1073,AVT associazione velica trentina,sports_centre,sailing,public,,46.0268207,11.231596,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_1074,Acropark Alpe Cimbra,sports_centre,climbing_adventure,public,,45.9410993,11.2340912,OpenStreetMap,022087,FOLGARIA
+fac_1075,Fitness Centre (Trento),fitness_centre,fitness,public,,46.0391332,11.1288791,OpenStreetMap,022205,TRENTO
+fac_1076,Pump Track Volano,track,cycling,public,,45.9049133,11.0626777,OpenStreetMap,022224,VOLANO
+fac_1077,Sores Park,sports_centre,climbing_adventure,public,,46.319082,11.1353495,OpenStreetMap,022230,PREDAIA
+fac_1078,Fitness Centre (Predaia),fitness_centre,fitness,public,,46.3488804,11.1169503,OpenStreetMap,022230,PREDAIA
+fac_1079,Sabina,climbing_site,climbing,public,,45.936613,10.8932992,OpenStreetMap,022079,DRO
+fac_1080,Mani Rosse,climbing_site,climbing,public,,45.936257,10.893003,OpenStreetMap,022079,DRO
+fac_1081,Amicizia Continua,climbing_site,climbing,public,,45.9361222,10.8929103,OpenStreetMap,022079,DRO
+fac_1082,Sulle tracce di Dario,climbing_site,climbing,public,,45.9360192,10.8928731,OpenStreetMap,022079,DRO
+fac_1083,Active Gym,fitness_centre,fitness,public,https://activegymtrento.wixsite.com/activegym,46.0896242,11.1119426,OpenStreetMap,022205,TRENTO
+fac_1084,Palestra Centro Benessere Smallville,fitness_centre,fitness,public,https://www.smallvilletrento.com/,46.0904029,11.106654,OpenStreetMap,022205,TRENTO
+fac_1085,Dos dei Aser,climbing_site,climbing,public,,46.013712,10.5110313,OpenStreetMap,022232,VALDAONE
+fac_1086,Settore 18:12,climbing_site,climbing,public,https://daoneboulder.blogspot.com/p/1812.html?m=1,46.0112339,10.5145346,OpenStreetMap,022232,VALDAONE
+fac_1087,Settore subacqueo,climbing_site,climbing,public,https://daoneboulder.blogspot.com/p/blog-page_12.html?m=1,46.0059466,10.5166437,OpenStreetMap,022232,VALDAONE
+fac_1088,Settore Caos Blocchi,climbing_site,climbing,public,https://daoneboulder.blogspot.com/p/blog-page_30.html?m=1,46.0195227,10.5113817,OpenStreetMap,022232,VALDAONE
+fac_1089,Settore Fishman,climbing_site,climbing,public,https://daoneboulder.blogspot.com/p/blog-page_9.html?m=1,46.0134604,10.5122551,OpenStreetMap,022232,VALDAONE
+fac_1090,Cavedine,climbing_site,climbing,public,https://www.trentinoexperience.net/d-arr_sport_FALESIE_567.html,46.0001375,10.962273,OpenStreetMap,022053,CAVEDINE
+fac_1091,Crossdromo Le Gere,track,motors,public,,45.9888672,10.6855542,OpenStreetMap,022246,SELLA GIUDICARIE
+fac_1092,Falesia Pian Schiavaneis,climbing_site,climbing,public,,46.5057534,11.7950217,OpenStreetMap,022039,CANAZEI-CIANACEI
+fac_1093,Falesia Vernel,climbing_site,climbing,public,,46.4522183,11.8320986,OpenStreetMap,022039,CANAZEI-CIANACEI
+fac_1094,Falesia Col Rodella,climbing_site,climbing,public,,46.494824,11.7483294,OpenStreetMap,022036,CAMPITELLO DI FASSA-CIAMPEDEL
+fac_1095,Falesie di Sottosassa,climbing_site,climbing,public,,46.3065943,11.6539781,OpenStreetMap,022147,PREDAZZO
+fac_1096,Siuxie,climbing_site,climbing,public,,45.9461223,10.9005249,OpenStreetMap,022006,ARCO
+fac_1097,Pungitopo,climbing_site,climbing,public,,45.946216,10.9005826,OpenStreetMap,022006,ARCO
+fac_1098,Falesia Fontanella,climbing_site,climbing,public,,46.2069007,10.8173866,OpenStreetMap,022143,PINZOLO
+fac_1099,Centro Fondo Millegrobbe,sports_centre,skiing,public,https://www.malgamillegrobbe.it/it/attivita-inverno/centro-fondo,45.9364323,11.3201161,OpenStreetMap,022102,LAVARONE
+fac_1100,Palestra,sports_centre,fitness,public,,45.939113,11.2674973,OpenStreetMap,022102,LAVARONE
+fac_1101,Il campo di Francesca,horse_riding,equestrian,public,,46.0551784,11.5178347,OpenStreetMap,022240,CASTEL IVANO
+fac_1102,Cristallo,other,skiing;mtb,public,https://www.maestriscicristallo.it/negozio/,46.0392094,11.0570421,OpenStreetMap,022205,TRENTO
+fac_1103,Pista Skiroll Frassanida,track,skiing,public,,46.1640414,10.7498191,OpenStreetMap,022143,PINZOLO
+fac_1104,Plaisir,climbing_site,climbing,public,,45.8635,10.8264983,OpenStreetMap,022229,LEDRO
+fac_1105,TG Route,climbing_site,climbing,public,,45.8635038,10.8264566,OpenStreetMap,022229,LEDRO
+fac_1106,Sol Minore,climbing_site,climbing,public,,45.8634756,10.8268606,OpenStreetMap,022229,LEDRO
+fac_1107,Villa Amicizia Sporting Club Padel,pitch,padel,public,,45.9922238,11.3206486,OpenStreetMap,022104,LEVICO TERME
+fac_1108,ASD Genzianella,other,volleyball,public,,46.0730646,11.4733076,OpenStreetMap,022189,TELVE DI SOPRA
+fac_1109,ASD Fersen Triathlon,other,triathlon,public,,46.0626853,11.2427542,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_1110,ASD La Rocchetta,other,soccer;gymnastics;orienteering,public,,46.0435122,11.5537073,OpenStreetMap,022130,OSPEDALETTO
+fac_1111,Mandarin Pescatore,other,fishing,customers,,46.0265158,11.3793869,OpenStreetMap,022129,NOVALEDO
+fac_1112,GSD Roncegno,pitch,soccer,public,https://www.roncegnocalcio.it/,46.0464214,11.4198858,OpenStreetMap,022156,RONCEGNO TERME
+fac_1113,US Marter,pitch,soccer,public,,46.033171,11.3920687,OpenStreetMap,022156,RONCEGNO TERME
+fac_1114,GS Lagorai Bike,other,cycling,public,https://www.gslagoraibike.it,46.0726717,11.4788011,OpenStreetMap,022188,TELVE
+fac_1115,USD Telve,pitch,soccer,public,https://www.ustelve.eu,46.0701696,11.4838263,OpenStreetMap,022188,TELVE
+fac_1116,New Skating Butterfly Pergine ASD,other,ice_skating,public,https://newskatingbutterfly.altervista.org,46.0715531,11.2352077,OpenStreetMap,022139,PERGINE VALSUGANA
+fac_1117,ACD Valsugana,pitch,soccer,public,https://www.acdvalsugana.it/,46.0667534,11.4997156,OpenStreetMap,022171,SCURELLE
+fac_1118,Sci Club Valcampelle ASD,ski_area,skiing,public,https://www.sciclubvalcampelle.it/,46.0639446,11.5068476,OpenStreetMap,022171,SCURELLE
+fac_1119,US Tesino ASD,pitch,soccer,public,https://www.ustesino.it,46.0591411,11.6156591,OpenStreetMap,022059,CINTE TESINO
+fac_1120,Ski Revolution,ski_area,skiing,public,https://skirevolution.it,46.1155948,11.6605405,OpenStreetMap,022048,CASTELLO TESINO
+fac_1121,Circolo Tennis Borgo ASD,pitch,tennis,public,https://www.ctborgo.it,46.0562601,11.453906,OpenStreetMap,022022,BORGO VALSUGANA
+fac_1122,Body Planet,fitness_centre,fitness,public,,46.0595458,11.1272039,OpenStreetMap,022205,TRENTO
+fac_1123,Fitness Centre (Ala),fitness_centre,fitness,public,,45.7602944,10.9993239,OpenStreetMap,022001,ALA
+fac_1124,Fitness Centre (Ala),fitness_centre,fitness,public,,45.7540793,10.9998919,OpenStreetMap,022001,ALA
+fac_1125,Fitness Centre (Arco),fitness_centre,unknown,public,,45.9315603,10.8922973,OpenStreetMap,022006,ARCO
+fac_1126,Fitness Centre (Trento),fitness_centre,fitness,public,,46.063365,11.153796,OpenStreetMap,022205,TRENTO
+fac_1127,Fitness Body Club Centro Estetico,fitness_centre,fitness,public,,46.1708838,11.822921,OpenStreetMap,022245,PRIMIERO SAN MARTINO DI CASTROZZA
+fac_1128,Sole E Poiggia,climbing_site,climbing,public,,45.9549652,10.9192951,OpenStreetMap,022006,ARCO
+fac_1129,La Primalezione,climbing_site,climbing,public,,45.9544966,10.9188387,OpenStreetMap,022006,ARCO
+fac_1130,Anche Le Donne,climbing_site,climbing,public,,45.9537254,10.8932804,OpenStreetMap,022079,DRO
+fac_1131,Lara,climbing_site,climbing,public,,45.9545183,10.8940909,OpenStreetMap,022079,DRO
+fac_1132,Melinda,climbing_site,climbing,public,,45.9547281,10.8942421,OpenStreetMap,022079,DRO
+fac_1133,Via Oksana,climbing_site,climbing,public,,45.9542526,10.8937628,OpenStreetMap,022079,DRO
+fac_1134,Traversi Perversi,climbing_site,climbing,public,,45.9547517,10.8942549,OpenStreetMap,022079,DRO
+fac_1135,Avatar,climbing_site,climbing,public,,45.9546563,10.8942068,OpenStreetMap,022079,DRO
+fac_1136,... Brutti,climbing_site,climbing,public,,45.9541757,10.8937193,OpenStreetMap,022079,DRO
+fac_1137,Dead Or Alive,climbing_site,climbing,public,,45.9543313,10.893894,OpenStreetMap,022079,DRO
+fac_1138,Al Buco,climbing_site,climbing,public,,45.8761269,11.0477438,OpenStreetMap,022161,ROVERETO
+fac_1139,Power; Jinx,climbing_site,climbing,public,,45.8763515,11.0476241,OpenStreetMap,022161,ROVERETO
+fac_1140,Novello 2007,climbing_site,climbing,public,,45.8766778,11.0473633,OpenStreetMap,022161,ROVERETO
+fac_1141,Acid Head,climbing_site,climbing,public,,45.8765037,11.0475089,OpenStreetMap,022161,ROVERETO
+fac_1142,Giga; F...,climbing_site,climbing,public,,45.8768333,11.0471475,OpenStreetMap,022161,ROVERETO
+fac_1143,Fitness Centre (Trento),fitness_centre,fitness,public,,46.0579586,11.1257735,OpenStreetMap,022205,TRENTO
+fac_1144,Fitness Centre (Trento),fitness_centre,fitness,public,,46.0783214,11.1358922,OpenStreetMap,022205,TRENTO
+fac_1145,EliteFitStudio,fitness_centre,fitness,public,,46.0622636,11.1316792,OpenStreetMap,022205,TRENTO
+fac_1146,Body Village,fitness_centre,fitness,public,,46.0687206,10.7130881,OpenStreetMap,022244,PORTE DI RENDENA
+fac_1147,Fitness Centre (Calliano),fitness_centre,fitness,public,,45.9326673,11.0907629,OpenStreetMap,022035,CALLIANO
+fac_1148,Fitness Centre (Borgo Valsugana),fitness_centre,fitness,public,,46.0466047,11.4661342,OpenStreetMap,022022,BORGO VALSUGANA
+fac_1149,Fitness Centre (Borgo Valsugana),fitness_centre,fitness,public,,46.0455912,11.4648074,OpenStreetMap,022022,BORGO VALSUGANA
+fac_1150,Fitness Centre (Borgo Valsugana),fitness_centre,fitness,public,,46.0461795,11.4655083,OpenStreetMap,022022,BORGO VALSUGANA
+fac_1151,Centro fondo Val Campelle,sports_centre,skiing,public,,46.1473762,11.5173059,OpenStreetMap,022171,SCURELLE
+fac_1152,Fitness Centre (Predaia),fitness_centre,fitness,public,,46.3539307,11.1061276,OpenStreetMap,022230,PREDAIA
+fac_1153,Fitness Centre (Predaia),fitness_centre,fitness,public,,46.3535733,11.1057639,OpenStreetMap,022230,PREDAIA
+fac_1154,Fitness Centre (Predaia),fitness_centre,fitness,public,,46.3537487,11.1059784,OpenStreetMap,022230,PREDAIA
+fac_1155,Fitness Centre (Predaia),fitness_centre,fitness,public,,46.3536578,11.1058621,OpenStreetMap,022230,PREDAIA
+fac_1156,CrossFit Orso,fitness_centre,crossfit;fitness;multi;gymnastics;weightlifting;athletics;running;rowing,public,https://crossfitorso.com/,46.1324123,11.1121805,OpenStreetMap,022205,TRENTO
+fac_1157,Scuola Italiana Sci Lagorai,other,skiing;snowboarding,public,https://www.scuolascilagorai.it,46.1158574,11.6610459,OpenStreetMap,022048,CASTELLO TESINO
+fac_1158,Centro sportivo Scuola Primaria Lomaso,sports_centre,athletics,public,,46.0241903,10.8635426,OpenStreetMap,022228,COMANO TERME
+fac_1159,Centro polifunzionale,sports_centre,basketball;volleyball,public,,46.0698526,11.0554261,OpenStreetMap,022205,TRENTO
+fac_1160,sibilla ranch,horse_riding,equestrian,public,,46.071426,11.0414672,OpenStreetMap,022205,TRENTO
+fac_1161,Sibilla Ranch,horse_riding,equestrian,public,,46.0714356,11.0414874,OpenStreetMap,022205,TRENTO
+fac_1162,FitHub 360,sports_centre,fitness,public,https://www.fithub-rovereto.it/,45.9153573,11.0352372,OpenStreetMap,022222,VILLA LAGARINA
+fac_1163,Pappa,climbing_site,climbing,public,,45.8639805,10.8267816,OpenStreetMap,022229,LEDRO
+fac_1164,ft studio fitness&training,fitness_centre,fitness,public,,45.8865608,11.0296109,OpenStreetMap,022161,ROVERETO
+fac_1165,Fitness Centre (Predaia),fitness_centre,fitness,public,,46.3484294,11.1198988,OpenStreetMap,022230,PREDAIA
+fac_1166,Massi di Gaggiolo,climbing_site,climbing,public,https://www.thecrag.com/en/climbing/italy/arco/area/1471059039,45.9915354,10.9257047,OpenStreetMap,022079,DRO
+fac_1167,Block al Cubo,sports_centre,climbing,public,https://www.block3.it/,45.8938294,11.0324692,OpenStreetMap,022161,ROVERETO
+fac_1168,Al Bar,climbing_site,climbing,public,,46.0184858,11.0899173,OpenStreetMap,022205,TRENTO
+fac_1169,Futur Ampola,climbing_site,climbing,public,,45.858453,10.6366023,OpenStreetMap,022229,LEDRO
+fac_1170,Finale Ampola,climbing_site,climbing,public,,45.8622367,10.6441619,OpenStreetMap,022229,LEDRO
+fac_1171,Bugs Bunny,climbing_site,climbing,public,,46.1496612,10.8494217,OpenStreetMap,022182,STENICO
+fac_1172,Campanile Basso,climbing_site,climbing,public,,46.1619138,10.8937307,OpenStreetMap,022247,TRE VILLE
+fac_1173,Palestra arti marziali della scuola Giovanni Pascoli,sports_centre,martial_arts;gymnastics,customers,https://www.asis.trento.it/it/impianti/scuola-secondaria-di-primo-grado-g--pascoli_9395_s/,46.0529744,11.1510838,OpenStreetMap,022205,TRENTO
+fac_1174,Fitness Centre (Castello Tesino),fitness_centre,fitness,public,,46.0614528,11.6304484,OpenStreetMap,022048,CASTELLO TESINO
+fac_1175,Circuito sci di fondo,sports_centre,multi,public,,46.4345541,11.6954253,OpenStreetMap,022250,SAN GIOVANNI DI FASSA-SÈN JAN
+fac_1176,Avisio Rafting,other,canoe,public,,46.2832501,11.5172146,OpenStreetMap,022196,TESERO
+fac_1177,Fitness Centre (Mazzin-Mazin),fitness_centre,fitness,public,,46.4666424,11.7303334,OpenStreetMap,022113,MAZZIN-MAZIN
+fac_1178,Idroland Fly Zone (Atterraggio),other,free_flying,public,https://idrolandflyzone.it/,45.806278,10.5284415,OpenStreetMap,022021,BONDONE
+fac_1179,Palestra Siror,fitness_centre,fitness,public,,46.191647,11.8276706,OpenStreetMap,022245,PRIMIERO SAN MARTINO DI CASTROZZA
+fac_1180,Decollo Monte Alpo,other,free_flying,public,,45.8097119,10.5762881,OpenStreetMap,022021,BONDONE
+fac_1181,Al Coel,climbing_site,climbing,public,,45.924982,10.7200746,OpenStreetMap,022229,LEDRO
+fac_1182,Sceriffo di Nottingham,climbing_site,climbing,public,,45.9760407,10.9152749,OpenStreetMap,022079,DRO
+fac_1183,Rampenführe,climbing_site,climbing,public,https://www.alpenvereinaktiv.com/de/tour/piz-ciavazes-rampen-fuehre/11929366/,46.5083685,11.7847555,OpenStreetMap,022039,CANAZEI-CIANACEI
+fac_1184,Decollo Sassolungo,pitch,free_flying,public,,46.5058185,11.7362362,OpenStreetMap,022036,CAMPITELLO DI FASSA-CIAMPEDEL
+fac_1185,Sogno Di Carlo,climbing_site,climbing,public,,45.8648024,10.8278713,OpenStreetMap,022229,LEDRO
+fac_1186,Sdc P3,climbing_site,climbing,public,,45.8650412,10.8283701,OpenStreetMap,022229,LEDRO
+fac_1187,Sdc P5,climbing_site,climbing,public,,45.8656579,10.8284756,OpenStreetMap,022229,LEDRO
+fac_1188,Ciccio,climbing_site,climbing,public,,45.8640047,10.8255621,OpenStreetMap,022229,LEDRO
+fac_1189,Sole del Sud,climbing_site,climbing,public,,45.8641669,10.8255546,OpenStreetMap,022229,LEDRO
+fac_1190,Arena Boulder,sports_centre,climbing;fitness,public,https://www.arenaboulder.it/,45.9063651,10.8767505,OpenStreetMap,022006,ARCO
+fac_1191,Similaun,climbing_site,climbing,public,,45.9972292,10.9185208,OpenStreetMap,022079,DRO
+fac_1192,Bassifondi,climbing_site,climbing,public,,46.043507,10.9412076,OpenStreetMap,022243,MADRUZZO
+fac_1193,1/2 Cent,climbing_site,climbing,public,,46.0424924,10.9415181,OpenStreetMap,022243,MADRUZZO
+fac_1194,Brexit,climbing_site,climbing,public,,46.0424778,10.9414961,OpenStreetMap,022243,MADRUZZO
+fac_1195,Dpcm,climbing_site,climbing,public,,46.0420733,10.9414569,OpenStreetMap,022243,MADRUZZO
+fac_1196,Mugatu,climbing_site,climbing,public,,46.0422296,10.9414906,OpenStreetMap,022243,MADRUZZO
+fac_1197,Destro,climbing_site,climbing,public,,46.0414093,10.9412644,OpenStreetMap,022243,MADRUZZO
+fac_1198,Fake Taxi,climbing_site,climbing,public,,46.040917,10.9412407,OpenStreetMap,022243,MADRUZZO
+fac_1199,Verso,climbing_site,climbing,public,,46.0407709,10.9412828,OpenStreetMap,022243,MADRUZZO
+fac_1200,Rita,climbing_site,climbing,public,,45.9972477,10.9185307,OpenStreetMap,022079,DRO
+fac_1201,fiaba nel bosco,climbing_site,climbing,public,,45.9702307,10.9109767,OpenStreetMap,022079,DRO
+fac_1202,Matertera,climbing_site,climbing,public,,45.9700923,10.9108859,OpenStreetMap,022079,DRO
+fac_1203,8,climbing_site,climbing,public,,45.9313156,10.8602121,OpenStreetMap,022006,ARCO
+fac_1204,Prua,climbing_site,climbing,public,,45.9312216,10.860059,OpenStreetMap,022006,ARCO
+fac_1205,Via Della Sagra,climbing_site,climbing,public,,46.0461647,10.7503887,OpenStreetMap,022247,TRE VILLE
+fac_1206,Super Dildo,climbing_site,climbing,public,,46.0461812,10.7501514,OpenStreetMap,022247,TRE VILLE
+fac_1207,C:Cos Dei Croz,climbing_site,climbing,public,,46.0464494,10.7499163,OpenStreetMap,022247,TRE VILLE
+fac_1208,Paciuc,climbing_site,climbing,public,,46.0461458,10.750767,OpenStreetMap,022247,TRE VILLE
+fac_1209,Aganippe,climbing_site,climbing,public,,45.9444056,10.899946,OpenStreetMap,022079,DRO
+fac_1210,Eremo di San Paolo,climbing_site,climbing,public,,45.9446523,10.9000704,OpenStreetMap,022006,ARCO
+fac_1211,Bugia 20.20,climbing_site,climbing,public,,45.9444951,10.9000066,OpenStreetMap,022006,ARCO
+fac_1212,Colodri,climbing_site,climbing,public,,45.9277925,10.887706,OpenStreetMap,022006,ARCO
+fac_1213,Virus 20.20,climbing_site,climbing,public,,45.9444746,10.8999952,OpenStreetMap,022079,DRO
+fac_1214,Argo,climbing_site,climbing,public,,45.9441397,10.9000217,OpenStreetMap,022079,DRO
+fac_1215,Isis,climbing_site,climbing,public,,45.9437781,10.8996546,OpenStreetMap,022006,ARCO
+fac_1216,Nyova Via,climbing_site,climbing,public,,45.9439888,10.9000183,OpenStreetMap,022079,DRO
+fac_1217,Persephone,climbing_site,climbing,public,,45.9430992,10.8992805,OpenStreetMap,022079,DRO
+fac_1218,Penelope,climbing_site,climbing,public,,45.9429163,10.8991901,OpenStreetMap,022079,DRO
+fac_1219,Pilastro Themis,climbing_site,climbing,public,,45.9435387,10.8995869,OpenStreetMap,022006,ARCO
+fac_1220,Helena,climbing_site,climbing,public,,45.9431163,10.899305,OpenStreetMap,022079,DRO
+fac_1221,Bades E La Fugo,climbing_site,climbing,public,,45.9431502,10.8993394,OpenStreetMap,022079,DRO
+fac_1222,Unico,climbing_site,climbing,public,,45.9429724,10.8992029,OpenStreetMap,022079,DRO
+fac_1223,Il Castello,climbing_site,climbing,public,,46.0597176,10.9628652,OpenStreetMap,022243,MADRUZZO
+fac_1224,Giardiano,climbing_site,climbing,public,,46.0597627,10.9646793,OpenStreetMap,022243,MADRUZZO
+fac_1225,Thermis  P5,climbing_site,climbing,public,,45.9438782,10.8994167,OpenStreetMap,022079,DRO
+fac_1226,Thermis Top,climbing_site,climbing,public,,45.943953,10.8993632,OpenStreetMap,022079,DRO
+fac_1227,"Lo Scudo, Cima Alla Coste",climbing_site,climbing,public,,45.9802531,10.9144398,OpenStreetMap,022079,DRO
+fac_1228,Nuvole Bianche,climbing_site,climbing,public,,45.9802252,10.9142274,OpenStreetMap,022079,DRO
+fac_1229,Destinazione Paradiso,climbing_site,climbing,public,,45.9806712,10.9141827,OpenStreetMap,022079,DRO
+fac_1230,Amici Del Sottobosco,climbing_site,climbing,public,,45.9805595,10.9142387,OpenStreetMap,022079,DRO
+fac_1231,Transeamus,climbing_site,climbing,public,,45.9803542,10.9142345,OpenStreetMap,022079,DRO
+fac_1232,Sesto Grado,climbing_site,climbing,public,,45.9803949,10.9142244,OpenStreetMap,022079,DRO
+fac_1233,Maripose Libre,climbing_site,climbing,public,,45.9804815,10.9142194,OpenStreetMap,022079,DRO
+fac_1234,Lo Spigolo,climbing_site,climbing,public,,45.8621805,10.6442072,OpenStreetMap,022229,LEDRO
+fac_1235,La Cosina,climbing_site,climbing,public,https://www.gardatrentino.it/it/info/falesia-la-cosina_25553,46.0102512,10.9751281,OpenStreetMap,022053,CAVEDINE
+fac_1236,Lower - San Siro,climbing_site,climbing,public,,46.0288398,10.9674977,OpenStreetMap,022243,MADRUZZO
+fac_1237,26,climbing_site,climbing,public,,46.0278695,10.9703896,OpenStreetMap,022243,MADRUZZO
+fac_1238,18: Leterno,climbing_site,climbing,public,,46.0275083,10.9706956,OpenStreetMap,022243,MADRUZZO
+fac_1239,15: Jeron,climbing_site,climbing,public,,46.0281082,10.9700026,OpenStreetMap,022243,MADRUZZO
+fac_1240,12: Aledi,climbing_site,climbing,public,,46.028136,10.9699378,OpenStreetMap,022243,MADRUZZO
+fac_1241,Globus,climbing_site,climbing,public,,46.0595684,10.9615295,OpenStreetMap,022243,MADRUZZO
+fac_1242,Supebiri,climbing_site,climbing,public,,46.0554916,10.9596707,OpenStreetMap,022243,MADRUZZO
+fac_1243,6 Marzo,climbing_site,climbing,public,,46.0557137,10.9598578,OpenStreetMap,022243,MADRUZZO
+fac_1244,Flash,climbing_site,climbing,public,,46.0416933,10.9455714,OpenStreetMap,022243,MADRUZZO
+fac_1245,Zoom,climbing_site,climbing,public,,46.0416699,10.9455242,OpenStreetMap,022243,MADRUZZO
+fac_1246,Sarche Upper,climbing_site,climbing,public,,46.0405542,10.9450711,OpenStreetMap,022243,MADRUZZO
+fac_1247,Artrosi,climbing_site,climbing,public,,46.0404715,10.9449222,OpenStreetMap,022243,MADRUZZO
+fac_1248,Cardio,climbing_site,climbing,public,,46.0405153,10.9449522,OpenStreetMap,022243,MADRUZZO
+fac_1249,Mola,climbing_site,climbing,public,,46.0404024,10.944778,OpenStreetMap,022243,MADRUZZO
+fac_1250,Cuk A Cek,climbing_site,climbing,public,,46.0402182,10.9447508,OpenStreetMap,022243,MADRUZZO
+fac_1251,Seici,climbing_site,climbing,public,,46.040164,10.9446913,OpenStreetMap,022243,MADRUZZO
+fac_1252,Muro Di Meridiani,climbing_site,climbing,public,,46.0415749,10.944953,OpenStreetMap,022243,MADRUZZO
+fac_1253,Alcoolizza To,climbing_site,climbing,public,,46.0400322,10.9447017,OpenStreetMap,022243,MADRUZZO
+fac_1254,Sarche mid,climbing_site,climbing,public,,46.0400862,10.9447503,OpenStreetMap,022243,MADRUZZO
+fac_1255,Latte Piu,climbing_site,climbing,public,,46.0002385,10.9622323,OpenStreetMap,022053,CAVEDINE
+fac_1256,Ganja,climbing_site,climbing,public,,45.999773,10.9620349,OpenStreetMap,022053,CAVEDINE
+fac_1257,Lon: Sector A,climbing_site,climbing,public,,46.0826582,10.982507,OpenStreetMap,022248,VALLELAGHI
+fac_1258,Calchera,climbing_site,climbing,public,,46.066974,10.9436352,OpenStreetMap,022248,VALLELAGHI
+fac_1259,Fazil,climbing_site,climbing,public,,46.0669057,10.9437516,OpenStreetMap,022248,VALLELAGHI
+fac_1260,Margone,climbing_site,climbing,public,,46.0652121,10.9601931,OpenStreetMap,022248,VALLELAGHI
+fac_1261,Felice Vogt,climbing_site,climbing,public,,46.0376881,10.992248,OpenStreetMap,022243,MADRUZZO
+fac_1262,Lagolo: Right,climbing_site,climbing,public,,46.0300164,11.0021747,OpenStreetMap,022243,MADRUZZO
+fac_1263,Lagolo: Left,climbing_site,climbing,public,,46.0312248,11.0024213,OpenStreetMap,022243,MADRUZZO
+fac_1264,Transatlantico,climbing_site,climbing,public,,46.0144171,10.9300556,OpenStreetMap,022079,DRO
+fac_1265,Perigeo,climbing_site,climbing,public,,46.0140402,10.9301487,OpenStreetMap,022079,DRO
+fac_1266,Fruit,climbing_site,climbing,public,,46.0140135,10.9301538,OpenStreetMap,022079,DRO
+fac_1267,Nadia,climbing_site,climbing,public,,46.0220084,10.9374029,OpenStreetMap,022079,DRO
+fac_1268,Rio Bianco,climbing_site,climbing,public,,46.0552386,10.8420278,OpenStreetMap,022182,STENICO
+fac_1269,Strada,climbing_site,climbing,public,,46.0593591,10.8086955,OpenStreetMap,022247,TRE VILLE
+fac_1270,Cengia,climbing_site,climbing,public,,46.0594074,10.8084043,OpenStreetMap,022247,TRE VILLE
+fac_1271,Patagonia,climbing_site,climbing,public,,46.0593781,10.8078823,OpenStreetMap,022247,TRE VILLE
+fac_1272,Caino e Abele (Varianta),climbing_site,climbing,public,,45.8638999,10.8256614,OpenStreetMap,022229,LEDRO
+fac_1273,Via Viagra,climbing_site,climbing,public,,45.863056,10.828682,OpenStreetMap,022229,LEDRO
+fac_1274,Favola Ledrense,climbing_site,climbing,public,,45.8632446,10.8283324,OpenStreetMap,022229,LEDRO
+fac_1275,Donne di cuori,climbing_site,climbing,public,,45.8631457,10.8290105,OpenStreetMap,022229,LEDRO
+fac_1276,Settimo cielo,climbing_site,climbing,public,,45.8631978,10.8283855,OpenStreetMap,022229,LEDRO
+fac_1277,Red Point Wall,climbing_site,climbing,public,,45.9442114,10.8922589,OpenStreetMap,022006,ARCO

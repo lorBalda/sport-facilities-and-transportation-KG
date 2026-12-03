@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_start_date,feed_end_date,feed_version,feed_contact_email
+Trentino trasporti S.p.A.,http://www.trentinotrasporti.it/,it,20260910,20270625,20261019180947.449,info@trentinotrasporti.it
