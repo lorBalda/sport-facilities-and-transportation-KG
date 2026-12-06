@@ -1,0 +1,230 @@
+route_id,route_short_name,route_long_name,route_type
+urb_396,3,Cortesano Gardolo P.Dante Villazzano 3,3
+urb_400,5,Piazza Dante P.Fiera Povo Oltrecastello,3
+urb_402,7,Canova Melta Piazza Dante Gocciadoro,3
+urb_404,8,Centochiavi Piazza Dante Mattarello,3
+urb_406,9,P.Dante S.Donà Cognola Villamontagna,3
+urb_408,10,P.Dante Martignano Cognola / Montevaccino,3
+urb_425,11,Dogana Ftm Via Brennero Gardolo Spini,3
+urb_466,13,P.Dante Rosmini S.Rocco Povo Polo Soc.,3
+urb_478,15,Dogana Ftm Interporto Spini Di Gardolo,3
+urb_484,16,Centochiavi Martignano Cognola Povo,3
+urb_512,7,Moietto Rosmini Campana Dei Caduti,3
+urb_531,Fu,Funivia Trento Sardagna,5
+urb_533,C,"Rsa ""S.Bart."" ""Angeli Custodi"" Laste",3
+urb_535,5/,P.Dante P.Fiera Università Mesiano Povo,3
+urb_536,1,Ospedale P.Dante Sopramonte,3
+urb_538,2,Piedic. Stazione Osp.S.Chiara Regione Piedic.,3
+urb_539,4,Gardolo Roncafort Stazione V.Deg. Mad.Bianca,3
+urb_541,6,Vela P.Dante Villazzano Grotta,3
+urb_562,A,Brione Cesari Ospedale Podesta' Brione,3
+urb_563,B,Ossario Osp. S.Giorgio Osp. Ossario,3
+urb_566,AB,Via Magazol S.Giorgio Cornacalda,3
+urb_568,G,Gardolo Gardolo Di Mezzo E Spini,3
+urb_570,CM,Povo Borino Celva Passo Cimirlo,3
+urb_578,1,(Volano) Bettini Staz. Lizzana Marco,3
+urb_580,6,Costa Corso Rosmini S.Giorgio/Ospedale,3
+urb_582,2,Nomi Villa Lagarina Stazione Mori,3
+urb_590,3,03 Peders. Brione Stazione Isera (Lenzima),3
+urb_592,4,Villa Lag. Brione Staz. Isera Lenzima,3
+urb_594,5,Ospedale Stazione Isera Villa Lagar.,3
+urb_598,V,Volano Besen. Call. Nomi Pomarolo,3
+urb_601,P,Castellano Molini Villa Lagarina,3
+urb_602,S,Savignano Pomarolo,3
+urb_607,L1,01 Lavis Pressano Nave S.Felice Sorni,3
+urb_610,L3,03 Lavis Stazione Fs,3
+urb_612,L4,04 Lavis Zona Industriale Lavis,3
+urb_613,L2,02 Lavis Pressano Masi Sp.131 Sorni,3
+urb_615,M,P.Dante V.Cervara Montevaccino,3
+urb_621,N,Zuffo Via Rosmini Italcementi,3
+urb_623,19,Stazione Buc M.Baldo Muse Regione,3
+urb_624,12,P.Dante V.Ghiaie Ravina Romagnano,3
+urb_626,14,P.Dante Via Sanseverino Belvedere,3
+urb_629,17,Dogana Ftm V.Bolzano Lavis Lavis Ftm,3
+urb_634,18,P.Dante Ospedale V.Fersina Lidorno,3
+urb_636,C,Stazione Fs Clinica Solatrix,3
+ext_1,B101,Cavalese-Predazzo-Moena-Canazei-Penia,3
+ext_3,B102,Trento -  Cembra - Capriana - Cavalese,3
+ext_7,B114,Casatta di Valfloriana - Palu' - Sicina,3
+ext_55,B104,Trento-S.Michele a/A-Salorno-Egna-Ora-Cavalese,3
+ext_60,B105,Verla - Valternigo - Palu' di Giovo,3
+ext_63,B121,Montesover - Sover,3
+ext_65,B109,Cavalese - Masi di Cavalese,3
+ext_67,B111,Cavalese - Carano - Villaggio Veronza,3
+ext_69,B402,Trento - Nogarè - Baselga di Pinè -Montesover,3
+ext_71,B201,Trento-Vezzano-Sarche-Tione,3
+ext_73,B216,Tione-Bolbeno-Ragoli-Montagne,3
+ext_76,B202,Trento-Sardagna-Candriai-Vaneze-Vason-Viote,3
+ext_78,B203,Vezzano-Ciago-Ranzo-Margone,3
+ext_80,B206,Trento-Cadine-Sopramonte-Terlago-MTerlago,3
+ext_84,B429,Centrale - Regnana,3
+ext_86,B408,Borgo Valsugana - Olle,3
+ext_90,B415,Levico Terme - Barco - S.Giuliana - Lochere,3
+ext_92,B431,Baselga di Pinè - S.Mauro,3
+ext_94,B413,Brusago-Valcava,3
+ext_96,B428,Bedollo-Svaldi,3
+ext_98,B410,Borgo Valsugana - Tezze - Primolano,3
+ext_102,B501,S.Martino di Castrozza-Fiera di Primiero-Feltre,3
+ext_106,B504,Canal S.Bovo - Ronco Fosse - Ronco Chiesa,3
+ext_108,B512,Trento-Borgo Valsugana-Arten-Feltre,3
+ext_110,B301,Trento-Besenello-Calliano-Rovereto,3
+ext_116,B506,Fiera di Primiero-Imer-Canal S.Bovo-Caoria,3
+ext_117,B112,Cavalese - Daiano - Varena,3
+ext_120,B103,Trento - Civezzano - Sover - Cavalese,3
+ext_123,B514,Trento-Borgo V.-Arten-Fiera di P.-S. Martino C.,3
+ext_130,B122,Predazzo-P.sso Rolle-Fiera di P.,3
+ext_132,B409,Borgo Valsugana -Roncegno Terme -Ronchi,3
+ext_134,B205,Trento-Vezzano-Sarche-Dro-Arco-Riva,3
+ext_136,B113,Cavalese - Daiano - Carano - Tesero - Cavalese,3
+ext_138,B404, Baselga di Pinè - Faida,3
+ext_151,B116,Trento - Civezzano - S.Agnese - Bosco,3
+ext_153,B211,Riva del Garda-Tenno-Fiave'-Ponte Arche,3
+ext_155,B210,Ponte Arche-S.Croce-Cavrasto-Bivedo,3
+ext_157,B215,Tione-Pieve di Bono-Storo-Baitoni-Ponte Caffaro,3
+ext_159,B209,Ponte Arche-Lundo,3
+ext_161,B208,Ponte Arche-S.Lorenzo in B.-Molveno,3
+ext_164,B213,Pieve di Bono-Castel Condino-Por,3
+ext_167,B212,Pieve di Bono-Praso-Daone,3
+ext_169,B406,Borgo Valsugana -Carzano -Strigno -Samone,3
+ext_171,B214,Riva-Pregasina-Bezzecca-Storo-Pieve di Bono,3
+ext_175,B204,Trento-Vezzano Apt-Vigo Cavedine-Riva del Garda,3
+ext_177,B418,Pergine-Kamauz-Frassilongo-S.Felice F.-Hacleri,3
+ext_179,B417,Pergine -Canezza -Viarago -S.Orsola -Palù,3
+ext_181,B302,Trento -Ravina -Mattarello -Aldeno -Garniga Terme,3
+ext_184,B407,Borgo Valsugana - Telve - Torcegno,3
+ext_186,B303,Trento-V.Vattaro-Centa-Carbonare-Lavarone-Luserna,3
+ext_188,B423,Pergine Vals.-Ischia-Tenna-Levico Terme,3
+ext_194,B311,Rovereto-Villa-Nomi-Aldeno,3
+ext_196,B306,Rovereto-Calliano-Folgaria-Lavarone,3
+ext_198,B315,Rovereto-Terragnolo-Serrada-Folgaria,3
+ext_200,B307,Rovereto-Mori-Chizzola-Cornè-Ala-Avio,3
+ext_203,B314,Rovereto-Riva-Obra di Vallarsa-Ometto,3
+ext_215,B312,Rovereto-Pozzacchio-Raossi-P.Vallarsa-P.Fugazze,3
+ext_220,B310,Rovereto-Mori-S.Felice-Ronzo Chienis,3
+ext_227,B507,Caoria-Canal S.Bovo-Feltre,3
+ext_229,B230,Trento-Ciago-Monte Terlago-Ranzo-Margone,3
+ext_231,B305,Rovereto-Mori-Brentonico-Saccone,3
+ext_233,B319,Besagno-Crosano-Cornè-Saccone,3
+ext_235,B318,Valle S.Felice-Manzano-Nomesino,3
+ext_248,B503,Caoria-Fiera P.-Passo Cereda-Sagron-Agordo,3
+ext_300,B115,Pergine - Civezzano,3
+ext_309,B425,Pergine Vals.-Masetti-Assizzi-Vignola-Falesina,3
+ext_311,B511,Siror - Fiera di Primiero - Imer - Masi Imer,3
+ext_316,B123,Moena-Passo  S.Pellegrino-Falcade,3
+ext_322,B218,Vigo Cavedine - Masi di Vigo Cavedine,3
+ext_324,B640,Malè - Rabbi Bagni - Somrabbi,3
+ext_326,B642,Malè - Folgarida - Madonna di Campiglio,3
+ext_328,B644,Pellizzano - Menas,3
+ext_330,B641,Malè - Bolentina,3
+ext_332,B646,Malè-Mezzana-Fucine-Vermiglio-Passo Tonale,3
+ext_334,B643,Malè - Mezzana - Marilleva 1400,3
+ext_336,B645,Mezzana-Fucine-Cogolo-Peio,3
+ext_340,B107,Mezzolombardo - Roverè della Luna,3
+ext_343,B106,Mezzocorona Ferrovia - S.Michele - Faedo Pineta,3
+ext_345,B611,Trento-Mezzocorona-Fai d/Paganella-Andalo-Molveno,3
+ext_352,R35, FERROVIA TRENTO - MALE' - MEZZANA,2
+ext_354,B624,Cles - Mechel,3
+ext_357,B634,Cles - Livo - Bresimo - Lanza di Rumo,3
+ext_364,B632,Cles - Revò - Castelfondo - Fondo,3
+ext_366,B620,Mezzolombardo-Campodenno-Denno-Cles,3
+ext_368,B627,Cles - Dermulo - Coredo - Smarano - Sfruz,3
+ext_371,B631,Fondo - Tret,3
+ext_375,B630,Cles -Dermulo -Dambel -Don -Fondo -P.Mendola,3
+ext_378,B633,Cles - Mostizzolo - Cis,3
+ext_395,B615,Mezzolombardo - Vigo di Ton -  Toss,3
+ext_397,B623,Cles - Pavillo - Tuenno - Nanno - Portolo,3
+ext_401,B625,Mollaro - Priò - Vervò - Tres,3
+ext_417,B863,Linea 3 integrata:Nago-Torbole-Riva-Arco-Bolognano,3
+ext_420,B861,Linea 1: Riva -Varone -Arco -S.Giorgio-Brione-Riva,3
+ext_423,B862,Linea 2: Riva-Brione-S.Giorgio-Arco-Varone-Riva,3
+ext_494,B403,Trento - Pergine - Baselga di Pinè - Montesover,3
+ext_503,B335,Rovereto-Ala-Masi d'Avio-Avio-Rovereto,3
+ext_507,B334,Rovereto-Ala-Sabbionara-Avio-Masi-Rovereto,3
+ext_520,B401,Trento-Pergine V.-Levico T.-Borgo V.,3
+ext_522,B405,Borgo V.- Strigno - Castello Tesino,3
+ext_526,B329,Pergine-Calceranica-Bosentino-V.Vattaro,3
+ext_549,B461,Linea 1 Pergine Valsugana - Madrano - Nogarè,3
+ext_551,B462,Linea 2 Pergine-Zivignago-Canezza-Viarago-Serso,3
+ext_552,B466,Linea 6 Pergine Valsugana-Costasavina-Roncogno,3
+ext_554,B464,Linea 4 Pergine Valsugana - Ischia,3
+ext_556,B463,Linea 3 Pergine Valsugana-Masetti-Assizzi-Zava,3
+ext_562,B465,Linea 5 Pergine V-Susà-S.Vito-Canale-S.Caterina,3
+ext_567,B328,Trento-Pergine-Caldonazzo-Monterovere-Luserna,3
+ext_580,B336,Ala-Ronchi di Ala-Ponzolotti,3
+ext_604,B120,Cavalese Autostazione - Ospedale,3
+ext_618,B503,Caoria-Imer-Fiera di Primiero-Voltago-Agordo,3
+ext_634,B332,Rovereto-Mori-Riva-Arco-Bolognano,3
+ext_636,B231,Tione-Pinzolo-Madonna di C.-C.C.Magno,3
+ext_638,B140,AAM: Ora-S.Lugano-Castello di Fiemme-Cavalese,3
+ext_640,B468,Linea 8: Pergine I.-Ospedale Villa Rosa-Zivignago,3
+ext_647,B511,Siror - Fiera  P. - Imer - Canal S.B.,3
+ext_665,B221,Riva del Garda-Deva-Pranzo-Campi,3
+ext_672,B869, Riva del Garda-Deva-Pranzo-Campi,3
+ext_687,B261,SU Vallelaghi: Terlago-M.Terlago-Ciago-Lon-Vezzano,3
+ext_703,B621,Trento-Lavis-Zambana-Nave S.Rocco-Mezzolombardo,3
+ext_713,B601,Trento-Dermulo-Cles-Malè,3
+ext_717,B450,Servizio sostitutivo treno-Andata,3
+trn_10083_16adb3610b2d462e,REG,Regionale,2
+trn_10083_189aa4464edf0a62,REG,Regionale,2
+trn_10083_1ebf978101db2b2d,REG,Regionale,2
+trn_10083_21b8e019df30086c,REG,Regionale,2
+trn_10083_24b0aaf6d7fbc3b1,REG,Regionale,2
+trn_10083_2b60d9f855ebfdd2,REG,Regionale,2
+trn_10083_2dcb45627ad0e022,REG,Regionale,2
+trn_10083_2f3e01c65a9dfa46,REG,Regionale,2
+trn_10083_3ffc1fb71b2335cb,REG,Regionale,2
+trn_10083_42c98abd132805eb,REG,Regionale,2
+trn_10083_43fb802305b5851b,REG,Regionale,2
+trn_10083_455395dc4ddca019,REG,Regionale,2
+trn_10083_46eef701b032823f,REG,Regionale,2
+trn_10083_4942b91ec941328f,REG,Regionale,2
+trn_10083_55017ca28b44029f,REG,Regionale,2
+trn_10083_5a522927d657645f,REG,Regionale,2
+trn_10083_5b38733c3c69931f,REG,Regionale,2
+trn_10083_5eafa8896b56fc7e,REG,Regionale,2
+trn_10083_65199b7e548f9478,REG,Regionale,2
+trn_10083_6606140dd1d22ab3,REG,Regionale,2
+trn_10083_66074259da9f5c41,REG,Regionale,2
+trn_10083_6754d810fcc45ed4,REG,Regionale,2
+trn_10083_711a9ad1337d287c,REG,Regionale,2
+trn_10083_837a70e4395f880a,REG,Regionale,2
+trn_10083_8cf12f83a7b9c514,REG,Regionale,2
+trn_10083_9507b60f9574fee2,REG,Regionale,2
+trn_10083_9905ced427519da6,REG,Regionale,2
+trn_10083_a4644e808d845a1e,REG,Regionale,2
+trn_10083_abd0232688ac579b,REG,Regionale,2
+trn_10083_b215bdc8b1dd8df1,REG,Regionale,2
+trn_10083_b4269193c01eb7af,REG,Regionale,2
+trn_10083_b5509f6daae5854a,REG,Regionale,2
+trn_10083_d23d7fb1f6b5aee7,REG,Regionale,2
+trn_10083_db270a0a756984cc,REG,Regionale,2
+trn_10083_e1f1fe7bd48b5eb4,REG,Regionale,2
+trn_10083_ed8b26c7755d6149,REG,Regionale,2
+trn_10083_f893179e7e51d282,REG,Regionale,2
+trn_340083_42712f4b38bfbf15,ICN,InterCityNotte,2
+trn_340083_cae236e960d218f6,ICN,InterCityNotte,2
+trn_340083_ea520eab67646f09,ICN,InterCityNotte,2
+trn_340083_fcfc14ab32e69ac2,ICN,InterCityNotte,2
+trn_50083_05856e2ae3ea1231,IC,Intercity,2
+trn_50083_110d33ec7ec8bbfb,IC,Intercity,2
+trn_50083_345072e8a0a288e1,IC,Intercity,2
+trn_50083_4496cb40eb0dabbe,IC,Intercity,2
+trn_620083_189aa4464edf0a62,RV,Regionale Veloce,2
+trn_620083_42c98abd132805eb,RV,Regionale Veloce,2
+trn_620083_ed8b26c7755d6149,RV,Regionale Veloce,2
+trn_680083_09a7fecc9f58ab61,FR,Frecciarossa,2
+trn_680083_0ab9fe18394c5ecf,FR,Frecciarossa,2
+trn_680083_2bf1e749204da130,FR,Frecciarossa,2
+trn_680083_6d56fc01c794bd48,FR,Frecciarossa,2
+trn_680083_7bcfbdf998cc6e1d,FR,Frecciarossa,2
+trn_680083_82741fd187ea470d,FR,Frecciarossa,2
+trn_680083_a82795f9679559e5,FR,Frecciarossa,2
+trn_680083_aa3df331fe13339c,FR,Frecciarossa,2
+trn_680083_b8af8687e4cc87f9,FR,Frecciarossa,2
+trn_680083_f44eeb4fd15f6b15,FR,Frecciarossa,2
+trn_680083_f63d43a822e0c973,FR,Frecciarossa,2
+trn_680083_ffb908d1e9cd3dd8,FR,Frecciarossa,2
+trn_70083_5eafa8896b56fc7e,BUS,Autobus,3
+trn_70083_a4644e808d845a1e,BUS,Autobus,3
+trn_70083_a53744d530e55782,BUS,Autobus,3
+trn_70083_de75400403c8a40b,BUS,Autobus,3
