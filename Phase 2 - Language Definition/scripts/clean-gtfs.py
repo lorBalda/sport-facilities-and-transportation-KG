@@ -12,7 +12,7 @@ for t in TABLES:
 
 dfs["routes"] = dfs["routes"].drop(columns=["agency_id", "route_color", "route_text_color"], errors="ignore")
 dfs["trips"] = dfs["trips"].drop(columns=["shape_id","wheelchair_accessible","trip_short_name","block_id"], errors="ignore")
-dfs["stops"] = dfs["stops"].drop(columns=["zone_id","wheelchair_boarding","location_type","parent_station","platform_code"], errors="ignore")
+dfs["stops"] = dfs["stops"].drop(columns=["zone_id","wheelchair_boarding","location_type","parent_station","platform_code", "stop_desc"], errors="ignore")
 dfs["stop_times"] = dfs["stop_times"].drop(columns=["pickup_type","drop_off_type","timepoint","shape_dist_traveled"], errors="ignore")
 
 for t in TABLES:
